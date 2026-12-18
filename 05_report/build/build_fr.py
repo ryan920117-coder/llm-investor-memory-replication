@@ -160,3 +160,7 @@ package('cover', OUT / '封面.docx', cov, with_body_parts=False)
 csect = re.findall(r'<w:sectPr.*?</w:sectPr>', (TPL / 'cover/word/document.xml').read_text(encoding='utf8'), flags=re.S)[-1]
 package('body', OUT / '完整版.docx', cov + f'<w:p><w:pPr>{csect}</w:pPr></w:p>' + BODY)
 print('built', [p.name for p in OUT.iterdir()], 'images', len(IMGS))
+
+# Section 6: replace the placeholder with the public replication-package link (clickable).
+import subprocess
+subprocess.run([sys.executable, str(HERE / 'fill_s6.py'), str(HERE / 'out' / '正文.docx'), str(HERE / 'out' / '完整版.docx')], check=True)
