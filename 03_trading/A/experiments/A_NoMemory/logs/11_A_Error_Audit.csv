@@ -1,0 +1,11 @@
+﻿Run,Agent,決策序號,錯誤類型,嘗試,細節
+R1,A05,1,REJECTED,decision,insufficient cash
+R1,A05,2,REJECTED,decision,insufficient cash
+R1,A05,3,REJECTED,decision,insufficient cash
+R1,A05,4,REJECTED,decision,insufficient cash
+R1,A05,5,REJECTED,decision,insufficient cash
+R1,A05,6,REJECTED,decision,insufficient cash
+R1,A05,7,REJECTED,decision,insufficient cash
+R1,A05,8,REJECTED,decision,insufficient cash
+R2,A10,1,REJECTED,decision,insufficient cash
+R3,A05,1,REJECTED,decision,insufficient cash

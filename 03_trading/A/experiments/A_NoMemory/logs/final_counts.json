@@ -1,0 +1,15 @@
+{
+  "formal": 4500,
+  "pilot": 3,
+  "actions": {
+    "HOLD": 4311,
+    "BUY": 189
+  },
+  "statuses": {
+    "HOLD": 4311,
+    "FILLED": 179,
+    "REJECTED": 10
+  },
+  "odd_lot_fills": 133,
+  "error_rows": 10
+}

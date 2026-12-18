@@ -1,0 +1,7 @@
+{
+  "group": "C2",
+  "chat": false,
+  "memory": "full",
+  "num_ctx": 32768,
+  "experiment_id": "ETFMEM_V4_C2_FULLMEMORY_MULTIDIM_RPI_QWEN38_Q8"
+}

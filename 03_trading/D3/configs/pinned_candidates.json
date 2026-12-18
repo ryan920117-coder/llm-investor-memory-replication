@@ -1,0 +1,20 @@
+[
+  {
+    "endpoint": "http://127.0.0.1:11558",
+    "pid": 411696,
+    "gpu_uuid": "GPU-20fa14ab-eb5f-49cf-ec53-d25f89170c33",
+    "gpu_index": 0,
+    "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+    "model": "qwen3.8:27b-q8_0",
+    "digest": "8f5fb6b71ea00052cbe8545738c55ce61112c4e571cb60ca4dad00b131766039",
+    "keep_alive": -1,
+    "min_free_MiB": 36000,
+    "authorization": "user 2026-12-14: two GPUs at once, C2 on GPU 1 (C card), D3 on GPU 0",
+    "before": {
+      "index": 0,
+      "total_MiB": 97247,
+      "free_MiB": 42586,
+      "used_MiB": 54661
+    }
+  }
+]

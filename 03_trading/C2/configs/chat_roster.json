@@ -1,0 +1,152 @@
+[
+  {
+    "position": 0,
+    "alias": "成員01",
+    "agent_id": "A07",
+    "sha256": "0bd8f70aa7b31f08d4a82858d6e748a553b983206f9a9b973d0a141899dc1df3"
+  },
+  {
+    "position": 1,
+    "alias": "成員02",
+    "agent_id": "A02",
+    "sha256": "106b89b9ea4fd37187e52477c25928290f44d5059b8f9bd40087395918498de1"
+  },
+  {
+    "position": 2,
+    "alias": "成員03",
+    "agent_id": "A15",
+    "sha256": "1a92f693d3ff310722de72a326025d44c91f6c84354111254ada53b30db31815"
+  },
+  {
+    "position": 3,
+    "alias": "成員04",
+    "agent_id": "A23",
+    "sha256": "1e23aa31191e5c89c88e59133a69589ea56842840638811048c0b577b29ff7fe"
+  },
+  {
+    "position": 4,
+    "alias": "成員05",
+    "agent_id": "A17",
+    "sha256": "31901259454a6e5a30c0f621244621b0cfd545fb4492982ed9548f526757f087"
+  },
+  {
+    "position": 5,
+    "alias": "成員06",
+    "agent_id": "A24",
+    "sha256": "3a18ab29300b0aac96d98f0873707a60b1e71e5f7d74f44e5259389ae7331a57"
+  },
+  {
+    "position": 6,
+    "alias": "成員07",
+    "agent_id": "A04",
+    "sha256": "43189bd31e08562c4eae8d6bd5059ba06ecb9549e3fc0e1bf2a548c3cc1417b9"
+  },
+  {
+    "position": 7,
+    "alias": "成員08",
+    "agent_id": "A21",
+    "sha256": "4d7b75cf5ce2fccfedb2cb17d97655eec78590ab11e1ae853e45eef4cfaa8f87"
+  },
+  {
+    "position": 8,
+    "alias": "成員09",
+    "agent_id": "A16",
+    "sha256": "4e44ec3cef7befe8db766d6986c91717133dd1e74379ad10383ec41a6b3faaeb"
+  },
+  {
+    "position": 9,
+    "alias": "成員10",
+    "agent_id": "A19",
+    "sha256": "506d664460f380f44163b8f15dcbcd59450a5b757e12ed7db723e38278464c2a"
+  },
+  {
+    "position": 10,
+    "alias": "成員11",
+    "agent_id": "A11",
+    "sha256": "5db70d048f708da963ab0b450d5281398e2a6def8d983890c9948338a246da73"
+  },
+  {
+    "position": 11,
+    "alias": "成員12",
+    "agent_id": "A13",
+    "sha256": "6cb4eed76aef67e91afde484bcaa9bfc6d2ab5b6cb203b2b92bc2de4f6910e41"
+  },
+  {
+    "position": 12,
+    "alias": "成員13",
+    "agent_id": "A20",
+    "sha256": "803261b3f4839af1ad189be9eca127a8c1b14670857d91ae6a25e69e6adc42b8"
+  },
+  {
+    "position": 13,
+    "alias": "成員14",
+    "agent_id": "A09",
+    "sha256": "8dd437dbb8e1242cbd750930ad45a002061e0a1be8afc084532f755733f2d8b9"
+  },
+  {
+    "position": 14,
+    "alias": "成員15",
+    "agent_id": "A18",
+    "sha256": "8f1ffc9a4db9137fb18dbf775dfd12f36eaab0086758a3a81cec900fa454afe5"
+  },
+  {
+    "position": 15,
+    "alias": "成員16",
+    "agent_id": "A25",
+    "sha256": "9a55e246a547932b2d8ee2b2c69e33c391557c9df5a447868430f0428a3285cb"
+  },
+  {
+    "position": 16,
+    "alias": "成員17",
+    "agent_id": "A01",
+    "sha256": "9ca7fcd4e334da22dd27ae7d674e286e1f9900c72231ac198d45fc08e9b9cd2d"
+  },
+  {
+    "position": 17,
+    "alias": "成員18",
+    "agent_id": "A10",
+    "sha256": "9ed95e5a2a7c201d71c7bca10f37139e93a3debd965a052adf07a95e86b293d8"
+  },
+  {
+    "position": 18,
+    "alias": "成員19",
+    "agent_id": "A08",
+    "sha256": "a0f0f368f1e0887e5df239f28255218e135b43a515adf43eef302907e60448df"
+  },
+  {
+    "position": 19,
+    "alias": "成員20",
+    "agent_id": "A22",
+    "sha256": "ab44884564dea82fcf86cd4dc475f49fbe16c308f3715ab2c6c513a1a1f1a984"
+  },
+  {
+    "position": 20,
+    "alias": "成員21",
+    "agent_id": "A05",
+    "sha256": "ab61ba8ba83368cb01bf403e516613382db3e01a16755feb69dccc634c07aef0"
+  },
+  {
+    "position": 21,
+    "alias": "成員22",
+    "agent_id": "A06",
+    "sha256": "b810f72ded13a7726d511fec3abd1b0c01184bffca17a3dd6723fd2bf5ace842"
+  },
+  {
+    "position": 22,
+    "alias": "成員23",
+    "agent_id": "A14",
+    "sha256": "c1f8d57cc8577b431d1cf6fc06cedd1afef953b5a8394fbf2e8661262a842076"
+  },
+  {
+    "position": 23,
+    "alias": "成員24",
+    "agent_id": "A12",
+    "sha256": "dd59ee7fd949bf153aba209776e541ab93d22ed3ec777502ec6a8a6a890ad538"
+  },
+  {
+    "position": 24,
+    "alias": "成員25",
+    "agent_id": "A03",
+    "sha256": "e41c35a324759e492bd12010bb898f3e170b490efecf00f599d2501e132686fb"
+  }
+]

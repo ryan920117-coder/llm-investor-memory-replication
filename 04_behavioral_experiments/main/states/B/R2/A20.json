@@ -1,0 +1,144 @@
+{
+ "condition": "B",
+ "run_id": "R2",
+ "agent_id": "A20",
+ "context": {
+  "人格": {
+   "人物與財務背景": {
+    "可投資金融資產": 13980000,
+    "基金申購方式": "ETF單筆買入為主",
+    "家庭責任與負債": "已婚，無個人房貸，企業資金另列，收入有景氣波動",
+    "年齡": 57,
+    "年齡區間": "50–64",
+    "投資年資": 30,
+    "投資目標": "長期財富增值與資產傳承",
+    "收入來源": "企業經營可支用所得（不含營運資金）",
+    "教育程度": "高職",
+    "曾接觸的投資商品": "科技股、中小型股、海外ETF、曾交易期貨",
+    "每月可支配收入": 150000,
+    "每月必要支出": 92000,
+    "流動性與資金用途": "10年以上；公司資金與個人投資資金分開",
+    "目前資產配置": "現金與存款 30%；債券等防禦性資產 0%；股票與股票型ETF 70%",
+    "緊急預備金": 1600000,
+    "職業／身分": "精密加工公司負責人",
+    "重大傷病證明": "否"
+   },
+   "風險特質控制值（1 至 5 分）": {
+    "本金保全優先度": 2,
+    "報酬追求程度": 4.9996,
+    "短期波動容忍度": 4.9998,
+    "損失容忍度": 5.0,
+    "持倉集中容忍度": 4,
+    "決策審慎程度": 4,
+    "金融知識程度": 5,
+    "商品複雜度容忍": 5
+   }
+  },
+  "各持股總成本含買進手續費（元）": {
+   "0050": "139546.63900000"
+  },
+  "應收配息合計（元）": "0",
+  "現金（元）": "13841287.36100000",
+  "目前持股": {
+   "0050": 1390
+  },
+  "最近五個交易日的個人經驗": [
+   {
+    "decision_date": "2026-10-06",
+    "fill_date": "2026-10-07",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "0050 近期走勢穩健且長期趨勢未變，基於決策審慎與長期財富增值目標，選擇繼續持有觀察。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "21762.86100000",
+    "daily_return_pct": -0.004466829018883991,
+    "equity_change": "-625.50000000"
+   },
+   {
+    "decision_date": "2026-10-07",
+    "fill_date": "2026-10-08",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "0050 長期趨勢穩健且符合資產傳承目標，近期波動在容忍範圍內，基於決策審慎選擇繼續持有。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "20233.86100000",
+    "daily_return_pct": -0.010919403130561927,
+    "equity_change": "-1529.00000000"
+   },
+   {
+    "decision_date": "2026-10-08",
+    "fill_date": "2026-10-12",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "0050 長期趨勢未變且近期波動在容忍範圍內，基於決策審慎與資產傳承目標選擇繼續持有。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "20025.36100000",
+    "daily_return_pct": -0.0014891721265117008,
+    "equity_change": "-208.50000000"
+   },
+   {
+    "decision_date": "2026-10-12",
+    "fill_date": "2026-10-13",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "0050 長期趨勢穩健且符合資產傳承目標，近期波動在容忍範圍內，基於決策審慎選擇繼續持有。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "16689.36100000",
+    "daily_return_pct": -0.023827108850850775,
+    "equity_change": "-3336.00000000"
+   },
+   {
+    "decision_date": "2026-10-13",
+    "fill_date": "2026-10-14",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "0050 長期趨勢未變且近期波動在容忍範圍內，基於決策審慎與資產傳承目標選擇繼續持有。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "17523.36100000",
+    "daily_return_pct": 0.005958196878768546,
+    "equity_change": "834.00000000"
+   }
+  ]
+ },
+ "memory_ids": null,
+ "num_ctx": 4096,
+ "info": {
+  "experiment_id": "ETFMEM_V4_B_PARTIAL_MULTIDIM_RPI_QWEN38_Q8",
+  "execution_id": "exec_20261208T145146Z_1d51d0ff",
+  "dynamic_risk": {
+   "報酬追求程度": 4.999648586631465,
+   "短期波動容忍度": 4.999767587976718,
+   "損失容忍度": 5.0
+  }
+ }
+}

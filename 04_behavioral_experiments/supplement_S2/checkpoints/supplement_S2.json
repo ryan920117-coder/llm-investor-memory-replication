@@ -1,0 +1,40 @@
+{
+ "done": [
+  "inspect",
+  "jobs",
+  "run",
+  "analysis"
+ ],
+ "log": [
+  {
+   "step": "inspect",
+   "time": "2026-12-18 00:03:20",
+   "new": {
+    "E04_B": 450,
+    "E04_C2": 450,
+    "E04_D3": 450,
+    "E06": 0
+   },
+   "estimate_minutes": {
+    "B": 20.3,
+    "C2": 48.5,
+    "D3": 46.4,
+    "total": 115.2
+   }
+  },
+  {
+   "step": "jobs",
+   "time": "2026-12-18 00:03:21",
+   "manifest": "scenarios/jobs_manifest_S2.jsonl"
+  },
+  {
+   "step": "run",
+   "time": "2026-12-18 01:52:22",
+   "minutes": 109.0
+  },
+  {
+   "step": "analysis",
+   "time": "2026-12-18 01:52:27"
+  }
+ ]
+}

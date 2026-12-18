@@ -1,0 +1,41 @@
+{
+ "time": "20261217T175400",
+ "order_version": "BFV1-O2",
+ "approved_by_user": "2026-12-17 「好，套用」",
+ "applies_to": [
+  "C2",
+  "D3"
+ ],
+ "previous_order": "BFV1-O1: exec_rank (seeded shuffle within condition)",
+ "new_order": "jobs of one (condition, state_run_id, agent_id) block run consecutively; block order = sha256(master_seed|block|cond|run|agent); inside a block the saved scenario_order",
+ "unchanged": "prompts, prompt hashes, scenario and option orders, seeds, temperature, num_ctx, num_predict, think, model digest",
+ "reason": "the endpoint reuses the shared memory prefix of consecutive prompts; test logs/cache_test_20261217T174910_summary.json: D3 latency 17.7 s -> 3.0 s, all 7 test answers success; test answers are not formal results",
+ "gpu_check_change": "GPU placement is now also checked on the first record of every condition (in addition to every 50 records)",
+ "check": {
+  "order_version": "BFV1-O2",
+  "remaining": 4726,
+  "same_set": true,
+  "non_block_order_unchanged": true,
+  "cond_sequence": [
+   "A",
+   "B",
+   "C2",
+   "D3"
+  ],
+  "contiguous_blocks": {
+   "C2": 75,
+   "D3": 75
+  },
+  "next_jobs": [
+   "A|E02_S06|A21|r2",
+   "A|E03_S03|A25|r3",
+   "A|E06_S01|A18|r1"
+  ],
+  "first_C2": [
+   "C2|E01_S06|A13|r2",
+   "C2|E02_S06|A13|r2",
+   "C2|E03_S02|A13|r2"
+  ]
+ },
+ "backup": "<SERVER_HOME>/SinoPac_Financial_Research/experiments/Behavioral_Finance_Validation_V1/behavioral_finance/logs/superseded_20261217T175400/runner.py"
+}

@@ -1,0 +1,19 @@
+{
+  "experiment_id": "ETFMEM_V2_A_NOMEMORY_QWEN38_Q8",
+  "formal_committed": 4500,
+  "target": 4500,
+  "pilot_separate": 3,
+  "actions": {
+    "HOLD": 4311,
+    "BUY": 189
+  },
+  "execution_status": {
+    "HOLD": 4311,
+    "FILLED": 179,
+    "REJECTED": 10
+  },
+  "filled_orders_with_odd_lots": 133,
+  "independently_replayed": 4500,
+  "checkpoint_time_utc": "2026-12-04T18:26:37.015403+00:00",
+  "final_outputs_verified": true
+}

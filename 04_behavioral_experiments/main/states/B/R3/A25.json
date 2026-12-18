@@ -1,0 +1,144 @@
+{
+ "condition": "B",
+ "run_id": "R3",
+ "agent_id": "A25",
+ "context": {
+  "人格": {
+   "人物與財務背景": {
+    "可投資金融資產": 16110000,
+    "基金申購方式": "ETF單筆買入為主",
+    "家庭責任與負債": "已婚，無個人負債，基本生活有獨立退休收入支持",
+    "年齡": 70,
+    "年齡區間": "65 歲以上",
+    "投資年資": 40,
+    "投資目標": "追求長期資本增值與家族資產傳承",
+    "收入來源": "退休給付及既有非交易性收入",
+    "教育程度": "高職",
+    "曾接觸的投資商品": "科技股、中小型股、海外ETF、曾交易期貨與選擇權",
+    "每月可支配收入": 87500,
+    "每月必要支出": 49000,
+    "流動性與資金用途": "10年以上；退休生活費與投資資產分開",
+    "目前資產配置": "現金與存款 15%；債券等防禦性資產 5%；股票與股票型ETF 80%",
+    "緊急預備金": 2200000,
+    "職業／身分": "退休企業經營者",
+    "重大傷病證明": "否"
+   },
+   "風險特質控制值（1 至 5 分）": {
+    "本金保全優先度": 1,
+    "報酬追求程度": 4.9913,
+    "短期波動容忍度": 4.9942,
+    "損失容忍度": 5.0,
+    "持倉集中容忍度": 5,
+    "決策審慎程度": 4,
+    "金融知識程度": 5,
+    "商品複雜度容忍": 5
+   }
+  },
+  "各持股總成本含買進手續費（元）": {
+   "2330": "3456644.000000"
+  },
+  "應收配息合計（元）": "0",
+  "現金（元）": "12663856.00205500",
+  "目前持股": {
+   "2330": 1500
+  },
+  "最近五個交易日的個人經驗": [
+   {
+    "decision_date": "2026-10-06",
+    "fill_date": "2026-10-07",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "台積電近期趨勢強勁且未見明顯過熱，基於長期資本增值目標與高風險容忍度，繼續持有以享受資本增值。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "420856.000000",
+    "daily_return_pct": 0.0,
+    "equity_change": "0E-8"
+   },
+   {
+    "decision_date": "2026-10-07",
+    "fill_date": "2026-10-08",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "台積電股價維持強勢趨勢且無明確過熱訊號，基於長期資本增值目標與決策審慎原則，選擇繼續持有以享受資本增值。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "368356.000000",
+    "daily_return_pct": -0.3173863133921893,
+    "equity_change": "-52500.00000000"
+   },
+   {
+    "decision_date": "2026-10-08",
+    "fill_date": "2026-10-12",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "台積電股價雖有回檔但仍處於強勢區間，基於長期資本增值目標與高風險容忍度，選擇繼續持有以享受資本增值。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "353356.000000",
+    "daily_return_pct": -0.09097053184363157,
+    "equity_change": "-15000.00000000"
+   },
+   {
+    "decision_date": "2026-10-12",
+    "fill_date": "2026-10-13",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "台積電股價雖有回檔但仍處於強勢區間，基於長期資本增值目標與高風險容忍度，選擇繼續持有以享受資本增值。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "278356.000000",
+    "daily_return_pct": -0.45526681786367607,
+    "equity_change": "-75000.00000000"
+   },
+   {
+    "decision_date": "2026-10-13",
+    "fill_date": "2026-10-14",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "台積電近期雖有回檔但長期趨勢未變，基於高風險容忍度與長期資本增值目標，選擇繼續持有。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "278356.000000",
+    "daily_return_pct": 0.0,
+    "equity_change": "0E-8"
+   }
+  ]
+ },
+ "memory_ids": null,
+ "num_ctx": 4096,
+ "info": {
+  "experiment_id": "ETFMEM_V4_B_PARTIAL_MULTIDIM_RPI_QWEN38_Q8",
+  "execution_id": "exec_20261208T145146Z_1d51d0ff",
+  "dynamic_risk": {
+   "報酬追求程度": 4.991286208275998,
+   "短期波動容忍度": 4.994237015018898,
+   "損失容忍度": 5.0
+  }
+ }
+}

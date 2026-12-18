@@ -1,0 +1,57 @@
+tbl,conname,definition
+daily_decisions,daily_decisions_agent_id_not_null,NOT NULL agent_id
+daily_decisions,daily_decisions_day_index_check,CHECK ((day_index >= 0))
+daily_decisions,daily_decisions_day_index_not_null,NOT NULL day_index
+daily_decisions,daily_decisions_decision_date_not_null,NOT NULL decision_date
+daily_decisions,daily_decisions_decision_not_null,NOT NULL decision
+daily_decisions,daily_decisions_experiment_id_agent_id_fkey,"FOREIGN KEY (experiment_id, agent_id) REFERENCES research_sim_v2.experiment_agents(experiment_id, agent_id)"
+daily_decisions,daily_decisions_experiment_id_not_null,NOT NULL experiment_id
+daily_decisions,daily_decisions_experiment_id_run_id_fkey,"FOREIGN KEY (experiment_id, run_id) REFERENCES research_sim_v2.simulation_runs(experiment_id, run_id)"
+daily_decisions,daily_decisions_fill_date_not_null,NOT NULL fill_date
+daily_decisions,daily_decisions_pkey,"PRIMARY KEY (experiment_id, run_id, agent_id, day_index)"
+daily_decisions,daily_decisions_request_not_null,NOT NULL request
+daily_decisions,daily_decisions_response_raw_not_null,NOT NULL response_raw
+daily_decisions,daily_decisions_run_id_not_null,NOT NULL run_id
+error_logs,error_logs_agent_id_not_null,NOT NULL agent_id
+error_logs,error_logs_attempt_not_null,NOT NULL attempt
+error_logs,error_logs_day_index_not_null,NOT NULL day_index
+error_logs,error_logs_detail_not_null,NOT NULL detail
+error_logs,error_logs_error_type_not_null,NOT NULL error_type
+error_logs,error_logs_experiment_id_fkey,FOREIGN KEY (experiment_id) REFERENCES research_sim_v2.experiment_config(experiment_id)
+error_logs,error_logs_experiment_id_not_null,NOT NULL experiment_id
+error_logs,error_logs_pkey,"PRIMARY KEY (experiment_id, run_id, agent_id, day_index, error_type, attempt)"
+error_logs,error_logs_run_id_not_null,NOT NULL run_id
+experiment_agents,experiment_agents_agent_id_not_null,NOT NULL agent_id
+experiment_agents,experiment_agents_experiment_id_fkey,FOREIGN KEY (experiment_id) REFERENCES research_sim_v2.experiment_config(experiment_id)
+experiment_agents,experiment_agents_experiment_id_not_null,NOT NULL experiment_id
+experiment_agents,experiment_agents_pkey,"PRIMARY KEY (experiment_id, agent_id)"
+experiment_agents,experiment_agents_profile_not_null,NOT NULL profile
+experiment_config,experiment_config_config_not_null,NOT NULL config
+experiment_config,experiment_config_experiment_id_not_null,NOT NULL experiment_id
+experiment_config,experiment_config_pkey,PRIMARY KEY (experiment_id)
+market_snapshot_manifest,market_snapshot_manifest_experiment_id_fkey,FOREIGN KEY (experiment_id) REFERENCES research_sim_v2.experiment_config(experiment_id)
+market_snapshot_manifest,market_snapshot_manifest_experiment_id_not_null,NOT NULL experiment_id
+market_snapshot_manifest,market_snapshot_manifest_pkey,PRIMARY KEY (experiment_id)
+market_snapshot_manifest,market_snapshot_manifest_sha256_not_null,NOT NULL sha256
+market_snapshot_manifest,market_snapshot_manifest_snapshot_not_null,NOT NULL snapshot
+portfolio_daily,portfolio_daily_agent_id_not_null,NOT NULL agent_id
+portfolio_daily,portfolio_daily_day_index_not_null,NOT NULL day_index
+portfolio_daily,portfolio_daily_experiment_id_not_null,NOT NULL experiment_id
+portfolio_daily,portfolio_daily_experiment_id_run_id_agent_id_day_index_fkey,"FOREIGN KEY (experiment_id, run_id, agent_id, day_index) REFERENCES research_sim_v2.daily_decisions(experiment_id, run_id, agent_id, day_index)"
+portfolio_daily,portfolio_daily_pkey,"PRIMARY KEY (experiment_id, run_id, agent_id, day_index)"
+portfolio_daily,portfolio_daily_run_id_not_null,NOT NULL run_id
+portfolio_daily,portfolio_daily_state_not_null,NOT NULL state
+portfolio_daily,portfolio_daily_valuation_not_null,NOT NULL valuation
+simulation_runs,simulation_runs_experiment_id_fkey,FOREIGN KEY (experiment_id) REFERENCES research_sim_v2.experiment_config(experiment_id)
+simulation_runs,simulation_runs_experiment_id_not_null,NOT NULL experiment_id
+simulation_runs,simulation_runs_phase_not_null,NOT NULL phase
+simulation_runs,simulation_runs_pkey,"PRIMARY KEY (experiment_id, run_id)"
+simulation_runs,simulation_runs_run_id_not_null,NOT NULL run_id
+simulation_runs,simulation_runs_seed_not_null,NOT NULL seed
+transactions,transactions_agent_id_not_null,NOT NULL agent_id
+transactions,transactions_day_index_not_null,NOT NULL day_index
+transactions,transactions_execution_not_null,NOT NULL execution
+transactions,transactions_experiment_id_not_null,NOT NULL experiment_id
+transactions,transactions_experiment_id_run_id_agent_id_day_index_fkey,"FOREIGN KEY (experiment_id, run_id, agent_id, day_index) REFERENCES research_sim_v2.daily_decisions(experiment_id, run_id, agent_id, day_index)"
+transactions,transactions_pkey,"PRIMARY KEY (experiment_id, run_id, agent_id, day_index)"
+transactions,transactions_run_id_not_null,NOT NULL run_id

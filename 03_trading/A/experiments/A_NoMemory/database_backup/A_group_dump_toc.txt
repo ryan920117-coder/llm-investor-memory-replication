@@ -1,0 +1,48 @@
+;
+; Archive created at 2026-12-05 12:28:53
+;     dbname: a_filtered
+;     TOC Entries: 37
+;     Compression: gzip
+;     Dump Version: 1.16-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 19.0
+;     Dumped by pg_dump version: 19.0
+;
+;
+; Selected TOC Entries:
+;
+6; 2615 16386 SCHEMA - research_sim_v2 a_migration
+230; 1259 16442 TABLE research_sim_v2 daily_decisions a_migration
+233; 1259 16504 TABLE research_sim_v2 error_logs a_migration
+227; 1259 16396 TABLE research_sim_v2 experiment_agents a_migration
+226; 1259 16387 TABLE research_sim_v2 experiment_config a_migration
+228; 1259 16411 TABLE research_sim_v2 market_snapshot_manifest a_migration
+232; 1259 16486 TABLE research_sim_v2 portfolio_daily a_migration
+229; 1259 16426 TABLE research_sim_v2 simulation_runs a_migration
+231; 1259 16469 TABLE research_sim_v2 transactions a_migration
+5111; 0 16442 TABLE DATA research_sim_v2 daily_decisions a_migration
+5114; 0 16504 TABLE DATA research_sim_v2 error_logs a_migration
+5108; 0 16396 TABLE DATA research_sim_v2 experiment_agents a_migration
+5107; 0 16387 TABLE DATA research_sim_v2 experiment_config a_migration
+5109; 0 16411 TABLE DATA research_sim_v2 market_snapshot_manifest a_migration
+5113; 0 16486 TABLE DATA research_sim_v2 portfolio_daily a_migration
+5110; 0 16426 TABLE DATA research_sim_v2 simulation_runs a_migration
+5112; 0 16469 TABLE DATA research_sim_v2 transactions a_migration
+4939; 2606 16458 CONSTRAINT research_sim_v2 daily_decisions daily_decisions_pkey a_migration
+4945; 2606 16517 CONSTRAINT research_sim_v2 error_logs error_logs_pkey a_migration
+4933; 2606 16405 CONSTRAINT research_sim_v2 experiment_agents experiment_agents_pkey a_migration
+4931; 2606 16395 CONSTRAINT research_sim_v2 experiment_config experiment_config_pkey a_migration
+4935; 2606 16420 CONSTRAINT research_sim_v2 market_snapshot_manifest market_snapshot_manifest_pkey a_migration
+4943; 2606 16498 CONSTRAINT research_sim_v2 portfolio_daily portfolio_daily_pkey a_migration
+4937; 2606 16436 CONSTRAINT research_sim_v2 simulation_runs simulation_runs_pkey a_migration
+4941; 2606 16480 CONSTRAINT research_sim_v2 transactions transactions_pkey a_migration
+4949; 2606 16464 FK CONSTRAINT research_sim_v2 daily_decisions daily_decisions_experiment_id_agent_id_fkey a_migration
+4950; 2606 16459 FK CONSTRAINT research_sim_v2 daily_decisions daily_decisions_experiment_id_run_id_fkey a_migration
+4953; 2606 16518 FK CONSTRAINT research_sim_v2 error_logs error_logs_experiment_id_fkey a_migration
+4946; 2606 16406 FK CONSTRAINT research_sim_v2 experiment_agents experiment_agents_experiment_id_fkey a_migration
+4947; 2606 16421 FK CONSTRAINT research_sim_v2 market_snapshot_manifest market_snapshot_manifest_experiment_id_fkey a_migration
+4952; 2606 16499 FK CONSTRAINT research_sim_v2 portfolio_daily portfolio_daily_experiment_id_run_id_agent_id_day_index_fkey a_migration
+4948; 2606 16437 FK CONSTRAINT research_sim_v2 simulation_runs simulation_runs_experiment_id_fkey a_migration
+4951; 2606 16481 FK CONSTRAINT research_sim_v2 transactions transactions_experiment_id_run_id_agent_id_day_index_fkey a_migration

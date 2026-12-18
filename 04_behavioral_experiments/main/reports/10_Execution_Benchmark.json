@@ -1,0 +1,112 @@
+{
+ "time": "2026-12-17T07:44:20.542180+00:00",
+ "endpoint": "http://127.0.0.1:11568",
+ "preflight": {
+  "time": "2026-12-17T07:44:20.422749+00:00",
+  "cuda": {
+   "cuInit": 0,
+   "devices": 2
+  },
+  "nvidia_smi": {
+   "returncode": 18,
+   "stdout": "Failed to initialize NVML: Driver/library version mismatch\nNVML library version: 580.196",
+   "stderr": ""
+  },
+  "endpoint": "http://127.0.0.1:11568",
+  "endpoint_process": {
+   "pid": 3662739,
+   "gpu_index": 1,
+   "gpu_name": "NVIDIA RTX A6000",
+   "gpu_uuid": "GPU-d50c9ae4-4cf6-918d-a975-82a88be605a1",
+   "env": {
+    "OLLAMA_MODELS": "<SERVER_HOME>/ollama-models",
+    "OLLAMA_HOST": "127.0.0.1:11568",
+    "CUDA_VISIBLE_DEVICES": "GPU-d50c9ae4-4cf6-918d-a975-82a88be605a1",
+    "OLLAMA_NUM_PARALLEL": "1",
+    "OLLAMA_MAX_LOADED_MODELS": "1",
+    "OLLAMA_NO_CLOUD": "1",
+    "OLLAMA_KEEP_ALIVE": "30m"
+   }
+  },
+  "ps": {
+   "loaded": true,
+   "size": 32161954528,
+   "size_vram": 32161954528,
+   "context_length": 65536,
+   "expires_at": "2026-12-17T16:14:20.097801834+08:00"
+  },
+  "model_present": true,
+  "version": {
+   "version": "0.40.16"
+  }
+ },
+ "levels": {
+  "1": {
+   "jobs": 34,
+   "run_now": 34,
+   "finished": 34,
+   "wall_seconds": 79.44320953730494,
+   "per_minute": 25.678720835694044,
+   "mean_latency": 2.333941046559416,
+   "p95_latency": 2.799343230202794,
+   "generation_tokens_per_second": 23.87024332077462,
+   "failures": 0,
+   "technical_failures": 0,
+   "failure_rate": 0.0,
+   "gpu": {
+    "loaded": true,
+    "size": 28072508128,
+    "size_vram": 28072508128,
+    "context_length": 4096,
+    "expires_at": "2026-12-17T16:15:39.983307776+08:00"
+   }
+  },
+  "2": {
+   "jobs": 33,
+   "run_now": 32,
+   "finished": 32,
+   "wall_seconds": 69.26499133370817,
+   "per_minute": 27.719630985727445,
+   "mean_latency": 4.244179185654502,
+   "p95_latency": 5.382034693844616,
+   "generation_tokens_per_second": 23.83711032153182,
+   "failures": 0,
+   "technical_failures": 0,
+   "failure_rate": 0.0,
+   "gpu": {
+    "loaded": true,
+    "size": 28072508128,
+    "size_vram": 28072508128,
+    "context_length": 4096,
+    "expires_at": "2026-12-17T16:16:49.248985046+08:00"
+   }
+  },
+  "3": {
+   "jobs": 33,
+   "run_now": 33,
+   "finished": 33,
+   "wall_seconds": 70.82090793550014,
+   "per_minute": 27.957845468505955,
+   "mean_latency": 6.237224952458884,
+   "p95_latency": 7.495320891030133,
+   "generation_tokens_per_second": 23.866383877937935,
+   "failures": 0,
+   "technical_failures": 0,
+   "failure_rate": 0.0,
+   "gpu": {
+    "loaded": true,
+    "size": 28072508128,
+    "size_vram": 28072508128,
+    "context_length": 4096,
+    "expires_at": "2026-12-17T16:18:00.069915685+08:00"
+   }
+  }
+ },
+ "chosen_concurrency": 1,
+ "rule": "highest concurrency whose throughput exceeds the previous choice by >10% with no technical failures; otherwise 1",
+ "nvidia_smi": {
+  "returncode": 18,
+  "stdout": "Failed to initialize NVML: Driver/library version mismatch\nNVML library version: 580.196",
+  "stderr": ""
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "endpoint": "http://127.0.0.1:11568",
+ "pid": 3662739,
+ "gpu_index": 1,
+ "gpu_name": "NVIDIA RTX A6000",
+ "gpu_uuid": "GPU-d50c9ae4-4cf6-918d-a975-82a88be605a1",
+ "free_MiB_before": 48268,
+ "total_MiB": 48539,
+ "model": "qwen3.8:27b-q8_0",
+ "digest": "8f5fb6b71ea00052cbe8545738c55ce61112c4e571cb60ca4dad00b131766039",
+ "keep_alive": "30m",
+ "num_parallel": 1,
+ "started": "2026-12-17 15:43:07",
+ "authorization": "user 2026-12-17: 用 GPU 1 跑"
+}

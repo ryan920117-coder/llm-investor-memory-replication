@@ -1,0 +1,7 @@
+{
+  "old_hash": "effc53bf79330cc2489cc4c63ec2d99f8726ec636e0cbdea759b82f0e8206f31",
+  "new_hash": "ae7084f9a21e3240becae4c38daef9bfa6d7bbfdaabe2749888a5f18cd864100",
+  "change": "Windows atomic file replacement retries; non-authoritative progress display may lag; PostgreSQL is authoritative",
+  "checkpoint_display": 1080,
+  "archived_formal_responses": 1083
+}

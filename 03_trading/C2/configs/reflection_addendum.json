@@ -1,0 +1,10 @@
+{
+  "source": "<SERVER_HOME>/SinoPac_Financial_Research/experiments/C_FinMem_Multidimensional_V4/exec_20261209_8097e63a/c_reflection_resume_v1.py",
+  "source_sha256": "4e8a967fa6a36e256c6fc59bde3165c5f49c859d80c3f987f753fd4e63e213a6",
+  "guidance": [
+    "只輸出符合原始結構的完整短 JSON。summary 一句、lessons 一項、uncertainties 一項，每句不超過十五個中文字。source_event_ids 只列實際引用的一個原事件 ID。",
+    "請用電報式短句，三個文字欄位各六至十個字。只列一條教訓、一項不確定性與一個來源 ID。",
+    "只寫最精簡的完整物件。摘要、教訓、不確定性各一個短語。來源只寫一個已提供的事件 ID。"
+  ],
+  "rule": "after the three standard reflection attempts fail validation, up to three additional short-answer attempts with these instructions; first valid accepted; all originals retained; never hand-filled, skipped or extended"
+}

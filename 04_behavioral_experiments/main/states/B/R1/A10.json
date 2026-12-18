@@ -1,0 +1,144 @@
+{
+ "condition": "B",
+ "run_id": "R1",
+ "agent_id": "A10",
+ "context": {
+  "人格": {
+   "人物與財務背景": {
+    "可投資金融資產": 3480000,
+    "基金申購方式": "ETF單筆買入為主",
+    "家庭責任與負債": "已婚無子女，房貸餘額350萬元，夫妻分攤",
+    "年齡": 35,
+    "年齡區間": "30–39",
+    "投資年資": 10,
+    "投資目標": "長期資產擴張",
+    "收入來源": "設備業務底薪及業績獎金",
+    "教育程度": "大學",
+    "曾接觸的投資商品": "半導體股、成長股、海外ETF、曾交易權證",
+    "每月可支配收入": 118333,
+    "每月必要支出": 76000,
+    "流動性與資金用途": "10年以上；房貸支出另行安排",
+    "目前資產配置": "現金與存款 15%；債券等防禦性資產 5%；股票與股票型ETF 80%",
+    "緊急預備金": 550000,
+    "職業／身分": "半導體設備業務",
+    "重大傷病證明": "否"
+   },
+   "風險特質控制值（1 至 5 分）": {
+    "本金保全優先度": 2,
+    "報酬追求程度": 4.9635,
+    "短期波動容忍度": 4.9759,
+    "損失容忍度": 5.0,
+    "持倉集中容忍度": 4,
+    "決策審慎程度": 4,
+    "金融知識程度": 5,
+    "商品複雜度容忍": 5
+   }
+  },
+  "各持股總成本含買進手續費（元）": {
+   "2330": "3422578.000000"
+  },
+  "應收配息合計（元）": "0",
+  "現金（元）": "67222.00191800",
+  "目前持股": {
+   "2330": 1400
+  },
+  "最近五個交易日的個人經驗": [
+   {
+    "decision_date": "2026-10-06",
+    "fill_date": "2026-10-07",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "台積電收盤2585元創新高，趨勢強勁且符合半導體專業背景，現金僅5.7萬無法有效加碼，選擇繼續持有。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "196422.000000",
+    "daily_return_pct": 0.0,
+    "equity_change": "0E-8"
+   },
+   {
+    "decision_date": "2026-10-07",
+    "fill_date": "2026-10-08",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "台積電收盤2585元創新高，趨勢強勁且符合半導體專業背景，現金僅5.7萬無法有效加碼，選擇繼續持有。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "147422.000000",
+    "daily_return_pct": -1.3292742535448088,
+    "equity_change": "-49000.00000000"
+   },
+   {
+    "decision_date": "2026-10-08",
+    "fill_date": "2026-10-12",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "台積電收盤2550元雖較前日微幅回調，但整體趨勢仍強勁且符合半導體專業背景，現金僅6.7萬無法有效加碼或分散，選擇繼續持有觀察。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "133422.000000",
+    "daily_return_pct": -0.384909141994012,
+    "equity_change": "-14000.00000000"
+   },
+   {
+    "decision_date": "2026-10-12",
+    "fill_date": "2026-10-13",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "台積電收盤2540元雖較前日微幅回調，但整體趨勢仍強勁且符合半導體專業背景，現金僅6.7萬無法有效加碼或分散，選擇繼續持有觀察。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "63422.000000",
+    "daily_return_pct": -1.9319820856393723,
+    "equity_change": "-70000.00000000"
+   },
+   {
+    "decision_date": "2026-10-13",
+    "fill_date": "2026-10-14",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "台積電收盤2490元雖較前日回調，但整體趨勢仍強勁且符合半導體專業背景，現金僅6.7萬無法有效加碼或分散，選擇繼續持有觀察。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "63422.000000",
+    "daily_return_pct": 0.0,
+    "equity_change": "0E-8"
+   }
+  ]
+ },
+ "memory_ids": null,
+ "num_ctx": 4096,
+ "info": {
+  "experiment_id": "ETFMEM_V4_B_PARTIAL_MULTIDIM_RPI_QWEN38_Q8",
+  "execution_id": "exec_20261208T145146Z_1d51d0ff",
+  "dynamic_risk": {
+   "報酬追求程度": 4.96350498272698,
+   "短期波動容忍度": 4.9758635226671615,
+   "損失容忍度": 5.0
+  }
+ }
+}

@@ -1,0 +1,144 @@
+Collecting pip
+  Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 12.6 MB/s eta 0:00:00
+Collecting setuptools
+  Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 KB 61.9 MB/s eta 0:00:00
+Collecting wheel
+  Downloading wheel-0.48.0-py3-none-any.whl (33 kB)
+Requirement already satisfied: packaging>=24.0 in ./.venv_b_v4/lib/python3.10/site-packages (from wheel) (26.4)
+Installing collected packages: wheel, setuptools, pip
+Successfully installed pip-26.3 setuptools-84.2.1 wheel-0.48.0
+Collecting ollama (from -r requirements_b_v4.txt (line 1))
+  Downloading ollama-0.6.5-py3-none-any.whl.metadata (8.0 kB)
+Collecting requests (from -r requirements_b_v4.txt (line 2))
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting httpx (from -r requirements_b_v4.txt (line 3))
+  Downloading httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+Requirement already satisfied: numpy in ./.venv_b_v4/lib/python3.10/site-packages (from -r requirements_b_v4.txt (line 4)) (2.2.6)
+Requirement already satisfied: pandas in ./.venv_b_v4/lib/python3.10/site-packages (from -r requirements_b_v4.txt (line 5)) (2.3.3)
+Requirement already satisfied: scipy in ./.venv_b_v4/lib/python3.10/site-packages (from -r requirements_b_v4.txt (line 6)) (1.15.3)
+Requirement already satisfied: statsmodels in ./.venv_b_v4/lib/python3.10/site-packages (from -r requirements_b_v4.txt (line 7)) (0.15.0)
+Requirement already satisfied: scikit-learn in ./.venv_b_v4/lib/python3.10/site-packages (from -r requirements_b_v4.txt (line 8)) (1.7.2)
+Requirement already satisfied: pydantic==2.14.3 in ./.venv_b_v4/lib/python3.10/site-packages (from -r requirements_b_v4.txt (line 9)) (2.14.3)
+Requirement already satisfied: openpyxl in ./.venv_b_v4/lib/python3.10/site-packages (from -r requirements_b_v4.txt (line 10)) (3.1.5)
+Requirement already satisfied: matplotlib in ./.venv_b_v4/lib/python3.10/site-packages (from -r requirements_b_v4.txt (line 11)) (3.10.9)
+Collecting seaborn (from -r requirements_b_v4.txt (line 12))
+  Downloading seaborn-0.13.2-py3-none-any.whl.metadata (5.4 kB)
+Collecting tqdm (from -r requirements_b_v4.txt (line 13))
+  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+Requirement already satisfied: pytest in ./.venv_b_v4/lib/python3.10/site-packages (from -r requirements_b_v4.txt (line 14)) (9.2.0)
+Collecting tenacity (from -r requirements_b_v4.txt (line 15))
+  Downloading tenacity-9.2.1-py3-none-any.whl.metadata (1.4 kB)
+Requirement already satisfied: pyarrow in ./.venv_b_v4/lib/python3.10/site-packages (from -r requirements_b_v4.txt (line 16)) (25.0.1)
+Requirement already satisfied: annotated-types>=0.6.0 in ./.venv_b_v4/lib/python3.10/site-packages (from pydantic==2.14.3->-r requirements_b_v4.txt (line 9)) (0.8.0)
+Requirement already satisfied: pydantic-core==2.50.4 in ./.venv_b_v4/lib/python3.10/site-packages (from pydantic==2.14.3->-r requirements_b_v4.txt (line 9)) (2.50.4)
+Requirement already satisfied: typing-extensions>=4.16.0 in ./.venv_b_v4/lib/python3.10/site-packages (from pydantic==2.14.3->-r requirements_b_v4.txt (line 9)) (4.16.0)
+Requirement already satisfied: typing-inspection>=0.4.4 in ./.venv_b_v4/lib/python3.10/site-packages (from pydantic==2.14.3->-r requirements_b_v4.txt (line 9)) (0.4.5)
+Collecting charset_normalizer<4,>=2 (from requests->-r requirements_b_v4.txt (line 2))
+  Downloading charset_normalizer-3.5.3-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+Collecting idna<4,>=2.5 (from requests->-r requirements_b_v4.txt (line 2))
+  Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests->-r requirements_b_v4.txt (line 2))
+  Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting certifi>=2023.5.7 (from requests->-r requirements_b_v4.txt (line 2))
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting anyio (from httpx->-r requirements_b_v4.txt (line 3))
+  Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Collecting httpcore==1.* (from httpx->-r requirements_b_v4.txt (line 3))
+  Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting h11>=0.16 (from httpcore==1.*->httpx->-r requirements_b_v4.txt (line 3))
+  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Requirement already satisfied: python-dateutil>=2.8.2 in ./.venv_b_v4/lib/python3.10/site-packages (from pandas->-r requirements_b_v4.txt (line 5)) (3.0.0)
+Requirement already satisfied: pytz>=2020.1 in ./.venv_b_v4/lib/python3.10/site-packages (from pandas->-r requirements_b_v4.txt (line 5)) (2026.6)
+Requirement already satisfied: tzdata>=2022.7 in ./.venv_b_v4/lib/python3.10/site-packages (from pandas->-r requirements_b_v4.txt (line 5)) (2026.6)
+Requirement already satisfied: patsy>=0.5.6 in ./.venv_b_v4/lib/python3.10/site-packages (from statsmodels->-r requirements_b_v4.txt (line 7)) (1.0.3)
+Requirement already satisfied: packaging>=21.3 in ./.venv_b_v4/lib/python3.10/site-packages (from statsmodels->-r requirements_b_v4.txt (line 7)) (26.4)
+Requirement already satisfied: formulaic>=1.1.0 in ./.venv_b_v4/lib/python3.10/site-packages (from statsmodels->-r requirements_b_v4.txt (line 7)) (1.2.2)
+Requirement already satisfied: joblib>=1.2.0 in ./.venv_b_v4/lib/python3.10/site-packages (from scikit-learn->-r requirements_b_v4.txt (line 8)) (1.6.0)
+Requirement already satisfied: threadpoolctl>=3.1.0 in ./.venv_b_v4/lib/python3.10/site-packages (from scikit-learn->-r requirements_b_v4.txt (line 8)) (3.8.0)
+Requirement already satisfied: et-xmlfile in ./.venv_b_v4/lib/python3.10/site-packages (from openpyxl->-r requirements_b_v4.txt (line 10)) (2.0.0)
+Requirement already satisfied: contourpy>=1.0.1 in ./.venv_b_v4/lib/python3.10/site-packages (from matplotlib->-r requirements_b_v4.txt (line 11)) (1.3.2)
+Requirement already satisfied: cycler>=0.10 in ./.venv_b_v4/lib/python3.10/site-packages (from matplotlib->-r requirements_b_v4.txt (line 11)) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in ./.venv_b_v4/lib/python3.10/site-packages (from matplotlib->-r requirements_b_v4.txt (line 11)) (4.65.0)
+Requirement already satisfied: kiwisolver>=1.3.1 in ./.venv_b_v4/lib/python3.10/site-packages (from matplotlib->-r requirements_b_v4.txt (line 11)) (1.5.1)
+Requirement already satisfied: pillow>=8 in ./.venv_b_v4/lib/python3.10/site-packages (from matplotlib->-r requirements_b_v4.txt (line 11)) (12.3.0)
+Requirement already satisfied: pyparsing>=3 in ./.venv_b_v4/lib/python3.10/site-packages (from matplotlib->-r requirements_b_v4.txt (line 11)) (3.3.3)
+Requirement already satisfied: exceptiongroup>=1 in ./.venv_b_v4/lib/python3.10/site-packages (from pytest->-r requirements_b_v4.txt (line 14)) (1.3.2)
+Requirement already satisfied: iniconfig>=2 in ./.venv_b_v4/lib/python3.10/site-packages (from pytest->-r requirements_b_v4.txt (line 14)) (2.3.1)
+Requirement already satisfied: pluggy<2,>=1.6 in ./.venv_b_v4/lib/python3.10/site-packages (from pytest->-r requirements_b_v4.txt (line 14)) (1.7.0)
+Requirement already satisfied: pygments>=2.15 in ./.venv_b_v4/lib/python3.10/site-packages (from pytest->-r requirements_b_v4.txt (line 14)) (2.21.0)
+Requirement already satisfied: tomli>=2 in ./.venv_b_v4/lib/python3.10/site-packages (from pytest->-r requirements_b_v4.txt (line 14)) (2.5.0)
+Requirement already satisfied: interface-meta>=1.2.0 in ./.venv_b_v4/lib/python3.10/site-packages (from formulaic>=1.1.0->statsmodels->-r requirements_b_v4.txt (line 7)) (2.0.1)
+Requirement already satisfied: narwhals>=1.17 in ./.venv_b_v4/lib/python3.10/site-packages (from formulaic>=1.1.0->statsmodels->-r requirements_b_v4.txt (line 7)) (2.30.0)
+Requirement already satisfied: wrapt>=1.0 in ./.venv_b_v4/lib/python3.10/site-packages (from formulaic>=1.1.0->statsmodels->-r requirements_b_v4.txt (line 7)) (2.5.2)
+Requirement already satisfied: cloudpickle>=3.0 in ./.venv_b_v4/lib/python3.10/site-packages (from joblib>=1.2.0->scikit-learn->-r requirements_b_v4.txt (line 8)) (3.1.3)
+Requirement already satisfied: six>=1.6 in ./.venv_b_v4/lib/python3.10/site-packages (from python-dateutil>=2.8.2->pandas->-r requirements_b_v4.txt (line 5)) (1.17.0)
+Downloading ollama-0.6.5-py3-none-any.whl (16 kB)
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading charset_normalizer-3.5.3-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+Downloading idna-3.21-py3-none-any.whl (69 kB)
+Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+Downloading httpx-0.29.0-py3-none-any.whl (73 kB)
+Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+Downloading seaborn-0.13.2-py3-none-any.whl (294 kB)
+Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+Downloading tenacity-9.2.1-py3-none-any.whl (32 kB)
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+Installing collected packages: urllib3, tqdm, tenacity, idna, h11, charset_normalizer, certifi, requests, httpcore, anyio, seaborn, httpx, ollama
+
+Successfully installed anyio-4.16.0 certifi-2026.11.20 charset_normalizer-3.5.3 h11-0.16.0 httpcore-1.0.9 httpx-0.29.0 idna-3.21 ollama-0.6.5 requests-2.34.2 seaborn-0.13.2 tenacity-9.2.1 tqdm-4.70.1 urllib3-2.8.0
+No broken requirements found.
+CAL 1 /375
+CAL 10 /375
+CAL 20 /375
+CAL 30 /375
+CAL 40 /375
+CAL 50 /375
+CAL 60 /375
+CAL 70 /375
+CAL 80 /375
+CAL 90 /375
+CAL 100 /375
+CAL 110 /375
+CAL 120 /375
+CAL 130 /375
+CAL 140 /375
+CAL 150 /375
+CAL 160 /375
+CAL 170 /375
+CAL 180 /375
+CAL 190 /375
+CAL 200 /375
+CAL 210 /375
+CAL 220 /375
+CAL 230 /375
+CAL 240 /375
+CAL 250 /375
+CAL 260 /375
+CAL 270 /375
+CAL 280 /375
+CAL 290 /375
+CAL 300 /375
+CAL 310 /375
+CAL 320 /375
+CAL 330 /375
+CAL 340 /375
+CAL 350 /375
+CAL 360 /375
+CAL 370 /375
+<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/coefficients.py:40: FutureWarning: Starting with pandas version 3.0 all arguments of to_excel except for the argument 'excel_writer' will be keyword-only.
+  pd.DataFrame(results).T.to_excel(w,'共同係數');resid.to_excel(w,'殘差',index=False)
+<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/coefficients.py:41: FutureWarning: Starting with pandas version 3.0 all arguments of to_excel except for the argument 'excel_writer' will be keyword-only.
+  ind.to_excel(w,'個別探索',index=False);ind.groupby(['PR','dimension']).beta.mean().to_excel(w,'PR探索')
+<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/coefficients.py:41: FutureWarning: Starting with pandas version 3.0 all arguments of to_excel except for the argument 'excel_writer' will be keyword-only.
+  ind.to_excel(w,'個別探索',index=False);ind.groupby(['PR','dimension']).beta.mean().to_excel(w,'PR探索')
+<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/coefficients.py:42: FutureWarning: Starting with pandas version 3.0 all arguments of to_excel except for the argument 'excel_writer' will be keyword-only.
+  agg.to_excel(w,'情境平均與重測標準差');resid.groupby(['dimension','scenario_return']).agg({'residual':['mean','std'],'delta':'mean'}).to_excel(w,'非線性與不對稱')
+<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/coefficients.py:42: FutureWarning: Starting with pandas version 3.0 all arguments of to_excel except for the argument 'excel_writer' will be keyword-only.
+  agg.to_excel(w,'情境平均與重測標準差');resid.groupby(['dimension','scenario_return']).agg({'residual':['mean','std'],'delta':'mean'}).to_excel(w,'非線性與不對稱')
+<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/coefficients.py:43: FutureWarning: Starting with pandas version 3.0 all arguments of to_excel except for the argument 'excel_writer' will be keyword-only.
+  raw[list(DIMS)].corr().to_excel(w,'維度相關');pd.DataFrame(neutral).to_excel(w,'中性評分與基線',index=False)
+375 calibrations frozen {'return_seeking': {'beta': 0.010114942528735635, 'cluster_se': 0.006230001695476828, 'ci95_cluster_t': [-0.002743149009499119, 0.02297303406697039], 'ci95_agent_bootstrap': [-0.002068965517241382, 0.02172413793103448], 'n_agent': 25, 'n_centered_nonzero': 100, 'at_floor': 6, 'at_ceiling': 0, 'mean_repeat_sd': 0.19812884118759108}, 'volatility_tolerance': {'beta': 0.006689655172413793, 'cluster_se': 0.005009336418989239, 'ci95_cluster_t': [-0.0036491070574489566, 0.017028417402276542], 'ci95_agent_bootstrap': [-0.0031034482758620684, 0.016206896551724137], 'n_agent': 25, 'n_centered_nonzero': 100, 'at_floor': 3, 'at_ceiling': 0, 'mean_repeat_sd': 0.24968880088553347}, 'loss_tolerance': {'beta': -0.015287356321839082, 'cluster_se': 0.00514498902365708, 'ci95_cluster_t': [-0.025906091767356882, -0.004668620876321281], 'ci95_agent_bootstrap': [-0.025057471264367814, -0.00517241379310345], 'n_agent': 25, 'n_centered_nonzero': 100, 'at_floor': 1, 'at_ceiling': 0, 'mean_repeat_sd': 0.28245362044680156}}

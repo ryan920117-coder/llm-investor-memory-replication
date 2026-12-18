@@ -1,0 +1,7 @@
+{
+  "group": "D3",
+  "chat": true,
+  "memory": "full",
+  "num_ctx": 65536,
+  "experiment_id": "ETFMEM_V4_D3_FULLMEMORY_CHAT_NOFILTER_MULTIDIM_RPI_QWEN38_Q8"
+}

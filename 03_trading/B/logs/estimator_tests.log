@@ -1,0 +1,22 @@
+.                                                                        [100%]
+=============================== warnings summary ===============================
+test_estimation_v4.py::test_three_known_synthetic_slopes
+  <SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/coefficients.py:40: FutureWarning: Starting with pandas version 3.0 all arguments of to_excel except for the argument 'excel_writer' will be keyword-only.
+    pd.DataFrame(results).T.to_excel(w,'共同係數');resid.to_excel(w,'殘差',index=False)
+
+test_estimation_v4.py::test_three_known_synthetic_slopes
+test_estimation_v4.py::test_three_known_synthetic_slopes
+  <SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/coefficients.py:41: FutureWarning: Starting with pandas version 3.0 all arguments of to_excel except for the argument 'excel_writer' will be keyword-only.
+    ind.to_excel(w,'個別探索',index=False);ind.groupby(['PR','dimension']).beta.mean().to_excel(w,'PR探索')
+
+test_estimation_v4.py::test_three_known_synthetic_slopes
+test_estimation_v4.py::test_three_known_synthetic_slopes
+  <SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/coefficients.py:42: FutureWarning: Starting with pandas version 3.0 all arguments of to_excel except for the argument 'excel_writer' will be keyword-only.
+    agg.to_excel(w,'情境平均與重測標準差');resid.groupby(['dimension','scenario_return']).agg({'residual':['mean','std'],'delta':'mean'}).to_excel(w,'非線性與不對稱')
+
+test_estimation_v4.py::test_three_known_synthetic_slopes
+  <SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/coefficients.py:43: FutureWarning: Starting with pandas version 3.0 all arguments of to_excel except for the argument 'excel_writer' will be keyword-only.
+    raw[list(DIMS)].corr().to_excel(w,'維度相關');pd.DataFrame(neutral).to_excel(w,'中性評分與基線',index=False)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+1 passed, 6 warnings in 2.67s

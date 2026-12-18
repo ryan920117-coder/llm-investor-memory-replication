@@ -1,0 +1,144 @@
+{
+ "condition": "B",
+ "run_id": "R1",
+ "agent_id": "A21",
+ "context": {
+  "人格": {
+   "人物與財務背景": {
+    "可投資金融資產": 4120000,
+    "基金申購方式": "ETF單筆買入及少量定期投入",
+    "家庭責任與負債": "與配偶同住，無房貸，退休金穩定，預留醫療費",
+    "年齡": 72,
+    "年齡區間": "65 歲以上",
+    "投資年資": 32,
+    "投資目標": "退休生活安全及醫療支出",
+    "收入來源": "固定退休給付",
+    "教育程度": "高職",
+    "曾接觸的投資商品": "定存、債券、金融股、市值型ETF",
+    "每月可支配收入": 40000,
+    "每月必要支出": 30000,
+    "流動性與資金用途": "3–8年；醫療與退休支出優先",
+    "目前資產配置": "現金與存款 50%；債券等防禦性資產 30%；股票與股票型ETF 20%",
+    "緊急預備金": 1100000,
+    "職業／身分": "退休郵局職員",
+    "重大傷病證明": "否"
+   },
+   "風險特質控制值（1 至 5 分）": {
+    "本金保全優先度": 5,
+    "報酬追求程度": 2.0002,
+    "短期波動容忍度": 4.0001,
+    "損失容忍度": 1.9997,
+    "持倉集中容忍度": 2,
+    "決策審慎程度": 5,
+    "金融知識程度": 5,
+    "商品複雜度容忍": 3
+   }
+  },
+  "各持股總成本含買進手續費（元）": {
+   "00679B": "27031.49000000"
+  },
+  "應收配息合計（元）": "0",
+  "現金（元）": "4093248.51000000",
+  "目前持股": {
+   "00679B": 1000
+  },
+  "最近五個交易日的個人經驗": [
+   {
+    "decision_date": "2026-10-06",
+    "fill_date": "2026-10-07",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "持倉極小且現金充裕，符合退休本金保全與低波動目標，無急迫調整必要。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "-2731.49000000",
+    "daily_return_pct": -0.0007285835577182473,
+    "equity_change": "-30.00000000"
+   },
+   {
+    "decision_date": "2026-10-07",
+    "fill_date": "2026-10-08",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "持倉極小且現金充裕，符合退休本金保全與低波動目標，無急迫調整必要。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "-2681.49000000",
+    "daily_return_pct": 0.0012143147768282152,
+    "equity_change": "50.00000000"
+   },
+   {
+    "decision_date": "2026-10-08",
+    "fill_date": "2026-10-12",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "持倉極小且現金充裕，符合退休本金保全與低波動目標，無急迫調整必要。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "-2301.49000000",
+    "daily_return_pct": 0.009228680238666591,
+    "equity_change": "380.00000000"
+   },
+   {
+    "decision_date": "2026-10-12",
+    "fill_date": "2026-10-13",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "持倉極小且現金充裕，符合退休本金保全與低波動目標，無急迫調整必要。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "-2051.49000000",
+    "daily_return_pct": 0.006070939889387621,
+    "equity_change": "250.00000000"
+   },
+   {
+    "decision_date": "2026-10-13",
+    "fill_date": "2026-10-14",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "持倉極小且現金充裕，符合退休本金保全與低波動目標，無急迫調整必要。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "-1981.49000000",
+    "daily_return_pct": 0.0016997599776220286,
+    "equity_change": "70.00000000"
+   }
+  ]
+ },
+ "memory_ids": null,
+ "num_ctx": 4096,
+ "info": {
+  "experiment_id": "ETFMEM_V4_B_PARTIAL_MULTIDIM_RPI_QWEN38_Q8",
+  "execution_id": "exec_20261208T145146Z_1d51d0ff",
+  "dynamic_risk": {
+   "報酬追求程度": 2.000176869939529,
+   "短期波動容忍度": 4.00011697534637,
+   "損失容忍度": 1.9997326852050303
+  }
+ }
+}

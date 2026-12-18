@@ -1,0 +1,106 @@
+{
+  "module": "Behavioral Finance Validation",
+  "module_version": "BFV1",
+  "prompt_version": "BFV1-P1",
+  "scenario_version": "BFV1-S1",
+  "master_seed": 20261217,
+  "model": "qwen3.8:27b-q8_0",
+  "model_digest": "8f5fb6b71ea00052cbe8545738c55ce61112c4e571cb60ca4dad00b131766039",
+  "endpoint": "http://127.0.0.1:11568",
+  "endpoint_note": "personal BFV1 endpoint on GPU 1 (RTX A6000) started by scripts/bf_endpoint.py after user approval 2026-12-17; first attempt on the existing GPU-0 endpoint 11558 stopped because GPU 0 had ~7 GB free (model 81% on CPU)",
+  "think": false,
+  "stream": false,
+  "temperature": 0.2,
+  "temperature_source": "A formal config params.temperature (01_Experiment_Config.json)",
+  "conditions": {
+    "ORIG": {
+      "label": "\u539f\u59cb\u4eba\u683c",
+      "num_ctx": 4096,
+      "num_predict": 384,
+      "experiments": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06"
+      ]
+    },
+    "A": {
+      "label": "A \u7121\u8a18\u61b6",
+      "num_ctx": 4096,
+      "num_predict": 384,
+      "experiments": [
+        "E01",
+        "E02",
+        "E03",
+        "E06"
+      ]
+    },
+    "B": {
+      "label": "B \u4e94\u65e5\u8a18\u61b6",
+      "num_ctx": null,
+      "num_predict": 384,
+      "experiments": [
+        "E01",
+        "E02",
+        "E06"
+      ]
+    },
+    "C2": {
+      "label": "C2 \u5b8c\u5168\u8a18\u61b6",
+      "num_ctx": 32768,
+      "num_predict": 768,
+      "experiments": [
+        "E01",
+        "E02",
+        "E03",
+        "E06"
+      ]
+    },
+    "D3": {
+      "label": "D3 \u5b8c\u5168\u8a18\u61b6\uff0b\u804a\u5929",
+      "num_ctx": 65536,
+      "num_predict": 768,
+      "experiments": [
+        "E01",
+        "E02",
+        "E03",
+        "E06"
+      ]
+    }
+  },
+  "num_ctx_note": "each condition uses its formal num_ctx/num_predict; B num_ctx is read from B's formal config at build time",
+  "repetitions": 3,
+  "run_for_repetition": {
+    "1": "R1",
+    "2": "R2",
+    "3": "R3"
+  },
+  "retry": {
+    "max_technical_retries": 3,
+    "backoff_seconds": [
+      10,
+      30,
+      90
+    ],
+    "request_timeout_seconds": 600
+  },
+  "benchmark": {
+    "jobs": 100,
+    "per_experiment": {
+      "E01": 24,
+      "E02": 21,
+      "E03": 10,
+      "E04": 21,
+      "E05": 14,
+      "E06": 10
+    },
+    "concurrency_levels": [
+      1,
+      2,
+      3
+    ]
+  },
+  "gpu_min_vram_share": 0.95
+}

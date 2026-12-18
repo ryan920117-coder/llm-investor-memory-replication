@@ -1,0 +1,70 @@
+{
+ "time": "2026-12-18 00:03:20",
+ "existing_E06_final_by_group": {
+  "ORIG": {
+   "final": 225,
+   "success": 225
+  },
+  "A": {
+   "final": 225,
+   "success": 225
+  },
+  "B": {
+   "final": 225,
+   "success": 225
+  },
+  "C2": {
+   "final": 225,
+   "success": 225
+  },
+  "D3": {
+   "final": 225,
+   "success": 225
+  }
+ },
+ "existing_E04_final_by_group": {
+  "ORIG": {
+   "final": 450,
+   "success": 450
+  },
+  "A": {
+   "final": 0,
+   "success": 0
+  },
+  "B": {
+   "final": 0,
+   "success": 0
+  },
+  "C2": {
+   "final": 0,
+   "success": 0
+  },
+  "D3": {
+   "final": 0,
+   "success": 0
+  }
+ },
+ "missing_state_checkpoints": [],
+ "E04_design_issues": [],
+ "equivalence_check_failures": 0,
+ "E06_wording_notes": [
+  "decision codes: existing E06 used OPTION_A/OPTION_B/OPTION_C (assigned after shuffling, mapping saved in option_order); the 2026-12-18 text writes A/B/C",
+  "scenario text does not repeat \"no transaction cost / tax\" or \"probabilities are known and credible\"; the wording is identical across the three prior conditions",
+  "amounts, options, expected values (0) and standard deviations (10,000) match the 2026-12-18 specification; backend meanings SAFE / RISK_NO_BREAK_EVEN / RISK_BREAK_EVEN = SAFE / RISK_1 / RISK_2"
+ ],
+ "A_framing": "Not Tested (A was not planned for E04 in the main run and is not added by this supplement)",
+ "architecture_note": "C2/D3 states follow the formal programs: full memory (all 60 day records + all reflections; D3 also cited chat), no FinMem retrieval step exists in the formal C2/D3 code",
+ "new_inferences_needed": {
+  "E04_B": 450,
+  "E04_C2": 450,
+  "E04_D3": 450,
+  "E06": 0
+ },
+ "estimate_minutes": {
+  "B": 20.3,
+  "C2": 48.5,
+  "D3": 46.4,
+  "total": 115.2
+ },
+ "estimate_basis": "main-run latencies: B mean per job; C2/D3 first job of a block + 5 cached jobs (6 E04 scenarios per agent-run block)"
+}

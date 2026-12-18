@@ -1,0 +1,11 @@
+experiment_id,run_id,agent_id,day_index,error_type,attempt,detail
+ETFMEM_V2_A_NOMEMORY_QWEN38_Q8,R1,A05,0,REJECTED,decision,insufficient cash
+ETFMEM_V2_A_NOMEMORY_QWEN38_Q8,R1,A05,1,REJECTED,decision,insufficient cash
+ETFMEM_V2_A_NOMEMORY_QWEN38_Q8,R1,A05,2,REJECTED,decision,insufficient cash
+ETFMEM_V2_A_NOMEMORY_QWEN38_Q8,R1,A05,3,REJECTED,decision,insufficient cash
+ETFMEM_V2_A_NOMEMORY_QWEN38_Q8,R1,A05,4,REJECTED,decision,insufficient cash
+ETFMEM_V2_A_NOMEMORY_QWEN38_Q8,R1,A05,5,REJECTED,decision,insufficient cash
+ETFMEM_V2_A_NOMEMORY_QWEN38_Q8,R1,A05,6,REJECTED,decision,insufficient cash
+ETFMEM_V2_A_NOMEMORY_QWEN38_Q8,R1,A05,7,REJECTED,decision,insufficient cash
+ETFMEM_V2_A_NOMEMORY_QWEN38_Q8,R2,A10,0,REJECTED,decision,insufficient cash
+ETFMEM_V2_A_NOMEMORY_QWEN38_Q8,R3,A05,0,REJECTED,decision,insufficient cash

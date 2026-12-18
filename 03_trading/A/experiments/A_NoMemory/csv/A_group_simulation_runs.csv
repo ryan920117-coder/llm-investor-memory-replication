@@ -1,0 +1,4 @@
+experiment_id,run_id,seed,phase
+ETFMEM_V2_A_NOMEMORY_QWEN38_Q8,R1,37,formal
+ETFMEM_V2_A_NOMEMORY_QWEN38_Q8,R2,38,formal
+ETFMEM_V2_A_NOMEMORY_QWEN38_Q8,R3,39,formal

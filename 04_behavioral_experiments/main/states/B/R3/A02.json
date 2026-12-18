@@ -1,0 +1,144 @@
+{
+ "condition": "B",
+ "run_id": "R3",
+ "agent_id": "A02",
+ "context": {
+  "人格": {
+   "人物與財務背景": {
+    "可投資金融資產": 520000,
+    "基金申購方式": "定期定額ETF；曾單筆申購債券基金",
+    "家庭責任與負債": "租屋，尚有學貸8萬元，收入含輪班津貼",
+    "年齡": 27,
+    "年齡區間": "22–29",
+    "投資年資": 3,
+    "投資目標": "累積購屋頭期款並保留長期投資",
+    "收入來源": "護理薪資及輪班津貼",
+    "教育程度": "大學",
+    "曾接觸的投資商品": "市值型ETF、定存、債券基金",
+    "每月可支配收入": 53333,
+    "每月必要支出": 36500,
+    "流動性與資金用途": "3–5年內準備頭期款，近期還款及租金需可動用",
+    "目前資產配置": "現金與存款 45%；債券等防禦性資產 20%；股票與股票型ETF 35%",
+    "緊急預備金": 200000,
+    "職業／身分": "醫院護理師",
+    "重大傷病證明": "否"
+   },
+   "風險特質控制值（1 至 5 分）": {
+    "本金保全優先度": 4,
+    "報酬追求程度": 2.0007,
+    "短期波動容忍度": 2.0005,
+    "損失容忍度": 1.9989,
+    "持倉集中容忍度": 2,
+    "決策審慎程度": 4,
+    "金融知識程度": 3,
+    "商品複雜度容忍": 2
+   }
+  },
+  "各持股總成本含買進手續費（元）": {
+   "00679B": "13515.74500000"
+  },
+  "應收配息合計（元）": "0",
+  "現金（元）": "506624.25500000",
+  "目前持股": {
+   "00679B": 500
+  },
+  "最近五個交易日的個人經驗": [
+   {
+    "decision_date": "2026-10-06",
+    "fill_date": "2026-10-07",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "本金保全優先且風險容忍度極低，現持債券ETF符合防禦策略，現金充裕無需調整。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "-1365.74500000",
+    "daily_return_pct": -0.0028913474701784255,
+    "equity_change": "-15.00000000"
+   },
+   {
+    "decision_date": "2026-10-07",
+    "fill_date": "2026-10-08",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "本金保全優先且風險容忍度極低，現持債券ETF符合防禦策略，現金充裕無需調整。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "-1340.74500000",
+    "daily_return_pct": 0.004819051785829272,
+    "equity_change": "25.00000000"
+   },
+   {
+    "decision_date": "2026-10-08",
+    "fill_date": "2026-10-12",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "本金保全優先且風險容忍度極低，現持債券ETF符合防禦策略，現金充裕無需調整。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "-1150.74500000",
+    "daily_return_pct": 0.03662302868958438,
+    "equity_change": "190.00000000"
+   },
+   {
+    "decision_date": "2026-10-12",
+    "fill_date": "2026-10-13",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "本金保全優先且風險容忍度極低，現持債券ETF符合防禦策略，現金充裕無需調整。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "-1025.74500000",
+    "daily_return_pct": 0.024085277064165807,
+    "equity_change": "125.00000000"
+   },
+   {
+    "decision_date": "2026-10-13",
+    "fill_date": "2026-10-14",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "本金保全優先且風險容忍度極低，現持債券ETF符合防禦策略，現金充裕無需調整。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "-990.74500000",
+    "daily_return_pct": 0.006742253687485426,
+    "equity_change": "35.00000000"
+   }
+  ]
+ },
+ "memory_ids": null,
+ "num_ctx": 4096,
+ "info": {
+  "experiment_id": "ETFMEM_V4_B_PARTIAL_MULTIDIM_RPI_QWEN38_Q8",
+  "execution_id": "exec_20261208T145146Z_1d51d0ff",
+  "dynamic_risk": {
+   "報酬追求程度": 2.000701899523795,
+   "短期波動容忍度": 2.000464210821419,
+   "損失容忍度": 1.9989391745833551
+  }
+ }
+}

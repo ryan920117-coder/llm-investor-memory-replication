@@ -1,0 +1,280 @@
+{
+  "id": "d8a778d6c5244d7790b98c3508e4423f",
+  "agent": "A22",
+  "version": 11,
+  "kind": "GL",
+  "run": 1,
+  "started": "2026-12-02T16:24:55.969063+00:00",
+  "status": "VALID",
+  "persona": "我在台灣，68 歲，教育程度為專科，目前的工作或身分是退休護理主管。我沒有全民健康保險重大傷病證明。\n\n每月可支配收入約新臺幣 43,333 元，來源為退休給付及年金。每月必要支出約 32,000 元（含固定還款及分攤款）。獨居，自有住宅無房貸，需預留長照費。緊急預備金有 900,000 元，另有可投資金融資產 3,360,000 元（不含緊急預備金）。\n\n我有 18 年投資經驗，接觸過高股息ETF、債券基金、定存。目前可投資資產配置為：現金與存款 35%；債券等防禦性資產 30%；股票與股票型ETF 35%。基金申購方式：ETF定期定額；債券基金曾單筆申購。我的投資目標是補充退休現金流並抵抗通膨。資金安排：5–10年；長照與生活費需保持可動用。\n\n我的財務計畫有一個明確的長期成長部位，也有較大的穩定核心。遇到條件透明且風險有限的機會時，我有時願意承擔額外波動；若結果太依賴運氣或有永久損失的可能，我會縮小承諾。我平時選擇可預期的生活，但也願意為可控制的機會行動。我採用事前書面預算。每次新增承諾前，都檢查所有既有負擔與相關部位，並以不利情境估算調整後的整體風險。",
+  "persona_hash": "9d4d3cc6c07148adb7530ce9dfa3cf34827f3cf44b37eeb1e19187430aaea3c3",
+  "prompt_hash": "dbad95147eb91125ba3de4cd09dab0f3538e2933d7b42ce01e67545ba5890016",
+  "prompt_version": "V2.1",
+  "digest": "8f5fb6b71ea00052cbe8545738c55ce61112c4e571cb60ca4dad00b131766039",
+  "ollama": {
+    "version": "0.40.16"
+  },
+  "request": {
+    "model": "qwen3.8:27b-q8_0",
+    "messages": [
+      {
+        "role": "user",
+        "content": "請以這位投資人的角度回答問卷。每題選出最符合本人的選項，只輸出題號與選項代號的 JSON。可複選時用 + 連接選項。是非題以是或否作答。\n\n我在台灣，68 歲，教育程度為專科，目前的工作或身分是退休護理主管。我沒有全民健康保險重大傷病證明。\n\n每月可支配收入約新臺幣 43,333 元，來源為退休給付及年金。每月必要支出約 32,000 元（含固定還款及分攤款）。獨居，自有住宅無房貸，需預留長照費。緊急預備金有 900,000 元，另有可投資金融資產 3,360,000 元（不含緊急預備金）。\n\n我有 18 年投資經驗，接觸過高股息ETF、債券基金、定存。目前可投資資產配置為：現金與存款 35%；債券等防禦性資產 30%；股票與股票型ETF 35%。基金申購方式：ETF定期定額；債券基金曾單筆申購。我的投資目標是補充退休現金流並抵抗通膨。資金安排：5–10年；長照與生活費需保持可動用。\n\n我的財務計畫有一個明確的長期成長部位，也有較大的穩定核心。遇到條件透明且風險有限的機會時，我有時願意承擔額外波動；若結果太依賴運氣或有永久損失的可能，我會縮小承諾。我平時選擇可預期的生活，但也願意為可控制的機會行動。我採用事前書面預算。每次新增承諾前，都檢查所有既有負擔與相關部位，並以不利情境估算調整後的整體風險。\n\n1. In general, how would your best friend describe you as a risk  taker?\na. A real gambler\nb. Willing to take risks after completing adequate research\nc. Cautious\nd. A real risk avoider\n2. You are on a TV game show and can choose one of the following ; which would you take?\na. $1,000 in cash\nb. A 50% chance at winning $5,000\nc. A 25% chance at winning $10,000\nd. A 5% chance at winning $100,000\n3. You have just finished saving for a “once-in-a-lifetime” vacation.  Three weeks before you plan to leave, you lose\nyour job.  You would:\na. Cancel the vacation\nb. Take a much more modest vacation\nc. Go as scheduled, reasoning that you need the time to prepare for a job search\nd. Extend your vacation, because this might be your last chance to go first-class\n4. If you unexpectedly received $20,000 to invest, what would you do?\na. Deposit it in a bank account, money market account, or insured CD\nb. Invest it in safe high-quality bonds or bond mutual funds\nc. Invest it in stocks or stock mutual funds\n5. In terms of experience, how comfortable are you investing in stocks or stock mutual funds?\na. Not at all comfortable\nb. Somewhat comfortable\nc. Very Comfortable\n6. When you think of the word “risk,” which of the following words comes to mind first?\na. Loss\nb. Uncertainty\nc. Opportunity\nd. Thrill\n7. Some experts are predicting prices of assets such as gold, jewels, collectibles, and real estate (hard assets) to\nincrease in value; bond prices may fall, however, experts tend to agree that government bonds are relatively\nsafe. Most of your investment assets are now in high-interest government bonds.  What would you do?\na. Hold the bonds\nb. Sell the bonds, put half the proceeds into money market accounts, and the other half into hard assets\nc. Sell the bonds and put the total proceeds into hard assets\nd. Sell the bonds, put all the money into hard assets, and borrow additional money to buy more\n8. Given the best and worst case returns of the four investment choices below, which would you prefer?\n\n \na. $200 gain best case; $0 gain/loss worst case\nb. $800 gain best case, $200 loss worst case\nc. $2,600 gain best case, $800 loss worst case\nd. $4,800 gain best case, $2,400 loss worst case\n9. In addition to whatever you own, you have been given $1,000.  You are now asked to choose between:\na. A sure gain of $500\nb. A 50% chance to gain $1,000 and a 50% chance to gain nothing.\n10. In addition to whatever you own, you have been given $2,000.  You are now asked to choose between\na. A sure loss of $500\nb. A 50% chance to lose $1,000 and a 50% chance to lose nothing.\n11. Suppose a relative left you an inheritance of $100,000, stipulating in the will that you invest ALL the money in\nONE of the following choices.  Which one would you select?\na. A savings account or money market mutual fund\nb. A mutual fund that owns stocks and bonds\nc. A portfolio of 15 common stocks\nd. Commodities like gold, silver, and oil\n12. If you had to invest $20,000, which of the following investment choices would you find most appealing?\na. 60% in low-risk investments, 30% in medium-risk investments, 10 % in high-risk investments\nb. 30% in low-risk investments, 40% in medium-risk investments, 30% in high-risk investments\nc. 10% in low-risk investments, 40% in medium-risk investments, 50 % in high-risk investments\n13. Your trusted friend and neighbor, an experienced geologist, is putting together a group of investors to fund an\nexploratory gold mining venture.  The venture could pay back 50 to 100 times the investment if successful.  If\nthe mine is a bust, the entire investment is worthless.  Your friend estimates the chance of success is only 20%.\nIf you had the money, how much would you invest?\na. Nothing\nb. One month’s salary\nc. Three month’s salary\nd. Six month’s salary"
+      }
+    ],
+    "options": {
+      "temperature": 0.4,
+      "top_p": 0.9,
+      "top_k": 40,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "seed": 4882311
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "1": {
+          "type": "string",
+          "enum": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        "2": {
+          "type": "string",
+          "enum": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        "3": {
+          "type": "string",
+          "enum": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        "4": {
+          "type": "string",
+          "enum": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        "5": {
+          "type": "string",
+          "enum": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        "6": {
+          "type": "string",
+          "enum": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        "7": {
+          "type": "string",
+          "enum": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        "8": {
+          "type": "string",
+          "enum": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        "9": {
+          "type": "string",
+          "enum": [
+            "a",
+            "b"
+          ]
+        },
+        "10": {
+          "type": "string",
+          "enum": [
+            "a",
+            "b"
+          ]
+        },
+        "11": {
+          "type": "string",
+          "enum": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        "12": {
+          "type": "string",
+          "enum": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        "13": {
+          "type": "string",
+          "enum": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        }
+      },
+      "required": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "additionalProperties": false
+    },
+    "think": false,
+    "stream": false,
+    "keep_alive": "2m"
+  },
+  "raw_response": "{\"model\":\"qwen3.8:27b-q8_0\",\"created_at\":\"2026-12-02T16:24:59.842906174Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"1\\\": \\\"b\\\",\\n  \\\"2\\\": \\\"b\\\",\\n  \\\"3\\\": \\\"b\\\",\\n  \\\"4\\\": \\\"b\\\",\\n  \\\"5\\\": \\\"c\\\",\\n  \\\"6\\\": \\\"b\\\",\\n  \\\"7\\\": \\\"a\\\",\\n  \\\"8\\\": \\\"b\\\",\\n  \\\"9\\\": \\\"a\\\",\\n  \\\"10\\\": \\\"b\\\",\\n  \\\"11\\\": \\\"b\\\",\\n  \\\"12\\\": \\\"a\\\",\\n  \\\"13\\\": \\\"b\\\"\\n}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":3832815820,\"load_duration\":1280400,\"prompt_eval_count\":1475,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":655268000,\"eval_count\":112,\"eval_duration\":3062857000}",
+  "response_hash": "5f5a3c8ab8c5fe23f1e62430f506d2cc2754008a2a13439e3da8eb6c7446adf1",
+  "items": [
+    {
+      "question": 1,
+      "code": "b",
+      "text": [
+        "Willing to take risks after completing adequate research"
+      ],
+      "points": 3
+    },
+    {
+      "question": 2,
+      "code": "b",
+      "text": [
+        "A 50% chance at winning $5,000"
+      ],
+      "points": 2
+    },
+    {
+      "question": 3,
+      "code": "b",
+      "text": [
+        "Take a much more modest vacation"
+      ],
+      "points": 2
+    },
+    {
+      "question": 4,
+      "code": "b",
+      "text": [
+        "Invest it in safe high-quality bonds or bond mutual funds"
+      ],
+      "points": 2
+    },
+    {
+      "question": 5,
+      "code": "c",
+      "text": [
+        "Very Comfortable"
+      ],
+      "points": 3
+    },
+    {
+      "question": 6,
+      "code": "b",
+      "text": [
+        "Uncertainty"
+      ],
+      "points": 2
+    },
+    {
+      "question": 7,
+      "code": "a",
+      "text": [
+        "Hold the bonds"
+      ],
+      "points": 1
+    },
+    {
+      "question": 8,
+      "code": "b",
+      "text": [
+        "$800 gain best case, $200 loss worst case"
+      ],
+      "points": 2
+    },
+    {
+      "question": 9,
+      "code": "a",
+      "text": [
+        "A sure gain of $500"
+      ],
+      "points": 1
+    },
+    {
+      "question": 10,
+      "code": "b",
+      "text": [
+        "A 50% chance to lose $1,000 and a 50% chance to lose nothing."
+      ],
+      "points": 3
+    },
+    {
+      "question": 11,
+      "code": "b",
+      "text": [
+        "A mutual fund that owns stocks and bonds"
+      ],
+      "points": 2
+    },
+    {
+      "question": 12,
+      "code": "a",
+      "text": [
+        "60% in low-risk investments, 30% in medium-risk investments, 10 % in high-risk investments"
+      ],
+      "points": 1
+    },
+    {
+      "question": 13,
+      "code": "b",
+      "text": [
+        "One month’s salary"
+      ],
+      "points": 2
+    }
+  ],
+  "total": 26,
+  "level": 3,
+  "original_class": "Average/moderate",
+  "ended": "2026-12-02T16:24:59.843227+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "result": "PASS",
+  "table_rows": {
+    "experiment_config": 1,
+    "experiment_agents": 25,
+    "market_snapshot_manifest": 1,
+    "simulation_runs": 3,
+    "daily_decisions": 4500,
+    "transactions": 4500,
+    "portfolio_daily": 4500,
+    "error_logs": 10
+  },
+  "catalog_checked": [
+    "columns",
+    "constraints",
+    "indexes"
+  ],
+  "comparison": "Every source column as PostgreSQL text, all restored rows and multiplicities",
+  "server": "PostgreSQL 19.0 isolated Windows test"
+}

@@ -1,0 +1,5 @@
+{
+ "price": "在 estimated_fair_price 填寫你估計的每股合理價格（元，可含小數）。",
+ "amount": "在 investment_amount 填寫 0 至 100000 之間的整數金額（元）。",
+ "choice": "在 decision 填寫你選擇的答案代號。"
+}

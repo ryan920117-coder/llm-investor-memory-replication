@@ -1,0 +1,8 @@
+{
+ "time": "20261217T154303",
+ "records": 1,
+ "job_ids": [
+  "ORIG|E01_S07|A13|r1"
+ ],
+ "reason": "inference ran with 5.5 of 29.6 GB in VRAM on GPU 0 (rest on CPU); runner stopped; re-run on GPU 1 so every formal answer shares the same hardware placement. Kept here, not deleted."
+}

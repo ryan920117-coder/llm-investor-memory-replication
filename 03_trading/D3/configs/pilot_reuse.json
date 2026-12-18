@@ -1,0 +1,4 @@
+{
+  "source": "<SERVER_HOME>/SinoPac_Financial_Research/experiments/D3_FullMemory_Chat_NoFilter_V4/exec_20261214_11dee14b",
+  "reason": "user 2026-12-14: no new pilot; only num_ctx changes (32768 -> 65536) because D3 prompts grew ~450 tokens/day; the source pilot passed (300/300) with identical code"
+}

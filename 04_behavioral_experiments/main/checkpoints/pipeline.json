@@ -1,0 +1,45 @@
+{
+ "done": [
+  "states",
+  "jobs",
+  "smoke",
+  "resume_check",
+  "benchmark",
+  "formal",
+  "analysis"
+ ],
+ "log": [
+  {
+   "step": "states",
+   "time": "2026-12-17 15:36:47"
+  },
+  {
+   "step": "jobs",
+   "time": "2026-12-17 15:36:49"
+  },
+  {
+   "step": "smoke",
+   "time": "2026-12-17 15:44:20",
+   "jobs": 10,
+   "max_input_tokens": 28801
+  },
+  {
+   "step": "resume_check",
+   "time": "2026-12-17 15:44:20",
+   "records": 10
+  },
+  {
+   "step": "benchmark",
+   "time": "2026-12-17 15:48:00",
+   "chosen": 1
+  },
+  {
+   "step": "formal",
+   "time": "2026-12-17 23:06:16"
+  },
+  {
+   "step": "analysis",
+   "time": "2026-12-17 23:08:16"
+  }
+ ]
+}

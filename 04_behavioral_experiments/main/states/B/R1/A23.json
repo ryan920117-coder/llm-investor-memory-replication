@@ -1,0 +1,144 @@
+{
+ "condition": "B",
+ "run_id": "R1",
+ "agent_id": "A23",
+ "context": {
+  "人格": {
+   "人物與財務背景": {
+    "可投資金融資產": 6750000,
+    "基金申購方式": "ETF定期及單筆買入",
+    "家庭責任與負債": "與配偶同住，無房貸，退休收入能覆蓋基本支出",
+    "年齡": 75,
+    "年齡區間": "65 歲以上",
+    "投資年資": 35,
+    "投資目標": "兼顧退休生活、通膨及資產傳承",
+    "收入來源": "退休給付及年金",
+    "教育程度": "大學",
+    "曾接觸的投資商品": "市值型ETF、金融股、傳產股、債券ETF",
+    "每月可支配收入": 55000,
+    "每月必要支出": 37000,
+    "流動性與資金用途": "8–12年；退休日常支出可由退休收入支持",
+    "目前資產配置": "現金與存款 25%；債券等防禦性資產 25%；股票與股票型ETF 50%",
+    "緊急預備金": 1500000,
+    "職業／身分": "退休機械工程師",
+    "重大傷病證明": "否"
+   },
+   "風險特質控制值（1 至 5 分）": {
+    "本金保全優先度": 3,
+    "報酬追求程度": 2.9999,
+    "短期波動容忍度": 3.0,
+    "損失容忍度": 3.0001,
+    "持倉集中容忍度": 2,
+    "決策審慎程度": 4,
+    "金融知識程度": 5,
+    "商品複雜度容忍": 3
+   }
+  },
+  "各持股總成本含買進手續費（元）": {
+   "0050": "10039.01000000"
+  },
+  "應收配息合計（元）": "0",
+  "現金（元）": "6740020.99000000",
+  "目前持股": {
+   "0050": 100
+  },
+  "最近五個交易日的個人經驗": [
+   {
+    "decision_date": "2026-10-06",
+    "fill_date": "2026-10-07",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "持倉極輕且現金充裕，符合75歲退休工程師求穩及資產傳承目標，暫不進行額外交易。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "1565.99000000",
+    "daily_return_pct": -0.000666501671462519,
+    "equity_change": "-45.00000000"
+   },
+   {
+    "decision_date": "2026-10-07",
+    "fill_date": "2026-10-08",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "持倉極輕且現金充裕，符合75歲退休工程師求穩及資產傳承目標，暫不進行額外交易。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "1455.99000000",
+    "daily_return_pct": -0.0016292371669124402,
+    "equity_change": "-110.00000000"
+   },
+   {
+    "decision_date": "2026-10-08",
+    "fill_date": "2026-10-12",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "持倉極輕且現金充裕，符合75歲退休工程師求穩及資產傳承目標，暫不進行額外交易。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "1440.99000000",
+    "daily_return_pct": -0.0002221723242930511,
+    "equity_change": "-15.00000000"
+   },
+   {
+    "decision_date": "2026-10-12",
+    "fill_date": "2026-10-13",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "持倉極輕且現金充裕，符合75歲退休工程師求穩及資產傳承目標，暫不進行額外交易。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "1200.99000000",
+    "daily_return_pct": -0.0035547650863930334,
+    "equity_change": "-240.00000000"
+   },
+   {
+    "decision_date": "2026-10-13",
+    "fill_date": "2026-10-14",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "持倉極輕且現金充裕，符合75歲退休工程師求穩及資產傳承目標，暫不進行額外交易。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "1260.99000000",
+    "daily_return_pct": 0.0008887228636083287,
+    "equity_change": "60.00000000"
+   }
+  ]
+ },
+ "memory_ids": null,
+ "num_ctx": 4096,
+ "info": {
+  "experiment_id": "ETFMEM_V4_B_PARTIAL_MULTIDIM_RPI_QWEN38_Q8",
+  "execution_id": "exec_20261208T145146Z_1d51d0ff",
+  "dynamic_risk": {
+   "報酬追求程度": 2.9999475651303165,
+   "短期波動容忍度": 2.999965321483914,
+   "損失容忍度": 3.000079248155317
+  }
+ }
+}

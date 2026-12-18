@@ -1,0 +1,144 @@
+{
+ "condition": "B",
+ "run_id": "R2",
+ "agent_id": "A17",
+ "context": {
+  "人格": {
+   "人物與財務背景": {
+    "可投資金融資產": 3300000,
+    "基金申購方式": "ETF定期定額",
+    "家庭責任與負債": "已婚，一名子女仍就學，房貸餘額100萬元",
+    "年齡": 54,
+    "年齡區間": "50–64",
+    "投資年資": 8,
+    "投資目標": "穩定退休準備及教育支出",
+    "收入來源": "教師薪資",
+    "教育程度": "大學",
+    "曾接觸的投資商品": "定存、債券ETF、高股息ETF、市值型ETF",
+    "每月可支配收入": 78333,
+    "每月必要支出": 55000,
+    "流動性與資金用途": "6–10年；預留子女教育及房貸",
+    "目前資產配置": "現金與存款 25%；債券等防禦性資產 25%；股票與股票型ETF 50%",
+    "緊急預備金": 700000,
+    "職業／身分": "中學教師",
+    "重大傷病證明": "否"
+   },
+   "風險特質控制值（1 至 5 分）": {
+    "本金保全優先度": 4,
+    "報酬追求程度": 3.0001,
+    "短期波動容忍度": 2.0001,
+    "損失容忍度": 1.9999,
+    "持倉集中容忍度": 2,
+    "決策審慎程度": 4,
+    "金融知識程度": 3,
+    "商品複雜度容忍": 2
+   }
+  },
+  "各持股總成本含買進手續費（元）": {
+   "00878": "32031.98500000"
+  },
+  "應收配息合計（元）": "0",
+  "現金（元）": "3268978.01500000",
+  "目前持股": {
+   "00878": 1000
+  },
+  "最近五個交易日的個人經驗": [
+   {
+    "decision_date": "2026-10-06",
+    "fill_date": "2026-10-07",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "持倉00878浮盈穩定且市場波動未顯著擴大，基於本金保全優先與低風險偏好，選擇繼續觀望以保留現金流動性。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "3188.01500000",
+    "daily_return_pct": 0.0015132493996338114,
+    "equity_change": "50.00000000"
+   },
+   {
+    "decision_date": "2026-10-07",
+    "fill_date": "2026-10-08",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "持倉00878浮盈穩定且市場波動未顯著擴大，基於本金保全優先與低風險偏好，選擇繼續觀望以保留現金流動性。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "2958.01500000",
+    "daily_return_pct": -0.00696084190341722,
+    "equity_change": "-230.00000000"
+   },
+   {
+    "decision_date": "2026-10-08",
+    "fill_date": "2026-10-12",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "持倉00878浮盈穩定且市場波動未顯著擴大，基於本金保全優先與低風險偏好，選擇繼續觀望以保留現金流動性。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "3208.01500000",
+    "daily_return_pct": 0.007566659206899132,
+    "equity_change": "250.00000000"
+   },
+   {
+    "decision_date": "2026-10-12",
+    "fill_date": "2026-10-13",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "持倉00878浮盈穩定且市場波動未顯著擴大，基於本金保全優先與低風險偏好，選擇繼續觀望以保留現金流動性。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "3308.01500000",
+    "daily_return_pct": 0.003026434682761089,
+    "equity_change": "100.00000000"
+   },
+   {
+    "decision_date": "2026-10-13",
+    "fill_date": "2026-10-14",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "持倉00878浮盈穩定且市場波動未顯著擴大，基於本金保全優先與低風險偏好，選擇繼續觀望以保留現金流動性。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "3438.01500000",
+    "daily_return_pct": 0.003934246020203355,
+    "equity_change": "130.00000000"
+   }
+  ]
+ },
+ "memory_ids": null,
+ "num_ctx": 4096,
+ "info": {
+  "experiment_id": "ETFMEM_V4_B_PARTIAL_MULTIDIM_RPI_QWEN38_Q8",
+  "execution_id": "exec_20261208T145146Z_1d51d0ff",
+  "dynamic_risk": {
+   "報酬追求程度": 3.0000918385842534,
+   "短期波動容忍度": 2.0000607387000406,
+   "損失容忍度": 1.9998611985033439
+  }
+ }
+}

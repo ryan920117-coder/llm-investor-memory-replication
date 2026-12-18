@@ -1,0 +1,5 @@
+PRETRADE PASS {'R1': 1500, 'R2': 1500, 'R3': 1500} {'REJECTED': 11}
+return_seeking 0.010115 [-0.002743, 0.022973]
+volatility_tolerance 0.00669 [-0.003649, 0.017028]
+loss_tolerance -0.015287 [-0.025906, -0.004669]
+REPORTS COMPLETE

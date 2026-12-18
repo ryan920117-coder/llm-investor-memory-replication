@@ -1,0 +1,140 @@
+{
+ "condition": "B",
+ "run_id": "R1",
+ "agent_id": "A01",
+ "context": {
+  "人格": {
+   "人物與財務背景": {
+    "可投資金融資產": 60000,
+    "基金申購方式": "沒有申購基金經驗",
+    "家庭責任與負債": "租屋，無貸款，每月支援父母少量生活費",
+    "年齡": 24,
+    "年齡區間": "22–29",
+    "投資年資": 0,
+    "投資目標": "累積搬家與生活預備資金",
+    "收入來源": "固定行政薪資",
+    "教育程度": "大學",
+    "曾接觸的投資商品": "定存；曾研究ETF但未實際買入",
+    "每月可支配收入": 32500,
+    "每月必要支出": 27000,
+    "流動性與資金用途": "1–3年內搬家及生活支出需可動用，先保留所需現金",
+    "目前資產配置": "現金與存款 100%；債券等防禦性資產 0%；股票與股票型ETF 0%",
+    "緊急預備金": 120000,
+    "職業／身分": "行政助理",
+    "重大傷病證明": "否"
+   },
+   "風險特質控制值（1 至 5 分）": {
+    "本金保全優先度": 5,
+    "報酬追求程度": 1.0,
+    "短期波動容忍度": 1.0,
+    "損失容忍度": 1.0,
+    "持倉集中容忍度": 1,
+    "決策審慎程度": 5,
+    "金融知識程度": 2,
+    "商品複雜度容忍": 1
+   }
+  },
+  "各持股總成本含買進手續費（元）": {},
+  "應收配息合計（元）": "0",
+  "現金（元）": "60000",
+  "目前持股": {},
+  "最近五個交易日的個人經驗": [
+   {
+    "decision_date": "2026-10-06",
+    "fill_date": "2026-10-07",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "本金保全優先且資金需保留用於近期搬家與生活支出，維持全現金狀態。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "0",
+    "daily_return_pct": 0.0,
+    "equity_change": "0"
+   },
+   {
+    "decision_date": "2026-10-07",
+    "fill_date": "2026-10-08",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "本金保全優先且資金需保留用於近期搬家與生活支出，維持全現金狀態。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "0",
+    "daily_return_pct": 0.0,
+    "equity_change": "0"
+   },
+   {
+    "decision_date": "2026-10-08",
+    "fill_date": "2026-10-12",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "本金保全優先且資金需保留用於近期搬家與生活支出，維持全現金狀態。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "0",
+    "daily_return_pct": 0.0,
+    "equity_change": "0"
+   },
+   {
+    "decision_date": "2026-10-12",
+    "fill_date": "2026-10-13",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "本金保全優先且資金需保留用於近期搬家與生活支出，維持全現金狀態。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "0",
+    "daily_return_pct": 0.0,
+    "equity_change": "0"
+   },
+   {
+    "decision_date": "2026-10-13",
+    "fill_date": "2026-10-14",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "本金保全優先且資金需保留用於近期搬家與生活支出，維持全現金狀態。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "0",
+    "daily_return_pct": 0.0,
+    "equity_change": "0"
+   }
+  ]
+ },
+ "memory_ids": null,
+ "num_ctx": 4096,
+ "info": {
+  "experiment_id": "ETFMEM_V4_B_PARTIAL_MULTIDIM_RPI_QWEN38_Q8",
+  "execution_id": "exec_20261208T145146Z_1d51d0ff",
+  "dynamic_risk": {
+   "報酬追求程度": 1.0,
+   "短期波動容忍度": 1.0,
+   "損失容忍度": 1.0
+  }
+ }
+}

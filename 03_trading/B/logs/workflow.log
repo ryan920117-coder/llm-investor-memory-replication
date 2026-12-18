@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/workflow.py", line 36, in <module>
+    if __name__=='__main__':main()
+  File "<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/workflow.py", line 35, in main
+    child(['reports_v4.py'],'reports.log')
+  File "<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/workflow.py", line 5, in child
+    with (HERE/'logs'/log).open('ab') as f:subprocess.run([sys.executable,'-Bu',*args],env=env,check=True,cwd=HERE,stdout=f,stderr=subprocess.STDOUT)
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/.venv_b_v4/bin/python', '-Bu', 'reports_v4.py']' returned non-zero exit status 1.

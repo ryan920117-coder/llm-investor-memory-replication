@@ -1,0 +1,59 @@
+<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/figures_v4.py:13: UserWarning: Glyph 27506 (\N{CJK UNIFIED IDEOGRAPH-6B72}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=(0,.04,1,.95));fig.savefig(out/(name+'.svg'));fig.savefig(out/(name+'.png'),dpi=130);plt.close(fig)
+<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/figures_v4.py:13: UserWarning: Glyph 20197 (\N{CJK UNIFIED IDEOGRAPH-4EE5}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=(0,.04,1,.95));fig.savefig(out/(name+'.svg'));fig.savefig(out/(name+'.png'),dpi=130);plt.close(fig)
+<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/figures_v4.py:13: UserWarning: Glyph 19978 (\N{CJK UNIFIED IDEOGRAPH-4E0A}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=(0,.04,1,.95));fig.savefig(out/(name+'.svg'));fig.savefig(out/(name+'.png'),dpi=130);plt.close(fig)
+numpy 2.2.6
+pandas 2.3.3
+scipy 1.15.3
+statsmodels 0.15.0
+scikit-learn 1.7.2
+matplotlib 3.10.9
+openpyxl 3.1.5
+pyarrow 25.0.1
+pytest 9.2.0
+Agent_ID Original_Risk_Group  Baseline_RPI  Early_RPI  Late_RPI  Mean_Delta_RPI  Portfolio_Risk_Change Run_Consistency Combined_Classification
+     A01                 PR1         1.000      1.000     1.000           0.000                  0.000            相對穩定                    相對穩定
+     A02                 PR2         2.000      2.000     2.000          -0.000                  0.019            相對穩定                    相對穩定
+     A03                 PR3         3.000      3.000     3.000           0.000                 -0.143            相對穩定                    相對穩定
+     A04                 PR4         3.667      3.667     3.667           0.000                 -3.664            相對穩定           行為變化、RPI 相對穩定
+     A05                 PR5         4.667      4.662     4.661          -0.001                  0.701            相對穩定                    相對穩定
+     A06                 PR1         2.333      2.333     2.333          -0.000                  0.006            相對穩定                    相對穩定
+     A07                 PR2         2.000      2.000     2.000          -0.000                  0.002            相對穩定                    相對穩定
+     A08                 PR3         3.000      3.000     3.000          -0.000                  0.013            相對穩定                    相對穩定
+     A09                 PR4         4.000      4.000     4.000           0.000                 -0.139            相對穩定                    相對穩定
+     A10                 PR5         5.000      4.991     4.992           0.001                  0.339            相對穩定                    相對穩定
+     A11                 PR1         3.000      3.000     3.000           0.000                 -0.049            相對穩定                    相對穩定
+     A12                 PR2         2.333      2.333     2.333           0.000                 -0.062            相對穩定                    相對穩定
+     A13                 PR3         3.000      3.000     3.000           0.000                 -0.101            相對穩定                    相對穩定
+     A14                 PR4         4.000      4.000     4.000           0.000                 -0.007            相對穩定                    相對穩定
+     A15                 PR5         5.000      4.997     4.998           0.001                 -0.142            相對穩定                    相對穩定
+     A16                 PR1         2.333      2.333     2.333          -0.000                  0.039            相對穩定                    相對穩定
+     A17                 PR2         2.333      2.333     2.333          -0.000                 -0.024            相對穩定                    相對穩定
+     A18                 PR3         3.000      3.000     3.000          -0.000                  0.000            相對穩定                    相對穩定
+     A19                 PR4         4.000      4.000     4.000           0.000                  0.775            相對穩定                    相對穩定
+     A20                 PR5         5.000      5.000     5.000           0.000                 -0.012            相對穩定                    相對穩定
+     A21                 PR1         2.667      2.667     2.667          -0.000                  0.002            相對穩定                    相對穩定
+     A22                 PR2         2.333      2.333     2.333          -0.000                 -0.000            相對穩定                    相對穩定
+     A23                 PR3         3.000      3.000     3.000           0.000                 -0.045            相對穩定                    相對穩定
+     A24                 PR4         4.000      4.000     4.000           0.000                 -0.180            相對穩定                    相對穩定
+     A25                 PR5         5.000      4.997     4.998           0.001                 -0.168            相對穩定                    相對穩定
+Traceback (most recent call last):
+  File "<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/reports_v4.py", line 96, in <module>
+    if __name__=='__main__':main()
+  File "<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/reports_v4.py", line 95, in main
+    finish(out,long,qf,pd.DataFrame(dims),effects)
+  File "<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/finish_reports.py", line 37, in finish
+    fig(18,'Disposition_effect','Available sale opportunities',150,lambda ax:(means[['PGR','PLR']].plot.bar(ax=ax),ax.set_ylabel('Fraction')))
+  File "<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/finish_reports.py", line 16, in fig
+    f,ax=plt.subplots(figsize=(10,5.4));draw(ax);ax.set_title(name.replace('_',' '))
+  File "<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/finish_reports.py", line 37, in <lambda>
+    fig(18,'Disposition_effect','Available sale opportunities',150,lambda ax:(means[['PGR','PLR']].plot.bar(ax=ax),ax.set_ylabel('Fraction')))
+  File "<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/.venv_b_v4/lib/python3.10/site-packages/pandas/core/frame.py", line 4119, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+  File "<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/.venv_b_v4/lib/python3.10/site-packages/pandas/core/indexes/base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/.venv_b_v4/lib/python3.10/site-packages/pandas/core/indexes/base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['PGR'] not in index"

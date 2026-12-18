@@ -1,0 +1,2 @@
+db,captured,snapshot,server,read_only
+alpha,2026-12-05T12:25:00.309816+08:00,5269:5269:,"PostgreSQL 19.0 on x86_64-windows, compiled by msvc-19.44.35230, 64-bit",on

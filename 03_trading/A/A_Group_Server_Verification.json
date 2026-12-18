@@ -1,0 +1,41 @@
+{
+  "verified_files": 9558,
+  "verified_bytes": 97279462,
+  "checksum_manifest_sha256": "c0b598dd53eda242c6128458e6ca0e203fea1969686111db7c04028d96de7c5a",
+  "table_rows": {
+    "experiment_config": 1,
+    "experiment_agents": 25,
+    "market_snapshot_manifest": 1,
+    "simulation_runs": 3,
+    "daily_decisions": 4500,
+    "transactions": 4500,
+    "portfolio_daily": 4500,
+    "error_logs": 10
+  },
+  "actions": {
+    "HOLD": 4311,
+    "BUY": 189
+  },
+  "execution": {
+    "HOLD": 4311,
+    "FILLED": 179,
+    "REJECTED": 10
+  },
+  "odd_lot_fills": 133,
+  "formal_agent_days": 4500,
+  "prompt_files": 4500,
+  "response_files": 4500,
+  "parsed_json": 9493,
+  "parsed_ndjson": 0,
+  "parsed_csv": 18,
+  "validated_xlsx": 18,
+  "status": "PASS",
+  "server": "s58-tkustat-2",
+  "path": "<SERVER_HOME>/SinoPac_Financial_Research/A_20261205_v01",
+  "verified_at_utc": "2026-12-05T12:35:23.833640+00:00",
+  "archive_sha256": "ef6d161d185519223ca6943b1bbc459ebc3d06cc433a39457a93da50bd95d0b1",
+  "archive_bytes": 32290713,
+  "verified_chunks": 8,
+  "available_bytes": 141696107544576,
+  "dump_validation": "PGDMP, 8-table TOC and SHA256 on Ubuntu; full restore and row comparison on isolated Windows PostgreSQL 19"
+}

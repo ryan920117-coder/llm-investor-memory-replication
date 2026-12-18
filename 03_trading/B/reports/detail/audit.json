@@ -1,0 +1,19 @@
+{
+  "experiment_id": "ETFMEM_V4_B_PARTIAL_MULTIDIM_RPI_QWEN38_Q8",
+  "status": "Complete",
+  "V4_database": "<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/database/B_V4.sqlite3",
+  "A_days": 4500,
+  "V4_recorded_RPI_days": 4500,
+  "V4_valid_RPI_days": 4500,
+  "V4_account_days": 4500,
+  "A_missing_daily_risk": 0,
+  "hashes_verified_before_and_after": {
+    "<SERVER_HOME>/SinoPac_Financial_Research/A_20261205_v01/shared/personas/agents.json": "9504d163dedf97d71cb11fc05f261a6e4931c62c76fa7876e90368a406e2e2dc",
+    "<SERVER_HOME>/SinoPac_Financial_Research/A_20261205_v01/shared/market_snapshot/market.json": "e5e35d68b278ce89af8ac70849e5eae1192be59aa15cf6b431e4c5d16a547f9d",
+    "<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/adjusted_prices.csv": "153b29c6e1e7ce9bfc53e604f40e484ac343cd9cc26e4bdba8bc343bdf773d92",
+    "<SERVER_HOME>/SinoPac_Financial_Research/experiments/B_PartialMemory_Multidimensional_V4/exec_20261208T145146Z_1d51d0ff/analysis_protocol.json": "7b55850ea335a6291eb6d51efe5987b69c86fd04fbaab18246604a356205c5ac",
+    "<SERVER_HOME>/SinoPac_Financial_Research/A_20261205_v01/experiments/A_NoMemory/csv/A_group_daily_decisions.csv": "d9a23e194bcd782b8e3e1f896ec29e91c1e0a99ca5167699ccf6c6d00d00ec3e",
+    "<SERVER_HOME>/SinoPac_Financial_Research/A_20261205_v01/experiments/A_NoMemory/csv/A_group_transactions.csv": "8ea4388a4c70267d5a6825e7fe533d88e9322b99add6b4776d9c35e56b9f1240",
+    "<SERVER_HOME>/SinoPac_Financial_Research/A_20261205_v01/experiments/A_NoMemory/csv/A_group_portfolio_daily.csv": "99610dc1c713fbc31a1e1822111d91c6cfa4e533ddc90422f5dcc3a6ca200441"
+  }
+}

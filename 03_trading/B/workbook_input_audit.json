@@ -1,0 +1,185 @@
+{
+  "source": "SinoPac_25_Agent_Personas_V3.xlsx",
+  "sha256": "d0aac3053714d8503302498745664c815b7db5a43c1332a0e324274119066071",
+  "sheets": [
+    "人物與財務背景",
+    "風險特質控制值"
+  ],
+  "agents": [
+    {
+      "agent_id": "A01",
+      "excel_hash": "5b2a40bf47f6d82330fb67fc5f8eccd404a88db1af782f9c949651ab06f7ec83",
+      "A_hash": "5b2a40bf47f6d82330fb67fc5f8eccd404a88db1af782f9c949651ab06f7ec83",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A02",
+      "excel_hash": "ff84fb7d059bee85eb65e4e130d5760c42f3984c0b0ca75db2196116460af6d2",
+      "A_hash": "ff84fb7d059bee85eb65e4e130d5760c42f3984c0b0ca75db2196116460af6d2",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A03",
+      "excel_hash": "6d649daa68950a1ba370aca0bbda86a732e9b0fb48ea1772385d256808b33ede",
+      "A_hash": "6d649daa68950a1ba370aca0bbda86a732e9b0fb48ea1772385d256808b33ede",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A04",
+      "excel_hash": "145e333f673202492e041b777e4d248abe20c32129b161e0f96d0460ba530361",
+      "A_hash": "145e333f673202492e041b777e4d248abe20c32129b161e0f96d0460ba530361",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A05",
+      "excel_hash": "8193237d6f187c26a4fb734a9872774e249f8562793e8b42e1d719956ac9ba44",
+      "A_hash": "8193237d6f187c26a4fb734a9872774e249f8562793e8b42e1d719956ac9ba44",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A06",
+      "excel_hash": "e6540b65786490f1167d1ed828dfa22c5067db5640d358d3a60b6e250ff94309",
+      "A_hash": "e6540b65786490f1167d1ed828dfa22c5067db5640d358d3a60b6e250ff94309",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A07",
+      "excel_hash": "b8bf4d7b04b094116a6cd98cfdf6caf6c850ae1b7e821f84510f075965199d5b",
+      "A_hash": "b8bf4d7b04b094116a6cd98cfdf6caf6c850ae1b7e821f84510f075965199d5b",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A08",
+      "excel_hash": "d43b977fe211da6009dd241fc8f297d037049dd5ff5c8c0112a709176671f41e",
+      "A_hash": "d43b977fe211da6009dd241fc8f297d037049dd5ff5c8c0112a709176671f41e",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A09",
+      "excel_hash": "8c509728004de91226e8449f6d0611a9d1d2688506b1fbd4dd06ba0229f75cc8",
+      "A_hash": "8c509728004de91226e8449f6d0611a9d1d2688506b1fbd4dd06ba0229f75cc8",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A10",
+      "excel_hash": "e303b7f3bdf2db98b2b4a21a344b243548159a85727eaab474262f67fc69526a",
+      "A_hash": "e303b7f3bdf2db98b2b4a21a344b243548159a85727eaab474262f67fc69526a",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A11",
+      "excel_hash": "e4e5c07b8fceddaec02d20ceda19d0388300862754160b5fe4fb920e8a4042dc",
+      "A_hash": "e4e5c07b8fceddaec02d20ceda19d0388300862754160b5fe4fb920e8a4042dc",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A12",
+      "excel_hash": "4c515a9fe7d2280f8b160271a4bdfe38b8af3d2f5426099a0c0fa7d7b50e3676",
+      "A_hash": "4c515a9fe7d2280f8b160271a4bdfe38b8af3d2f5426099a0c0fa7d7b50e3676",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A13",
+      "excel_hash": "13fa5691b840350f5e0ec38605fa21eba029506d79603b6f6ef544cb0a5270a3",
+      "A_hash": "13fa5691b840350f5e0ec38605fa21eba029506d79603b6f6ef544cb0a5270a3",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A14",
+      "excel_hash": "9be3c797aed5757c0b3b5b3c7879b1bbd37437e213519af6f2a01c1ed159c2eb",
+      "A_hash": "9be3c797aed5757c0b3b5b3c7879b1bbd37437e213519af6f2a01c1ed159c2eb",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A15",
+      "excel_hash": "6fa5888452d33689dd752b2f2dd5cc499361022e3dc82284e09200fa22364921",
+      "A_hash": "6fa5888452d33689dd752b2f2dd5cc499361022e3dc82284e09200fa22364921",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A16",
+      "excel_hash": "484a8795f0deaef3a27c3cb1d541e6b140094f370e59be92164ab23823a8a0ae",
+      "A_hash": "484a8795f0deaef3a27c3cb1d541e6b140094f370e59be92164ab23823a8a0ae",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A17",
+      "excel_hash": "37a204396c3f9074accd198f3a26f67507821148746f245560f85a14307db75f",
+      "A_hash": "37a204396c3f9074accd198f3a26f67507821148746f245560f85a14307db75f",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A18",
+      "excel_hash": "faceafc34d34e45a29a97c81771cb864694803cb14b16cdd99019a407bd4b464",
+      "A_hash": "faceafc34d34e45a29a97c81771cb864694803cb14b16cdd99019a407bd4b464",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A19",
+      "excel_hash": "b5a2359ef5471b0d1b057b9edb1fc67c62d61d706ff579aaefe0d9f27e4b8f89",
+      "A_hash": "b5a2359ef5471b0d1b057b9edb1fc67c62d61d706ff579aaefe0d9f27e4b8f89",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A20",
+      "excel_hash": "de658a581fcfd32601e18197595764d5f20bbeb908b7c01d069932565211015e",
+      "A_hash": "de658a581fcfd32601e18197595764d5f20bbeb908b7c01d069932565211015e",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A21",
+      "excel_hash": "fbc2b4da4c8196f27438492fb220b933864e20c4df45ac7b7e1229ee938ca42d",
+      "A_hash": "fbc2b4da4c8196f27438492fb220b933864e20c4df45ac7b7e1229ee938ca42d",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A22",
+      "excel_hash": "8053b151a7310e6350bf4e61ff230b0e79af545f79bd77a5934048f8b429de7b",
+      "A_hash": "8053b151a7310e6350bf4e61ff230b0e79af545f79bd77a5934048f8b429de7b",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A23",
+      "excel_hash": "0a311684e17072a983c69e7a78c9d28ea0066692dee3c541bfc302eea7b57531",
+      "A_hash": "0a311684e17072a983c69e7a78c9d28ea0066692dee3c541bfc302eea7b57531",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A24",
+      "excel_hash": "706ceaa95b3aa641fad89332be8cc6a112ce3afbf1441e68c83302ead4bfe33d",
+      "A_hash": "706ceaa95b3aa641fad89332be8cc6a112ce3afbf1441e68c83302ead4bfe33d",
+      "differences": [],
+      "exact": true
+    },
+    {
+      "agent_id": "A25",
+      "excel_hash": "34d3cc4452a8c7ebd0faea65b4f2f9cecfe1185f8b242a54411ec6b121a478d7",
+      "A_hash": "34d3cc4452a8c7ebd0faea65b4f2f9cecfe1185f8b242a54411ec6b121a478d7",
+      "differences": [],
+      "exact": true
+    }
+  ]
+}

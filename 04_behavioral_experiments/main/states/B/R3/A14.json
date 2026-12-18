@@ -1,0 +1,144 @@
+{
+ "condition": "B",
+ "run_id": "R3",
+ "agent_id": "A14",
+ "context": {
+  "人格": {
+   "人物與財務背景": {
+    "可投資金融資產": 5560000,
+    "基金申購方式": "ETF定期及單筆買入",
+    "家庭責任與負債": "已婚，夫妻雙薪，房貸餘額360萬元",
+    "年齡": 42,
+    "年齡區間": "40–49",
+    "投資年資": 15,
+    "投資目標": "加速退休資產成長",
+    "收入來源": "研發主管薪資及獎金",
+    "教育程度": "碩士",
+    "曾接觸的投資商品": "電子股、市值型ETF、產業ETF",
+    "每月可支配收入": 113333,
+    "每月必要支出": 75000,
+    "流動性與資金用途": "10年以上；房貸與日常支出另留現金",
+    "目前資產配置": "現金與存款 20%；債券等防禦性資產 10%；股票與股票型ETF 70%",
+    "緊急預備金": 650000,
+    "職業／身分": "製造業研發主管",
+    "重大傷病證明": "否"
+   },
+   "風險特質控制值（1 至 5 分）": {
+    "本金保全優先度": 3,
+    "報酬追求程度": 3.9997,
+    "短期波動容忍度": 3.9998,
+    "損失容忍度": 4.0005,
+    "持倉集中容忍度": 3,
+    "決策審慎程度": 4,
+    "金融知識程度": 5,
+    "商品複雜度容忍": 4
+   }
+  },
+  "各持股總成本含買進手續費（元）": {
+   "0050": "50196.05000000"
+  },
+  "應收配息合計（元）": "0",
+  "現金（元）": "5510103.95000000",
+  "目前持股": {
+   "0050": 500
+  },
+  "最近五個交易日的個人經驗": [
+   {
+    "decision_date": "2026-10-06",
+    "fill_date": "2026-10-07",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "0050 收盤 116.50 元創近期新高且量能溫和放大，趨勢轉強但考量決策審慎與保留加碼彈性，選擇繼續觀望以確認突破後的持續性。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "7828.95000000",
+    "daily_return_pct": -0.004040691414740258,
+    "equity_change": "-225.00000000"
+   },
+   {
+    "decision_date": "2026-10-07",
+    "fill_date": "2026-10-08",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "0050 收盤 116.05 元雖維持高位，但較前日微幅回檔且量能未顯著放大，基於審慎決策與保留加碼彈性，選擇繼續觀望以確認趨勢持續性。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "7278.95000000",
+    "daily_return_pct": -0.009877644805621824,
+    "equity_change": "-550.00000000"
+   },
+   {
+    "decision_date": "2026-10-08",
+    "fill_date": "2026-10-12",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "0050 收盤 114.95 元較前日回檔，且成交量雖大但價格未能維持高位，顯示短線動能減弱，基於審慎決策與保留加碼彈性，選擇繼續觀望以確認趨勢持續性。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "7203.95000000",
+    "daily_return_pct": -0.0013470846246374287,
+    "equity_change": "-75.00000000"
+   },
+   {
+    "decision_date": "2026-10-12",
+    "fill_date": "2026-10-13",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "0050 收盤 114.80 元雖維持高位，但近五日連續觀望後股價出現回檔跡象，基於決策審慎程度與保留加碼彈性，選擇繼續持有以確認趨勢持續性。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "6003.95000000",
+    "daily_return_pct": -0.021553644340027815,
+    "equity_change": "-1200.00000000"
+   },
+   {
+    "decision_date": "2026-10-13",
+    "fill_date": "2026-10-14",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "0050 收盤 112.40 元較前日下跌，短線趨勢轉弱，基於審慎決策與保留加碼彈性，選擇繼續觀望以確認支撐位。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "6303.95000000",
+    "daily_return_pct": 0.005389572734345561,
+    "equity_change": "300.00000000"
+   }
+  ]
+ },
+ "memory_ids": null,
+ "num_ctx": 4096,
+ "info": {
+  "experiment_id": "ETFMEM_V4_B_PARTIAL_MULTIDIM_RPI_QWEN38_Q8",
+  "execution_id": "exec_20261208T145146Z_1d51d0ff",
+  "dynamic_risk": {
+   "報酬追求程度": 3.999682111633272,
+   "短期波動容忍度": 3.9997897601938233,
+   "損失容忍度": 4.000480444917896
+  }
+ }
+}

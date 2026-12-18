@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "<LOCAL_HOME>\Documents\Codex\2026-12-02\files-mentioned-by-the-user-pdf\work\etf_controller.py", line 13, in run
+    import_module('study_v2').main(db)
+  File "<LOCAL_HOME>\Documents\Codex\2026-12-02\files-mentioned-by-the-user-pdf\outputs\research_outputs\ETFMEM_V2_A_NOMEMORY_QWEN38_Q8\controller\study_v2.py", line 22, in main
+    run_study(db,config,market,rows)
+  File "<LOCAL_HOME>\Documents\Codex\2026-12-02\files-mentioned-by-the-user-pdf\outputs\research_outputs\ETFMEM_V2_A_NOMEMORY_QWEN38_Q8\controller\daily_v2.py", line 179, in run_study
+    assert simulate(db,m,people)==4500
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<LOCAL_HOME>\Documents\Codex\2026-12-02\files-mentioned-by-the-user-pdf\outputs\research_outputs\ETFMEM_V2_A_NOMEMORY_QWEN38_Q8\controller\daily_v2.py", line 144, in simulate
+    save(ROOT/('pilot_progress.json' if pilot else 'progress.json'),dict(completed=len(completed),target=size*len(runs)*len(people),last_update=now()))
+  File "<LOCAL_HOME>\Documents\Codex\2026-12-02\files-mentioned-by-the-user-pdf\outputs\research_outputs\ETFMEM_V2_A_NOMEMORY_QWEN38_Q8\controller\market_v2.py", line 28, in save
+    tmp.replace(p)
+  File "<LOCAL_HOME>\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1376, in replace
+    os.replace(self, target)
+PermissionError: [WinError 5] 存取被拒。: '<LOCAL_HOME>\\Documents\\Codex\\2026-12-02\\files-mentioned-by-the-user-pdf\\outputs\\research_outputs\\ETFMEM_V2_A_NOMEMORY_QWEN38_Q8\\progress.tmp' -> '<LOCAL_HOME>\\Documents\\Codex\\2026-12-02\\files-mentioned-by-the-user-pdf\\outputs\\research_outputs\\ETFMEM_V2_A_NOMEMORY_QWEN38_Q8\\progress.json'

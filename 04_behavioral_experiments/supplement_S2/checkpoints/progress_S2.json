@@ -1,0 +1,13 @@
+{
+ "time": "2026-12-17T17:52:21.380206+00:00",
+ "phase": "formal_S2",
+ "done_this_call": 1350,
+ "todo_this_call": 1350,
+ "success": 1350,
+ "per_min": 12.386603180593077,
+ "eta_minutes": 0.0,
+ "workers": 1,
+ "complete_overall": 1350,
+ "planned": 1350,
+ "job_set": "S2"
+}

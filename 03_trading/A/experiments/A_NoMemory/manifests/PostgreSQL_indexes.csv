@@ -1,0 +1,9 @@
+tablename,indexname,indexdef
+daily_decisions,daily_decisions_pkey,"CREATE UNIQUE INDEX daily_decisions_pkey ON research_sim_v2.daily_decisions USING btree (experiment_id, run_id, agent_id, day_index)"
+error_logs,error_logs_pkey,"CREATE UNIQUE INDEX error_logs_pkey ON research_sim_v2.error_logs USING btree (experiment_id, run_id, agent_id, day_index, error_type, attempt)"
+experiment_agents,experiment_agents_pkey,"CREATE UNIQUE INDEX experiment_agents_pkey ON research_sim_v2.experiment_agents USING btree (experiment_id, agent_id)"
+experiment_config,experiment_config_pkey,CREATE UNIQUE INDEX experiment_config_pkey ON research_sim_v2.experiment_config USING btree (experiment_id)
+market_snapshot_manifest,market_snapshot_manifest_pkey,CREATE UNIQUE INDEX market_snapshot_manifest_pkey ON research_sim_v2.market_snapshot_manifest USING btree (experiment_id)
+portfolio_daily,portfolio_daily_pkey,"CREATE UNIQUE INDEX portfolio_daily_pkey ON research_sim_v2.portfolio_daily USING btree (experiment_id, run_id, agent_id, day_index)"
+simulation_runs,simulation_runs_pkey,"CREATE UNIQUE INDEX simulation_runs_pkey ON research_sim_v2.simulation_runs USING btree (experiment_id, run_id)"
+transactions,transactions_pkey,"CREATE UNIQUE INDEX transactions_pkey ON research_sim_v2.transactions USING btree (experiment_id, run_id, agent_id, day_index)"

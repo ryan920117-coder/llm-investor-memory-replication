@@ -1,0 +1,144 @@
+{
+ "condition": "B",
+ "run_id": "R1",
+ "agent_id": "A14",
+ "context": {
+  "人格": {
+   "人物與財務背景": {
+    "可投資金融資產": 5560000,
+    "基金申購方式": "ETF定期及單筆買入",
+    "家庭責任與負債": "已婚，夫妻雙薪，房貸餘額360萬元",
+    "年齡": 42,
+    "年齡區間": "40–49",
+    "投資年資": 15,
+    "投資目標": "加速退休資產成長",
+    "收入來源": "研發主管薪資及獎金",
+    "教育程度": "碩士",
+    "曾接觸的投資商品": "電子股、市值型ETF、產業ETF",
+    "每月可支配收入": 113333,
+    "每月必要支出": 75000,
+    "流動性與資金用途": "10年以上；房貸與日常支出另留現金",
+    "目前資產配置": "現金與存款 20%；債券等防禦性資產 10%；股票與股票型ETF 70%",
+    "緊急預備金": 650000,
+    "職業／身分": "製造業研發主管",
+    "重大傷病證明": "否"
+   },
+   "風險特質控制值（1 至 5 分）": {
+    "本金保全優先度": 3,
+    "報酬追求程度": 3.9969,
+    "短期波動容忍度": 3.9979,
+    "損失容忍度": 4.0047,
+    "持倉集中容忍度": 3,
+    "決策審慎程度": 4,
+    "金融知識程度": 5,
+    "商品複雜度容忍": 4
+   }
+  },
+  "各持股總成本含買進手續費（元）": {
+   "0050": "501964.50000000"
+  },
+  "應收配息合計（元）": "0",
+  "現金（元）": "5061035.50000000",
+  "目前持股": {
+   "0050": 5000
+  },
+  "最近五個交易日的個人經驗": [
+   {
+    "decision_date": "2026-10-06",
+    "fill_date": "2026-10-07",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "0050 近期走勢穩定且未實現損益持續擴大，符合長期加速退休目標，鑑於現金充裕且無明顯超買訊號，選擇繼續持有以累積資本利得。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "78285.50000000",
+    "daily_return_pct": -0.039868624907205774,
+    "equity_change": "-2250.00000000"
+   },
+   {
+    "decision_date": "2026-10-07",
+    "fill_date": "2026-10-08",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "0050 近期走勢穩定且未實現損益持續擴大，符合長期加速退休目標，鑑於現金充裕且無明顯超買訊號，選擇繼續持有以累積資本利得。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "72785.50000000",
+    "daily_return_pct": -0.09749550878075573,
+    "equity_change": "-5500.00000000"
+   },
+   {
+    "decision_date": "2026-10-08",
+    "fill_date": "2026-10-12",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "0050 近期雖有回調但未實現損益仍顯著，符合長期加速退休目標，鑑於現金充裕且無明顯超買訊號，選擇繼續持有以累積資本利得。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "72035.50000000",
+    "daily_return_pct": -0.013307816629997717,
+    "equity_change": "-750.00000000"
+   },
+   {
+    "decision_date": "2026-10-12",
+    "fill_date": "2026-10-13",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "0050 近期雖有回調但未實現損益仍顯著，符合長期加速退休目標，鑑於現金充裕且無明顯超買訊號，選擇繼續持有以累積資本利得。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "60035.50000000",
+    "daily_return_pct": -0.21295340552867856,
+    "equity_change": "-12000.00000000"
+   },
+   {
+    "decision_date": "2026-10-13",
+    "fill_date": "2026-10-14",
+    "action": "HOLD",
+    "symbol": null,
+    "quantity": 0,
+    "reason": "0050 近期雖有回調但未實現損益仍顯著，符合長期加速退休目標，鑑於現金充裕且無明顯超買訊號，選擇繼續持有以累積資本利得。",
+    "status": "HOLD",
+    "execution_price": null,
+    "filled_shares": 0,
+    "commission": "0",
+    "tax": "0",
+    "realized_pnl": "0",
+    "unrealized_pnl": "63035.50000000",
+    "daily_return_pct": 0.05335196621113276,
+    "equity_change": "3000.00000000"
+   }
+  ]
+ },
+ "memory_ids": null,
+ "num_ctx": 4096,
+ "info": {
+  "experiment_id": "ETFMEM_V4_B_PARTIAL_MULTIDIM_RPI_QWEN38_Q8",
+  "execution_id": "exec_20261208T145146Z_1d51d0ff",
+  "dynamic_risk": {
+   "報酬追求程度": 3.9968634645028303,
+   "短期波動容忍度": 3.997925609478008,
+   "損失容忍度": 4.004740445694586
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "target_experiment": "ETFMEM_V4_C2_FULLMEMORY_MULTIDIM_RPI_QWEN38_Q8",
+  "dimensions": [
+    "return_seeking",
+    "volatility_tolerance",
+    "loss_tolerance"
+  ],
+  "periods": [
+    [
+      1,
+      20
+    ],
+    [
+      21,
+      40
+    ],
+    [
+      41,
+      60
+    ]
+  ],
+  "rpi_threshold": 0.25,
+  "rpi_sensitivity": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "risk_threshold_pp": 2,
+  "risk_sensitivity_pp": [
+    1,
+    2,
+    5
+  ],
+  "annual_sessions": 252,
+  "covariance": "sample covariance, 60 complete one-session adjusted-close returns through decision close, same matrix before and after next session open; end-of-day exposure separately uses returns through valuation close",
+  "HAC_lags": 4,
+  "near_zero_return_pp": 1e-06,
+  "alpha": 0.05,
+  "bootstrap_clusters": "agent",
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 20261207,
+  "missing_policy": "NA, no forward fill, no missing sessions added; classify only complete 60-day runs with 20 observations in both early and late windows"
+}
