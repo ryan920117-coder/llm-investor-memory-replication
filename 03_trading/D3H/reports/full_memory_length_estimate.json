@@ -1,0 +1,10 @@
+{
+  "worst_agent_run": [
+    "A03",
+    "R2"
+  ],
+  "history_and_reflection_chars": 29607,
+  "estimated_day60_prompt_tokens": 60446,
+  "limit": 81152,
+  "rule": "C formal records of days 1-59 and all 6 reflections of the longest agent-run, chars/1.5 + rest of prompt (+59x120 tokens of cited chat for D3)"
+}

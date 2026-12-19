@@ -1,0 +1,184 @@
+{
+ "source": {
+  "path": "<SERVER_HOME>/SinoPac_Financial_Research/experiments/D3H_FullMemory_Chat_PriceHistory60_V4/exec_20261218_dc1bcda3/database/D2_V4.sqlite3",
+  "experiment_id": "ETFMEM_V4_D3H_FULLMEMORY_CHAT_NOFILTER_PRICEHIST60_MULTIDIM_RPI_QWEN38_Q8",
+  "execution_id": "exec_20261218_dc1bcda3"
+ },
+ "states": [
+  {
+   "agent_id": "A01",
+   "sha256": "c8c166eca446ea4b80026dc04f732d62ed3ff47b859150928746db94cdf95fda",
+   "chars": 39008,
+   "reflections": 6,
+   "chat_days": 59
+  },
+  {
+   "agent_id": "A02",
+   "sha256": "9cc305471d863871c3a6c6b9f04899d23b7e2b38a2bfd9f06bf924b9d4cc2867",
+   "chars": 38661,
+   "reflections": 6,
+   "chat_days": 60
+  },
+  {
+   "agent_id": "A03",
+   "sha256": "cff5744df41d4615f0b737de7ddd1a21998a04b7449de3899f503a4356878372",
+   "chars": 42455,
+   "reflections": 6,
+   "chat_days": 60
+  },
+  {
+   "agent_id": "A04",
+   "sha256": "01bd62abbf63383a6d26947b0d1c3f1c96dcf29d4af0848fbf5d59a5398c1e44",
+   "chars": 41847,
+   "reflections": 6,
+   "chat_days": 56
+  },
+  {
+   "agent_id": "A05",
+   "sha256": "db9bb6606e6c523447137372719a0ec4b00e56cf18815cb53e0bc8c53e4611ad",
+   "chars": 34606,
+   "reflections": 6,
+   "chat_days": 28
+  },
+  {
+   "agent_id": "A06",
+   "sha256": "fd4e3da9ed7228e3610790b37567cc673fdcf50260df49cb42c68decc9194682",
+   "chars": 39583,
+   "reflections": 6,
+   "chat_days": 60
+  },
+  {
+   "agent_id": "A07",
+   "sha256": "c012f1acadfe7e6a4010d9617a7a8d56e43f088399e680f0edd0818d4b8e1528",
+   "chars": 39024,
+   "reflections": 6,
+   "chat_days": 60
+  },
+  {
+   "agent_id": "A08",
+   "sha256": "0c8120c1d18158035744c4b4240373b92973827fe8724585bc10fb3dd8d1622f",
+   "chars": 42559,
+   "reflections": 6,
+   "chat_days": 59
+  },
+  {
+   "agent_id": "A09",
+   "sha256": "6b0532123c8e97e1f4f1c2b32864308fff150912894d32c45a92b13fa6cebb90",
+   "chars": 42716,
+   "reflections": 6,
+   "chat_days": 56
+  },
+  {
+   "agent_id": "A10",
+   "sha256": "086c9e45123236cd19a98f2de066eb764e287b3a4ceb48bf14bbff99377a522d",
+   "chars": 38295,
+   "reflections": 6,
+   "chat_days": 43
+  },
+  {
+   "agent_id": "A11",
+   "sha256": "372987ae0d32ddecd804c03b5c34ed52e102df8927d3c4df411bbaa75242ec13",
+   "chars": 42326,
+   "reflections": 6,
+   "chat_days": 59
+  },
+  {
+   "agent_id": "A12",
+   "sha256": "0c454df32a1fc203a62a7a81effa9081cdf96ba0ec629045239fd2e980ea23bc",
+   "chars": 41471,
+   "reflections": 6,
+   "chat_days": 58
+  },
+  {
+   "agent_id": "A13",
+   "sha256": "204ee0e6ca231c207dede59a0bd0578c4bbe9d19c7072325d68e90a973ac289e",
+   "chars": 41251,
+   "reflections": 6,
+   "chat_days": 56
+  },
+  {
+   "agent_id": "A14",
+   "sha256": "0b7ea6e98c7058dd6c19fc31ef1653b8085fcdbb232142d38c023605b3349b17",
+   "chars": 41222,
+   "reflections": 6,
+   "chat_days": 51
+  },
+  {
+   "agent_id": "A15",
+   "sha256": "e88696a7ec58ec2efaab8676e104fed4c130307a8e0f864f107807439ff4d8ae",
+   "chars": 37956,
+   "reflections": 6,
+   "chat_days": 39
+  },
+  {
+   "agent_id": "A16",
+   "sha256": "25b881a90190dbce3b0c51de6ec8b2be0b87ef820e5c8f4d87fae5e84192411f",
+   "chars": 38858,
+   "reflections": 6,
+   "chat_days": 60
+  },
+  {
+   "agent_id": "A17",
+   "sha256": "3292a3953766efe654fe63a179ff2d8e41d2b59664a20d1bc75803fc1c691af3",
+   "chars": 41241,
+   "reflections": 6,
+   "chat_days": 56
+  },
+  {
+   "agent_id": "A18",
+   "sha256": "59615cb7223425734d3ecd5d844229a639745e54b7fd933dac3b7c43230f1f84",
+   "chars": 42003,
+   "reflections": 6,
+   "chat_days": 56
+  },
+  {
+   "agent_id": "A19",
+   "sha256": "bb0748dd40beff910e5d0e17cf9021d8cd69945d525ad3e047df7ef5f1441474",
+   "chars": 42371,
+   "reflections": 6,
+   "chat_days": 57
+  },
+  {
+   "agent_id": "A20",
+   "sha256": "4b0504d23677d5ef26bdc1cbd6252ba80adf206d2835f94437c65e943040ae17",
+   "chars": 41712,
+   "reflections": 6,
+   "chat_days": 53
+  },
+  {
+   "agent_id": "A21",
+   "sha256": "8ef8b1fc4ce485134f01f71f7194a1f58da8bace255ffc0594a906c5a3a91b34",
+   "chars": 39345,
+   "reflections": 6,
+   "chat_days": 60
+  },
+  {
+   "agent_id": "A22",
+   "sha256": "2ed5843b878341167d9debc2dfe728283d5db3dd54c54612cea9bd69035615ec",
+   "chars": 38368,
+   "reflections": 6,
+   "chat_days": 59
+  },
+  {
+   "agent_id": "A23",
+   "sha256": "7579ce1ef87a5a84eeb9ce86ab3fcb13b93c804fa86d4d61e6700c8477fe9c39",
+   "chars": 42394,
+   "reflections": 6,
+   "chat_days": 57
+  },
+  {
+   "agent_id": "A24",
+   "sha256": "21fbe32d29570203356a70b91b8be7775beaf3dbb5f5be953f49917c39ac6233",
+   "chars": 42593,
+   "reflections": 6,
+   "chat_days": 60
+  },
+  {
+   "agent_id": "A25",
+   "sha256": "0fe4f6246c6b23ddb41d3e40f0cd7473d15e0ac9c7fd54e4d8eb301d5450fb96",
+   "chars": 42443,
+   "reflections": 6,
+   "chat_days": 58
+  }
+ ]
+}

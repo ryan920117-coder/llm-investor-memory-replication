@@ -1,6 +1,6 @@
 # 記憶會讓 AI 投資人更像真人嗎？——重現資料包
 
-以大型語言模型代理人模擬台灣 ETF 交易，並以行為金融情境實驗驗證。本 repo 是「前瞻金融研究競賽」研究報告的分析結果重現資料包（Replication Package），收錄人格設定、問卷校正紀錄、四組交易模擬（A、B、C2、D3）的程式與完整紀錄、行為金融情境實驗的題目與原始回應，以及報告的圖表與產生程式。
+以大型語言模型代理人模擬台灣 ETF 交易，並以行為金融情境實驗驗證。本 repo 是「前瞻金融研究競賽」研究報告的分析結果重現資料包（Replication Package），收錄人格設定、問卷校正紀錄、四組交易模擬（A、B、C2、D3）與延伸組 D3H的程式與完整紀錄、行為金融情境實驗的題目與原始回應，以及報告的圖表與產生程式。
 
 > 本研究的所有投資人都是合成代理人，不含任何真實投資人或客戶資料；研究結論僅適用於本研究的 25 位合成代理人、所用模型與這段 60 個交易日的市場資料。
 
@@ -13,7 +13,8 @@
 | 模型 | `qwen3.8:27b-q8_0`（Ollama 本地部署）；交易 temperature 0.2，問卷 0.4 |
 | 交易模擬 | 60 個交易日（2026-07-17 起，14 檔標的）× 25 人 × 3 Run ＝ 每組 4,500 個代理人－交易日，四組共 18,000 |
 | 四組設計 | A 無記憶；B 五日記憶＋三項動態風險值；C2 完全記憶＋每 10 日反思；D3 = C2＋25 人群組聊天 |
-| 情境實驗 | 六類行為偏誤題組（損失趨避、處分效果、定錨、框架、心理帳戶、損益兩平／賭場金錢），主實驗 7,650 次＋補充實驗 1,350 次，共 9,000 次推理 |
+| 延伸組 D3H | D3＋發言與決策都看得到 14 檔標的最近 60 個交易日的開高低收量；與 D3 R1 同種子，1 個 Run（1,500 個代理人－交易日） |
+| 情境實驗 | 六類行為偏誤題組（損失趨避、處分效果、定錨、框架、心理帳戶、損益兩平／賭場金錢），主實驗 7,650 次＋補充實驗 1,350 次，共 9,000 次推理；D3H 另 625 次 |
 
 ## 目錄結構
 
@@ -25,9 +26,11 @@
   B/                            B 組：五日記憶＋動態風險（含 β 校準 calibration.zip、資料庫 B_V4.sqlite3.zip）
   C2/                           C2 組：完全記憶＋階段反思
   D3/                           D3 組：完全記憶＋群組聊天（含 38–43 號聊天紀錄）
+  D3H/                          延伸組 D3H：D3＋近三個月歷史行情（history.py、history_bars.json、build_history.py；results/ 為與 D3 R1 的配對比較）
 04_behavioral_experiments/
   main/                         主實驗：題目 scenarios/、程式 scripts/、第 60 日狀態 states/、原始回應、分析與圖表
   supplement_S2/                補充實驗 S2：E06 損益兩平／賭場金錢五組、E04 框架 B／C2／D3
+  supplement_D3H/               D3H 第 60 日狀態的情境實驗（625 題，題目、選項順序與種子同 D3 R1；analysis/ 為與 D3 的比較）
 05_report/                      研究報告正文 PDF、報告圖表與產生程式
 SHA256SUMS.txt                  本 repo 所有檔案的 SHA256 核對清單
 ```
@@ -44,6 +47,7 @@ SHA256SUMS.txt                  本 repo 所有檔案的 SHA256 核對清單
 | 2.4 情境實驗與題目（表 3） | `04_behavioral_experiments/*/scenarios/`、`scripts/` |
 | 3.1–3.3 交易結果（圖 2、圖 3、表 4） | 各組每日決策、成交與帳戶檔；`05_report/build/make_figs.py` |
 | 3.4 情境實驗結果（圖 4、表 5–7） | `04_behavioral_experiments/*/analysis/`、`reports/`、`figures/` |
+| 2.6、3.6 延伸實驗 D3H（圖 5、表 8–9） | `03_trading/D3H/`（`results/D3H_vs_D3_R1配對比較.xlsx`、`results/analyze_d3h.py`）、`04_behavioral_experiments/supplement_D3H/analysis/` |
 
 ## 解壓縮
 
@@ -53,6 +57,8 @@ SHA256SUMS.txt                  本 repo 所有檔案的 SHA256 核對清單
 - `03_trading/B/raw_prompts.zip`、`raw_responses.zip`、`calibration.zip`：B 組完整提示、回應與 β 校準紀錄
 - `03_trading/B/database/B_V4.sqlite3.zip`：B 組 SQLite 資料庫
 - `03_trading/C2/15_Daily_Decisions.csv.zip`、`03_trading/D3/15_Daily_Decisions.csv.zip`：含完整提示與回應的每日決策
+- `03_trading/D3H/raw_prompts.zip`、`raw_responses.zip`、`raw_chat.zip`、`raw_reflections.zip`、`database/D2_V4.sqlite3.zip`：D3H 完整提示、回應、發言、反思與 SQLite 資料庫
+- `04_behavioral_experiments/supplement_D3H/raw_results/02_Raw_Responses_D3H.jsonl.zip`：D3H 情境實驗原始回應
 - `04_behavioral_experiments/main/raw_results/02_Raw_Responses.jsonl.zip`、`supplement_S2/raw_results/02_Raw_Responses_S2.jsonl.zip`：情境實驗全部原始回應
 
 在 repo 根目錄可用以下指令核對檔案完整性：
@@ -67,7 +73,7 @@ sha256sum -c SHA256SUMS.txt
 
 ## 重新執行的條件
 
-- 交易與情境實驗需以 Ollama 部署同一模型（`qwen3.8:27b-q8_0`，digest 記錄於各組 config），並具備可容納 32K–64K 上下文的 GPU；程式中的路徑需依自身環境替換上述佔位字串。
+- 交易與情境實驗需以 Ollama 部署同一模型（`qwen3.8:27b-q8_0`，digest 記錄於各組 config），並具備可容納 32K–80K 上下文的 GPU；程式中的路徑需依自身環境替換上述佔位字串。
 - 各組的套件版本見 `requirements*.txt`／`*.lock.txt` 與 `environment*.json`。
 - 即使使用相同種子，不同硬體、驅動或服務版本仍可能產生細微差異；本 repo 保存的原始回應即為報告使用的正式結果，所有統計可直接由這些紀錄重算，不需重新呼叫模型。
 

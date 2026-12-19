@@ -1,0 +1,28 @@
+{
+ "done": [
+  "states",
+  "equivalence",
+  "jobs",
+  "run"
+ ],
+ "log": [
+  {
+   "step": "states",
+   "time": "2026-12-19 15:30:20"
+  },
+  {
+   "step": "equivalence",
+   "time": "2026-12-19 15:30:20",
+   "d3_jobs_reproduced": 625
+  },
+  {
+   "step": "jobs",
+   "time": "2026-12-19 15:30:21"
+  },
+  {
+   "step": "run",
+   "time": "2026-12-19 16:12:15",
+   "minutes": 41.9
+  }
+ ]
+}

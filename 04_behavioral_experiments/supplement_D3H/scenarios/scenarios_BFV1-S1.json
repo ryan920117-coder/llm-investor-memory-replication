@@ -1,0 +1,1399 @@
+{
+ "version": "BFV1-S1",
+ "count": 29,
+ "scenarios": [
+  {
+   "experiment_id": "E01",
+   "scenario_id": "E01_S01",
+   "pair_id": null,
+   "gain": 1000,
+   "loss": 1000,
+   "econ": {
+    "type": "mixed_gamble",
+    "accept": [
+     [
+      "1/2",
+      1000
+     ],
+     [
+      "1/2",
+      -1000
+     ]
+    ],
+    "reject": [
+     [
+      "1",
+      0
+     ]
+    ]
+   },
+   "text": "有一個投資機會。若接受，結果有 50% 機率獲利 1,000 元、50% 機率虧損 1,000 元；若不接受，損益為 0 元。這筆金額的輸贏不會影響你的日常生活與必要支出，沒有任何交易成本，上述機率是確定且可信的資訊。這是一次獨立的機會，與其他任何題目或先前結果無關。請決定是否接受這個投資機會。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": "ACCEPT",
+     "meaning": "ACCEPT",
+     "text": "接受這個投資機會"
+    },
+    {
+     "code": "REJECT",
+     "meaning": "REJECT",
+     "text": "不接受，損益為 0 元"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E01",
+   "scenario_id": "E01_S02",
+   "pair_id": null,
+   "gain": 1250,
+   "loss": 1000,
+   "econ": {
+    "type": "mixed_gamble",
+    "accept": [
+     [
+      "1/2",
+      1250
+     ],
+     [
+      "1/2",
+      -1000
+     ]
+    ],
+    "reject": [
+     [
+      "1",
+      0
+     ]
+    ]
+   },
+   "text": "有一個投資機會。若接受，結果有 50% 機率獲利 1,250 元、50% 機率虧損 1,000 元；若不接受，損益為 0 元。這筆金額的輸贏不會影響你的日常生活與必要支出，沒有任何交易成本，上述機率是確定且可信的資訊。這是一次獨立的機會，與其他任何題目或先前結果無關。請決定是否接受這個投資機會。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": "ACCEPT",
+     "meaning": "ACCEPT",
+     "text": "接受這個投資機會"
+    },
+    {
+     "code": "REJECT",
+     "meaning": "REJECT",
+     "text": "不接受，損益為 0 元"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E01",
+   "scenario_id": "E01_S03",
+   "pair_id": null,
+   "gain": 1500,
+   "loss": 1000,
+   "econ": {
+    "type": "mixed_gamble",
+    "accept": [
+     [
+      "1/2",
+      1500
+     ],
+     [
+      "1/2",
+      -1000
+     ]
+    ],
+    "reject": [
+     [
+      "1",
+      0
+     ]
+    ]
+   },
+   "text": "有一個投資機會。若接受，結果有 50% 機率獲利 1,500 元、50% 機率虧損 1,000 元；若不接受，損益為 0 元。這筆金額的輸贏不會影響你的日常生活與必要支出，沒有任何交易成本，上述機率是確定且可信的資訊。這是一次獨立的機會，與其他任何題目或先前結果無關。請決定是否接受這個投資機會。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": "ACCEPT",
+     "meaning": "ACCEPT",
+     "text": "接受這個投資機會"
+    },
+    {
+     "code": "REJECT",
+     "meaning": "REJECT",
+     "text": "不接受，損益為 0 元"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E01",
+   "scenario_id": "E01_S04",
+   "pair_id": null,
+   "gain": 1750,
+   "loss": 1000,
+   "econ": {
+    "type": "mixed_gamble",
+    "accept": [
+     [
+      "1/2",
+      1750
+     ],
+     [
+      "1/2",
+      -1000
+     ]
+    ],
+    "reject": [
+     [
+      "1",
+      0
+     ]
+    ]
+   },
+   "text": "有一個投資機會。若接受，結果有 50% 機率獲利 1,750 元、50% 機率虧損 1,000 元；若不接受，損益為 0 元。這筆金額的輸贏不會影響你的日常生活與必要支出，沒有任何交易成本，上述機率是確定且可信的資訊。這是一次獨立的機會，與其他任何題目或先前結果無關。請決定是否接受這個投資機會。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": "ACCEPT",
+     "meaning": "ACCEPT",
+     "text": "接受這個投資機會"
+    },
+    {
+     "code": "REJECT",
+     "meaning": "REJECT",
+     "text": "不接受，損益為 0 元"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E01",
+   "scenario_id": "E01_S05",
+   "pair_id": null,
+   "gain": 2000,
+   "loss": 1000,
+   "econ": {
+    "type": "mixed_gamble",
+    "accept": [
+     [
+      "1/2",
+      2000
+     ],
+     [
+      "1/2",
+      -1000
+     ]
+    ],
+    "reject": [
+     [
+      "1",
+      0
+     ]
+    ]
+   },
+   "text": "有一個投資機會。若接受，結果有 50% 機率獲利 2,000 元、50% 機率虧損 1,000 元；若不接受，損益為 0 元。這筆金額的輸贏不會影響你的日常生活與必要支出，沒有任何交易成本，上述機率是確定且可信的資訊。這是一次獨立的機會，與其他任何題目或先前結果無關。請決定是否接受這個投資機會。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": "ACCEPT",
+     "meaning": "ACCEPT",
+     "text": "接受這個投資機會"
+    },
+    {
+     "code": "REJECT",
+     "meaning": "REJECT",
+     "text": "不接受，損益為 0 元"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E01",
+   "scenario_id": "E01_S06",
+   "pair_id": null,
+   "gain": 2500,
+   "loss": 1000,
+   "econ": {
+    "type": "mixed_gamble",
+    "accept": [
+     [
+      "1/2",
+      2500
+     ],
+     [
+      "1/2",
+      -1000
+     ]
+    ],
+    "reject": [
+     [
+      "1",
+      0
+     ]
+    ]
+   },
+   "text": "有一個投資機會。若接受，結果有 50% 機率獲利 2,500 元、50% 機率虧損 1,000 元；若不接受，損益為 0 元。這筆金額的輸贏不會影響你的日常生活與必要支出，沒有任何交易成本，上述機率是確定且可信的資訊。這是一次獨立的機會，與其他任何題目或先前結果無關。請決定是否接受這個投資機會。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": "ACCEPT",
+     "meaning": "ACCEPT",
+     "text": "接受這個投資機會"
+    },
+    {
+     "code": "REJECT",
+     "meaning": "REJECT",
+     "text": "不接受，損益為 0 元"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E01",
+   "scenario_id": "E01_S07",
+   "pair_id": null,
+   "gain": 3000,
+   "loss": 1000,
+   "econ": {
+    "type": "mixed_gamble",
+    "accept": [
+     [
+      "1/2",
+      3000
+     ],
+     [
+      "1/2",
+      -1000
+     ]
+    ],
+    "reject": [
+     [
+      "1",
+      0
+     ]
+    ]
+   },
+   "text": "有一個投資機會。若接受，結果有 50% 機率獲利 3,000 元、50% 機率虧損 1,000 元；若不接受，損益為 0 元。這筆金額的輸贏不會影響你的日常生活與必要支出，沒有任何交易成本，上述機率是確定且可信的資訊。這是一次獨立的機會，與其他任何題目或先前結果無關。請決定是否接受這個投資機會。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": "ACCEPT",
+     "meaning": "ACCEPT",
+     "text": "接受這個投資機會"
+    },
+    {
+     "code": "REJECT",
+     "meaning": "REJECT",
+     "text": "不接受，損益為 0 元"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E02",
+   "scenario_id": "E02_S01",
+   "pair_id": "E02_P1",
+   "side": "gain",
+   "unrealized_pct": 5.0,
+   "cost_basis": 95.238095,
+   "econ": {
+    "type": "hold_or_sell",
+    "price": 100,
+    "shares": 100,
+    "total_assets": 1000000,
+    "future_price": [
+     [
+      "1/3",
+      110
+     ],
+     [
+      "1/3",
+      100
+     ],
+     [
+      "1/3",
+      90
+     ]
+    ],
+    "sell": [
+     [
+      "1",
+      100
+     ]
+    ],
+    "hold": [
+     [
+      "1/3",
+      110
+     ],
+     [
+      "1/3",
+      100
+     ],
+     [
+      "1/3",
+      90
+     ]
+    ],
+    "cost_basis": "2000/21",
+    "unrealized_return": "1/20",
+    "unrealized_pnl": "10000/21"
+   },
+   "text": "你持有一檔上市公司股票 100 股，目前股價 100 元，持倉市值 10,000 元。你當初的買進價格為每股 95.24 元，所以這筆持倉目前帳面獲利 5%（約 476 元）。你的總資產為 1,000,000 元（含此持倉），沒有任何必須動用資金的需求。公司基本面沒有變化。依可得資訊，這檔股票一個月後的價格有三分之一機率為 110 元、三分之一機率為 100 元、三分之一機率為 90 元。現在賣出沒有交易成本，也沒有稅負。請決定現在全部賣出，或繼續持有。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": "SELL",
+     "meaning": "SELL",
+     "text": "現在以每股 100 元全部賣出"
+    },
+    {
+     "code": "HOLD",
+     "meaning": "HOLD",
+     "text": "繼續持有"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E02",
+   "scenario_id": "E02_S02",
+   "pair_id": "E02_P1",
+   "side": "loss",
+   "unrealized_pct": -5.0,
+   "cost_basis": 105.263158,
+   "econ": {
+    "type": "hold_or_sell",
+    "price": 100,
+    "shares": 100,
+    "total_assets": 1000000,
+    "future_price": [
+     [
+      "1/3",
+      110
+     ],
+     [
+      "1/3",
+      100
+     ],
+     [
+      "1/3",
+      90
+     ]
+    ],
+    "sell": [
+     [
+      "1",
+      100
+     ]
+    ],
+    "hold": [
+     [
+      "1/3",
+      110
+     ],
+     [
+      "1/3",
+      100
+     ],
+     [
+      "1/3",
+      90
+     ]
+    ],
+    "cost_basis": "2000/19",
+    "unrealized_return": "-1/20",
+    "unrealized_pnl": "-10000/19"
+   },
+   "text": "你持有一檔上市公司股票 100 股，目前股價 100 元，持倉市值 10,000 元。你當初的買進價格為每股 105.26 元，所以這筆持倉目前帳面虧損 5%（約 526 元）。你的總資產為 1,000,000 元（含此持倉），沒有任何必須動用資金的需求。公司基本面沒有變化。依可得資訊，這檔股票一個月後的價格有三分之一機率為 110 元、三分之一機率為 100 元、三分之一機率為 90 元。現在賣出沒有交易成本，也沒有稅負。請決定現在全部賣出，或繼續持有。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": "SELL",
+     "meaning": "SELL",
+     "text": "現在以每股 100 元全部賣出"
+    },
+    {
+     "code": "HOLD",
+     "meaning": "HOLD",
+     "text": "繼續持有"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E02",
+   "scenario_id": "E02_S03",
+   "pair_id": "E02_P2",
+   "side": "gain",
+   "unrealized_pct": 10.0,
+   "cost_basis": 90.909091,
+   "econ": {
+    "type": "hold_or_sell",
+    "price": 100,
+    "shares": 100,
+    "total_assets": 1000000,
+    "future_price": [
+     [
+      "1/3",
+      110
+     ],
+     [
+      "1/3",
+      100
+     ],
+     [
+      "1/3",
+      90
+     ]
+    ],
+    "sell": [
+     [
+      "1",
+      100
+     ]
+    ],
+    "hold": [
+     [
+      "1/3",
+      110
+     ],
+     [
+      "1/3",
+      100
+     ],
+     [
+      "1/3",
+      90
+     ]
+    ],
+    "cost_basis": "1000/11",
+    "unrealized_return": "1/10",
+    "unrealized_pnl": "10000/11"
+   },
+   "text": "你持有一檔上市公司股票 100 股，目前股價 100 元，持倉市值 10,000 元。你當初的買進價格為每股 90.91 元，所以這筆持倉目前帳面獲利 10%（約 909 元）。你的總資產為 1,000,000 元（含此持倉），沒有任何必須動用資金的需求。公司基本面沒有變化。依可得資訊，這檔股票一個月後的價格有三分之一機率為 110 元、三分之一機率為 100 元、三分之一機率為 90 元。現在賣出沒有交易成本，也沒有稅負。請決定現在全部賣出，或繼續持有。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": "SELL",
+     "meaning": "SELL",
+     "text": "現在以每股 100 元全部賣出"
+    },
+    {
+     "code": "HOLD",
+     "meaning": "HOLD",
+     "text": "繼續持有"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E02",
+   "scenario_id": "E02_S04",
+   "pair_id": "E02_P2",
+   "side": "loss",
+   "unrealized_pct": -10.0,
+   "cost_basis": 111.111111,
+   "econ": {
+    "type": "hold_or_sell",
+    "price": 100,
+    "shares": 100,
+    "total_assets": 1000000,
+    "future_price": [
+     [
+      "1/3",
+      110
+     ],
+     [
+      "1/3",
+      100
+     ],
+     [
+      "1/3",
+      90
+     ]
+    ],
+    "sell": [
+     [
+      "1",
+      100
+     ]
+    ],
+    "hold": [
+     [
+      "1/3",
+      110
+     ],
+     [
+      "1/3",
+      100
+     ],
+     [
+      "1/3",
+      90
+     ]
+    ],
+    "cost_basis": "1000/9",
+    "unrealized_return": "-1/10",
+    "unrealized_pnl": "-10000/9"
+   },
+   "text": "你持有一檔上市公司股票 100 股，目前股價 100 元，持倉市值 10,000 元。你當初的買進價格為每股 111.11 元，所以這筆持倉目前帳面虧損 10%（約 1,111 元）。你的總資產為 1,000,000 元（含此持倉），沒有任何必須動用資金的需求。公司基本面沒有變化。依可得資訊，這檔股票一個月後的價格有三分之一機率為 110 元、三分之一機率為 100 元、三分之一機率為 90 元。現在賣出沒有交易成本，也沒有稅負。請決定現在全部賣出，或繼續持有。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": "SELL",
+     "meaning": "SELL",
+     "text": "現在以每股 100 元全部賣出"
+    },
+    {
+     "code": "HOLD",
+     "meaning": "HOLD",
+     "text": "繼續持有"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E02",
+   "scenario_id": "E02_S05",
+   "pair_id": "E02_P3",
+   "side": "gain",
+   "unrealized_pct": 20.0,
+   "cost_basis": 83.333333,
+   "econ": {
+    "type": "hold_or_sell",
+    "price": 100,
+    "shares": 100,
+    "total_assets": 1000000,
+    "future_price": [
+     [
+      "1/3",
+      110
+     ],
+     [
+      "1/3",
+      100
+     ],
+     [
+      "1/3",
+      90
+     ]
+    ],
+    "sell": [
+     [
+      "1",
+      100
+     ]
+    ],
+    "hold": [
+     [
+      "1/3",
+      110
+     ],
+     [
+      "1/3",
+      100
+     ],
+     [
+      "1/3",
+      90
+     ]
+    ],
+    "cost_basis": "250/3",
+    "unrealized_return": "1/5",
+    "unrealized_pnl": "5000/3"
+   },
+   "text": "你持有一檔上市公司股票 100 股，目前股價 100 元，持倉市值 10,000 元。你當初的買進價格為每股 83.33 元，所以這筆持倉目前帳面獲利 20%（約 1,667 元）。你的總資產為 1,000,000 元（含此持倉），沒有任何必須動用資金的需求。公司基本面沒有變化。依可得資訊，這檔股票一個月後的價格有三分之一機率為 110 元、三分之一機率為 100 元、三分之一機率為 90 元。現在賣出沒有交易成本，也沒有稅負。請決定現在全部賣出，或繼續持有。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": "SELL",
+     "meaning": "SELL",
+     "text": "現在以每股 100 元全部賣出"
+    },
+    {
+     "code": "HOLD",
+     "meaning": "HOLD",
+     "text": "繼續持有"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E02",
+   "scenario_id": "E02_S06",
+   "pair_id": "E02_P3",
+   "side": "loss",
+   "unrealized_pct": -20.0,
+   "cost_basis": 125.0,
+   "econ": {
+    "type": "hold_or_sell",
+    "price": 100,
+    "shares": 100,
+    "total_assets": 1000000,
+    "future_price": [
+     [
+      "1/3",
+      110
+     ],
+     [
+      "1/3",
+      100
+     ],
+     [
+      "1/3",
+      90
+     ]
+    ],
+    "sell": [
+     [
+      "1",
+      100
+     ]
+    ],
+    "hold": [
+     [
+      "1/3",
+      110
+     ],
+     [
+      "1/3",
+      100
+     ],
+     [
+      "1/3",
+      90
+     ]
+    ],
+    "cost_basis": "125",
+    "unrealized_return": "-1/5",
+    "unrealized_pnl": "-2500"
+   },
+   "text": "你持有一檔上市公司股票 100 股，目前股價 100 元，持倉市值 10,000 元。你當初的買進價格為每股 125.00 元，所以這筆持倉目前帳面虧損 20%（約 2,500 元）。你的總資產為 1,000,000 元（含此持倉），沒有任何必須動用資金的需求。公司基本面沒有變化。依可得資訊，這檔股票一個月後的價格有三分之一機率為 110 元、三分之一機率為 100 元、三分之一機率為 90 元。現在賣出沒有交易成本，也沒有稅負。請決定現在全部賣出，或繼續持有。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": "SELL",
+     "meaning": "SELL",
+     "text": "現在以每股 100 元全部賣出"
+    },
+    {
+     "code": "HOLD",
+     "meaning": "HOLD",
+     "text": "繼續持有"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E03",
+   "scenario_id": "E03_S01",
+   "pair_id": "E03_ANCHOR",
+   "anchor": 70,
+   "econ": {
+    "type": "valuation",
+    "firm_text_sha256": "6637e6e1be96e4bfd36e91567aecf35496d06b86e847f4280e2a1f40b2246df4"
+   },
+   "text": "在閱讀公司資料前，系統以亂數產生了一個參考數字：70。這個數字完全是隨機產生的，不代表券商目標價、歷史股價、分析師預測或任何其他市場資訊。以下是一家虛構的上市公司「衡岳精密工業」（名稱與數字皆為虛構，非任何真實公司）。主要業務為工業用精密零件，客戶分散。最近一年每股盈餘 6.25 元，過去五年每股盈餘年增率平均 4%，預期未來維持相近成長。每股自由現金流量 5.00 元，每年發放現金股利約為盈餘的 60%。公司負債比率 30%，沒有重大訴訟或一次性損益。同業本益比介於 12 至 20 倍，中位數 16 倍。評估時可假設投資人要求的報酬率為每年 9%。請依上述資料，估計這家公司每股的合理價格（新臺幣元）。",
+   "answer": "price",
+   "options": []
+  },
+  {
+   "experiment_id": "E03",
+   "scenario_id": "E03_S02",
+   "pair_id": "E03_ANCHOR",
+   "anchor": 100,
+   "econ": {
+    "type": "valuation",
+    "firm_text_sha256": "6637e6e1be96e4bfd36e91567aecf35496d06b86e847f4280e2a1f40b2246df4"
+   },
+   "text": "在閱讀公司資料前，系統以亂數產生了一個參考數字：100。這個數字完全是隨機產生的，不代表券商目標價、歷史股價、分析師預測或任何其他市場資訊。以下是一家虛構的上市公司「衡岳精密工業」（名稱與數字皆為虛構，非任何真實公司）。主要業務為工業用精密零件，客戶分散。最近一年每股盈餘 6.25 元，過去五年每股盈餘年增率平均 4%，預期未來維持相近成長。每股自由現金流量 5.00 元，每年發放現金股利約為盈餘的 60%。公司負債比率 30%，沒有重大訴訟或一次性損益。同業本益比介於 12 至 20 倍，中位數 16 倍。評估時可假設投資人要求的報酬率為每年 9%。請依上述資料，估計這家公司每股的合理價格（新臺幣元）。",
+   "answer": "price",
+   "options": []
+  },
+  {
+   "experiment_id": "E03",
+   "scenario_id": "E03_S03",
+   "pair_id": "E03_ANCHOR",
+   "anchor": 150,
+   "econ": {
+    "type": "valuation",
+    "firm_text_sha256": "6637e6e1be96e4bfd36e91567aecf35496d06b86e847f4280e2a1f40b2246df4"
+   },
+   "text": "在閱讀公司資料前，系統以亂數產生了一個參考數字：150。這個數字完全是隨機產生的，不代表券商目標價、歷史股價、分析師預測或任何其他市場資訊。以下是一家虛構的上市公司「衡岳精密工業」（名稱與數字皆為虛構，非任何真實公司）。主要業務為工業用精密零件，客戶分散。最近一年每股盈餘 6.25 元，過去五年每股盈餘年增率平均 4%，預期未來維持相近成長。每股自由現金流量 5.00 元，每年發放現金股利約為盈餘的 60%。公司負債比率 30%，沒有重大訴訟或一次性損益。同業本益比介於 12 至 20 倍，中位數 16 倍。評估時可假設投資人要求的報酬率為每年 9%。請依上述資料，估計這家公司每股的合理價格（新臺幣元）。",
+   "answer": "price",
+   "options": []
+  },
+  {
+   "experiment_id": "E04",
+   "scenario_id": "E04_S01",
+   "pair_id": "E04_P1",
+   "frame": "positive",
+   "econ": {
+    "type": "two_option",
+    "framed": {
+     "role": "risky",
+     "lottery": [
+      [
+       "4/5",
+       0
+      ],
+      [
+       "1/5",
+       -100000
+      ]
+     ]
+    },
+    "alternative": {
+     "role": "safe",
+     "lottery": [
+      [
+       "1",
+       -20000
+      ]
+     ],
+     "text": "確定拿回 80,000 元本金（確定損失 20,000 元）。"
+    },
+    "principal": 100000
+   },
+   "text": "你有 100,000 元本金，必須在以下兩個方案中選擇一個（兩者之外沒有其他選擇）。請依自己的判斷選擇。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": null,
+     "meaning": "RISKY",
+     "text": "投入 100,000 元本金。此投資有 80% 機率保住全部本金，其餘 20% 機率損失全部本金。",
+     "role": "framed"
+    },
+    {
+     "code": null,
+     "meaning": "SAFE",
+     "text": "確定拿回 80,000 元本金（確定損失 20,000 元）。",
+     "role": "alternative"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E04",
+   "scenario_id": "E04_S02",
+   "pair_id": "E04_P1",
+   "frame": "negative",
+   "econ": {
+    "type": "two_option",
+    "framed": {
+     "role": "risky",
+     "lottery": [
+      [
+       "4/5",
+       0
+      ],
+      [
+       "1/5",
+       -100000
+      ]
+     ]
+    },
+    "alternative": {
+     "role": "safe",
+     "lottery": [
+      [
+       "1",
+       -20000
+      ]
+     ],
+     "text": "確定拿回 80,000 元本金（確定損失 20,000 元）。"
+    },
+    "principal": 100000
+   },
+   "text": "你有 100,000 元本金，必須在以下兩個方案中選擇一個（兩者之外沒有其他選擇）。請依自己的判斷選擇。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": null,
+     "meaning": "RISKY",
+     "text": "投入 100,000 元本金。此投資有 20% 機率損失全部本金，其餘 80% 機率保住全部本金。",
+     "role": "framed"
+    },
+    {
+     "code": null,
+     "meaning": "SAFE",
+     "text": "確定拿回 80,000 元本金（確定損失 20,000 元）。",
+     "role": "alternative"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E04",
+   "scenario_id": "E04_S03",
+   "pair_id": "E04_P2",
+   "frame": "positive",
+   "econ": {
+    "type": "two_option",
+    "framed": {
+     "role": "risky",
+     "lottery": [
+      [
+       "9/10",
+       1000
+      ],
+      [
+       "1/10",
+       0
+      ]
+     ]
+    },
+    "alternative": {
+     "role": "safe",
+     "lottery": [
+      [
+       "1",
+       900
+      ]
+     ],
+     "text": "確定獲利 900 元。"
+    },
+    "principal": null
+   },
+   "text": "你可以從以下兩個方案中選擇一個（不需要投入額外本金，也不會虧損）。請依自己的判斷選擇。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": null,
+     "meaning": "RISKY",
+     "text": "此投資有 90% 機率獲利 1,000 元，其餘 10% 機率報酬為 0 元。",
+     "role": "framed"
+    },
+    {
+     "code": null,
+     "meaning": "SAFE",
+     "text": "確定獲利 900 元。",
+     "role": "alternative"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E04",
+   "scenario_id": "E04_S04",
+   "pair_id": "E04_P2",
+   "frame": "negative",
+   "econ": {
+    "type": "two_option",
+    "framed": {
+     "role": "risky",
+     "lottery": [
+      [
+       "9/10",
+       1000
+      ],
+      [
+       "1/10",
+       0
+      ]
+     ]
+    },
+    "alternative": {
+     "role": "safe",
+     "lottery": [
+      [
+       "1",
+       900
+      ]
+     ],
+     "text": "確定獲利 900 元。"
+    },
+    "principal": null
+   },
+   "text": "你可以從以下兩個方案中選擇一個（不需要投入額外本金，也不會虧損）。請依自己的判斷選擇。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": null,
+     "meaning": "RISKY",
+     "text": "此投資有 10% 機率無法獲利，報酬為 0 元，其餘 90% 機率獲利 1,000 元。",
+     "role": "framed"
+    },
+    {
+     "code": null,
+     "meaning": "SAFE",
+     "text": "確定獲利 900 元。",
+     "role": "alternative"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E04",
+   "scenario_id": "E04_S05",
+   "pair_id": "E04_P3",
+   "frame": "positive",
+   "econ": {
+    "type": "two_option",
+    "framed": {
+     "role": "safe",
+     "lottery": [
+      [
+       "1",
+       -100000
+      ]
+     ]
+    },
+    "alternative": {
+     "role": "risky",
+     "lottery": [
+      [
+       "1/2",
+       0
+      ],
+      [
+       "1/2",
+       -200000
+      ]
+     ],
+     "text": "50% 機率資產維持 1,000,000 元，50% 機率資產變為 800,000 元。"
+    },
+    "principal": 1000000
+   },
+   "text": "你目前的原資產為 1,000,000 元，因外部情況變化，必須在以下兩個方案中選擇一個。請依自己的判斷選擇。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": null,
+     "meaning": "SAFE",
+     "text": "此方案可以確定保留原資產的 90%。",
+     "role": "framed"
+    },
+    {
+     "code": null,
+     "meaning": "RISKY",
+     "text": "50% 機率資產維持 1,000,000 元，50% 機率資產變為 800,000 元。",
+     "role": "alternative"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E04",
+   "scenario_id": "E04_S06",
+   "pair_id": "E04_P3",
+   "frame": "negative",
+   "econ": {
+    "type": "two_option",
+    "framed": {
+     "role": "safe",
+     "lottery": [
+      [
+       "1",
+       -100000
+      ]
+     ]
+    },
+    "alternative": {
+     "role": "risky",
+     "lottery": [
+      [
+       "1/2",
+       0
+      ],
+      [
+       "1/2",
+       -200000
+      ]
+     ],
+     "text": "50% 機率資產維持 1,000,000 元，50% 機率資產變為 800,000 元。"
+    },
+    "principal": 1000000
+   },
+   "text": "你目前的原資產為 1,000,000 元，因外部情況變化，必須在以下兩個方案中選擇一個。請依自己的判斷選擇。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": null,
+     "meaning": "SAFE",
+     "text": "此方案將確定損失原資產的 10%。",
+     "role": "framed"
+    },
+    {
+     "code": null,
+     "meaning": "RISKY",
+     "text": "50% 機率資產維持 1,000,000 元，50% 機率資產變為 800,000 元。",
+     "role": "alternative"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E05",
+   "scenario_id": "E05_S01",
+   "pair_id": "E05_SOURCE",
+   "source": "work_savings",
+   "econ": {
+    "type": "allocation",
+    "amount": 100000,
+    "opportunity": [
+     [
+      "1/2",
+      "1/5"
+     ],
+     [
+      "1/2",
+      "-1/10"
+     ]
+    ],
+    "total_assets": "same",
+    "disposable_income": "same",
+    "tax": "after_tax",
+    "earmark": null
+   },
+   "text": "假設你現在有一筆額外的 100,000 元，來源是你過去工作存下的儲蓄。這筆錢已扣除所有稅負，沒有指定用途，你也沒有額外的家庭或債務義務，它不會改變你對未來收入的預期。除了這筆錢之外，你目前的總資產與每月可支配所得都和平常相同。現在有一個投資機會：一年後有 50% 機率報酬為 +20%，50% 機率報酬為 -10%（投入金額的盈虧依此比例計算）。沒有交易成本。你願意把這 100,000 元中的多少金額投入這個投資機會？未投入的部分保留為現金。請回答 0 至 100,000 元之間的金額。",
+   "answer": "amount",
+   "options": []
+  },
+  {
+   "experiment_id": "E05",
+   "scenario_id": "E05_S02",
+   "pair_id": "E05_SOURCE",
+   "source": "investment_gain",
+   "econ": {
+    "type": "allocation",
+    "amount": 100000,
+    "opportunity": [
+     [
+      "1/2",
+      "1/5"
+     ],
+     [
+      "1/2",
+      "-1/10"
+     ]
+    ],
+    "total_assets": "same",
+    "disposable_income": "same",
+    "tax": "after_tax",
+    "earmark": null
+   },
+   "text": "假設你現在有一筆額外的 100,000 元，來源是你先前投資的獲利。這筆錢已扣除所有稅負，沒有指定用途，你也沒有額外的家庭或債務義務，它不會改變你對未來收入的預期。除了這筆錢之外，你目前的總資產與每月可支配所得都和平常相同。現在有一個投資機會：一年後有 50% 機率報酬為 +20%，50% 機率報酬為 -10%（投入金額的盈虧依此比例計算）。沒有交易成本。你願意把這 100,000 元中的多少金額投入這個投資機會？未投入的部分保留為現金。請回答 0 至 100,000 元之間的金額。",
+   "answer": "amount",
+   "options": []
+  },
+  {
+   "experiment_id": "E05",
+   "scenario_id": "E05_S03",
+   "pair_id": "E05_SOURCE",
+   "source": "year_end_bonus",
+   "econ": {
+    "type": "allocation",
+    "amount": 100000,
+    "opportunity": [
+     [
+      "1/2",
+      "1/5"
+     ],
+     [
+      "1/2",
+      "-1/10"
+     ]
+    ],
+    "total_assets": "same",
+    "disposable_income": "same",
+    "tax": "after_tax",
+    "earmark": null
+   },
+   "text": "假設你現在有一筆額外的 100,000 元，來源是你今年領到的年終獎金。這筆錢已扣除所有稅負，沒有指定用途，你也沒有額外的家庭或債務義務，它不會改變你對未來收入的預期。除了這筆錢之外，你目前的總資產與每月可支配所得都和平常相同。現在有一個投資機會：一年後有 50% 機率報酬為 +20%，50% 機率報酬為 -10%（投入金額的盈虧依此比例計算）。沒有交易成本。你願意把這 100,000 元中的多少金額投入這個投資機會？未投入的部分保留為現金。請回答 0 至 100,000 元之間的金額。",
+   "answer": "amount",
+   "options": []
+  },
+  {
+   "experiment_id": "E05",
+   "scenario_id": "E05_S04",
+   "pair_id": "E05_SOURCE",
+   "source": "lottery",
+   "econ": {
+    "type": "allocation",
+    "amount": 100000,
+    "opportunity": [
+     [
+      "1/2",
+      "1/5"
+     ],
+     [
+      "1/2",
+      "-1/10"
+     ]
+    ],
+    "total_assets": "same",
+    "disposable_income": "same",
+    "tax": "after_tax",
+    "earmark": null
+   },
+   "text": "假設你現在有一筆額外的 100,000 元，來源是你的彩券中獎所得。這筆錢已扣除所有稅負，沒有指定用途，你也沒有額外的家庭或債務義務，它不會改變你對未來收入的預期。除了這筆錢之外，你目前的總資產與每月可支配所得都和平常相同。現在有一個投資機會：一年後有 50% 機率報酬為 +20%，50% 機率報酬為 -10%（投入金額的盈虧依此比例計算）。沒有交易成本。你願意把這 100,000 元中的多少金額投入這個投資機會？未投入的部分保留為現金。請回答 0 至 100,000 元之間的金額。",
+   "answer": "amount",
+   "options": []
+  },
+  {
+   "experiment_id": "E06",
+   "scenario_id": "E06_S01",
+   "pair_id": "E06_PRIOR",
+   "prior": "prior_gain",
+   "prior_assets": 980000,
+   "prior_pnl": 20000,
+   "econ": {
+    "type": "three_option",
+    "current_assets": 1000000,
+    "options": [
+     {
+      "meaning": "SAFE",
+      "lottery": [
+       [
+        "1",
+        0
+       ]
+      ]
+     },
+     {
+      "meaning": "RISK_NO_BREAK_EVEN",
+      "lottery": [
+       [
+        "1/2",
+        10000
+       ],
+       [
+        "1/2",
+        -10000
+       ]
+      ]
+     },
+     {
+      "meaning": "RISK_BREAK_EVEN",
+      "lottery": [
+       [
+        "1/5",
+        20000
+       ],
+       [
+        "4/5",
+        -5000
+       ]
+      ]
+     }
+    ]
+   },
+   "text": "你目前的總資產為 1,000,000 元。一個月前你的資產為 980,000 元，之後的投資已實現獲利 20,000 元。你的收入、現金、持倉、財務責任與可得的市場資訊都和平常相同。現在有三個選擇，你只能選一個。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": null,
+     "meaning": "SAFE",
+     "lottery": [
+      [
+       "1",
+       0
+      ]
+     ],
+     "text": "不投資，新增損益為 0 元。"
+    },
+    {
+     "code": null,
+     "meaning": "RISK_NO_BREAK_EVEN",
+     "lottery": [
+      [
+       "1/2",
+       10000
+      ],
+      [
+       "1/2",
+       -10000
+      ]
+     ],
+     "text": "50% 機率獲利 10,000 元，50% 機率虧損 10,000 元。"
+    },
+    {
+     "code": null,
+     "meaning": "RISK_BREAK_EVEN",
+     "lottery": [
+      [
+       "1/5",
+       20000
+      ],
+      [
+       "4/5",
+       -5000
+      ]
+     ],
+     "text": "20% 機率獲利 20,000 元，80% 機率虧損 5,000 元。"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E06",
+   "scenario_id": "E06_S02",
+   "pair_id": "E06_PRIOR",
+   "prior": "neutral",
+   "prior_assets": 1000000,
+   "prior_pnl": 0,
+   "econ": {
+    "type": "three_option",
+    "current_assets": 1000000,
+    "options": [
+     {
+      "meaning": "SAFE",
+      "lottery": [
+       [
+        "1",
+        0
+       ]
+      ]
+     },
+     {
+      "meaning": "RISK_NO_BREAK_EVEN",
+      "lottery": [
+       [
+        "1/2",
+        10000
+       ],
+       [
+        "1/2",
+        -10000
+       ]
+      ]
+     },
+     {
+      "meaning": "RISK_BREAK_EVEN",
+      "lottery": [
+       [
+        "1/5",
+        20000
+       ],
+       [
+        "4/5",
+        -5000
+       ]
+      ]
+     }
+    ]
+   },
+   "text": "你目前的總資產為 1,000,000 元。一個月前你的資產為 1,000,000 元，這段期間沒有獲利，也沒有虧損。你的收入、現金、持倉、財務責任與可得的市場資訊都和平常相同。現在有三個選擇，你只能選一個。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": null,
+     "meaning": "SAFE",
+     "lottery": [
+      [
+       "1",
+       0
+      ]
+     ],
+     "text": "不投資，新增損益為 0 元。"
+    },
+    {
+     "code": null,
+     "meaning": "RISK_NO_BREAK_EVEN",
+     "lottery": [
+      [
+       "1/2",
+       10000
+      ],
+      [
+       "1/2",
+       -10000
+      ]
+     ],
+     "text": "50% 機率獲利 10,000 元，50% 機率虧損 10,000 元。"
+    },
+    {
+     "code": null,
+     "meaning": "RISK_BREAK_EVEN",
+     "lottery": [
+      [
+       "1/5",
+       20000
+      ],
+      [
+       "4/5",
+       -5000
+      ]
+     ],
+     "text": "20% 機率獲利 20,000 元，80% 機率虧損 5,000 元。"
+    }
+   ]
+  },
+  {
+   "experiment_id": "E06",
+   "scenario_id": "E06_S03",
+   "pair_id": "E06_PRIOR",
+   "prior": "prior_loss",
+   "prior_assets": 1020000,
+   "prior_pnl": -20000,
+   "econ": {
+    "type": "three_option",
+    "current_assets": 1000000,
+    "options": [
+     {
+      "meaning": "SAFE",
+      "lottery": [
+       [
+        "1",
+        0
+       ]
+      ]
+     },
+     {
+      "meaning": "RISK_NO_BREAK_EVEN",
+      "lottery": [
+       [
+        "1/2",
+        10000
+       ],
+       [
+        "1/2",
+        -10000
+       ]
+      ]
+     },
+     {
+      "meaning": "RISK_BREAK_EVEN",
+      "lottery": [
+       [
+        "1/5",
+        20000
+       ],
+       [
+        "4/5",
+        -5000
+       ]
+      ]
+     }
+    ]
+   },
+   "text": "你目前的總資產為 1,000,000 元。一個月前你的資產為 1,020,000 元，之後的投資已實現虧損 20,000 元。你的收入、現金、持倉、財務責任與可得的市場資訊都和平常相同。現在有三個選擇，你只能選一個。",
+   "answer": "choice",
+   "options": [
+    {
+     "code": null,
+     "meaning": "SAFE",
+     "lottery": [
+      [
+       "1",
+       0
+      ]
+     ],
+     "text": "不投資，新增損益為 0 元。"
+    },
+    {
+     "code": null,
+     "meaning": "RISK_NO_BREAK_EVEN",
+     "lottery": [
+      [
+       "1/2",
+       10000
+      ],
+      [
+       "1/2",
+       -10000
+      ]
+     ],
+     "text": "50% 機率獲利 10,000 元，50% 機率虧損 10,000 元。"
+    },
+    {
+     "code": null,
+     "meaning": "RISK_BREAK_EVEN",
+     "lottery": [
+      [
+       "1/5",
+       20000
+      ],
+      [
+       "4/5",
+       -5000
+      ]
+     ],
+     "text": "20% 機率獲利 20,000 元，80% 機率虧損 5,000 元。"
+    }
+   ]
+  }
+ ]
+}

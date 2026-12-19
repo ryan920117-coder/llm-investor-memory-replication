@@ -1,0 +1,10 @@
+{
+  "group": "D3H",
+  "chat": true,
+  "memory": "full",
+  "num_ctx": 81920,
+  "runs": 1,
+  "pilot": false,
+  "pilot_reason": "user 2026-12-18: \u4e0d\u7528\u6e2c\u8a66 \u76f4\u63a5\u505a (no pilot; unit tests and the real-tokenizer context probe still run)",
+  "experiment_id": "ETFMEM_V4_D3H_FULLMEMORY_CHAT_NOFILTER_PRICEHIST60_MULTIDIM_RPI_QWEN38_Q8"
+}

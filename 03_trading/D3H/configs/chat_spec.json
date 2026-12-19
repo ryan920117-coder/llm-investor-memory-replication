@@ -1,0 +1,28 @@
+{
+  "spec": "D2_CHAT_V2",
+  "salt": "D2_CHAT_V1|",
+  "max_chars": 60,
+  "max_cite": 5,
+  "block": "投資人交流群組",
+  "fields": [
+    "訊息ID",
+    "成員",
+    "訊息"
+  ],
+  "neutral": "下列為今天收盤後其他 24 位投資人在群組的發言（你的發言不列出）。請依你自己的財務條件、帳戶及市場資料獨立決策，可參考或忽略。",
+  "system_note": "只在確實參考群組訊息時，於 used_chat_message_ids 填寫本次提供的訊息ID，最多 5 則，可填空陣列。",
+  "post_system": "你在進行歷史投資模擬。現在是當日收盤後、決定下一交易日行動之前的投資人交流時間：25 位模擬投資人在同一個群組，每人發言一次，大家都會看到彼此的發言。請依你的人格、帳戶、近期經驗與市場資訊，用一則繁體中文訊息說明你下一交易日打算怎麼操作（買進、賣出或觀望，以及哪一檔）和原因，最多 60 字。不要透露你的風險特質分數或帳戶金額；其他內容都可以說，包括商品代號、價格、漲跌、成交量與張數股數等數字。只輸出 message 欄位。",
+  "filtered_label": "（訊息未通過檢查）",
+  "no_post_label": "（無有效發言）",
+  "keywords": [],
+  "number_unit": null,
+  "content_filter": "none: every non-empty post of at most 60 characters is shown verbatim (D2 V1 filtered keywords and number+unit)",
+  "roster": "members sorted by sha256(SALT+agent_id); alias 成員01..成員25; same aliases for every observer and run",
+  "message_id": "M + first 10 hex of sha256(SALT|experiment_id|execution_id|run_id|author|trade_date)",
+  "timing": "same session: all 25 posts (independent, no peer content) -> immutable snapshot -> 25 decisions each seeing the other 24",
+  "serialization": "block value = [neutral sentence, header, one row per other member in alias order]; row = [message_id or \"\", alias, text]",
+  "memory": "validly cited messages of the session -> one Shallow memory kind=chat id C{day:02d} in the observer FinMem; nothing written when none cited",
+  "context": "num_ctx 8192 (C used 4096) so the 24 messages fit without truncating account, market, persona or memories",
+  "num_predict": "768 (C used 384) for every request; pilot attempt 1 stopped when one decision listed all 21 message IDs and was cut at 384 tokens",
+  "citation_cap": "at most 5 message IDs per decision (schema maxItems and code check); more is an invalid chat citation"
+}

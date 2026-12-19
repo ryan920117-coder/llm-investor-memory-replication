@@ -1,0 +1,20 @@
+{
+  "pinned": {
+    "endpoint": "http://127.0.0.1:11558",
+    "pid": 14083,
+    "gpu_uuid": "GPU-20fa14ab-eb5f-49cf-ec53-d25f89170c33",
+    "gpu_index": 0,
+    "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+    "model": "qwen3.8:27b-q8_0",
+    "digest": "8f5fb6b71ea00052cbe8545738c55ce61112c4e571cb60ca4dad00b131766039",
+    "keep_alive": -1,
+    "min_free_MiB": 36000,
+    "authorization": "user 2026-12-18: D3H formal R1 only, no pilot (GPU 0)"
+  },
+  "embed": {
+    "pid": 14382,
+    "url": "http://127.0.0.1:11549"
+  },
+  "started": "2026-12-18T17:32:14+0800",
+  "reason": "server reboot 2026-12-18; restarted our own services"
+}

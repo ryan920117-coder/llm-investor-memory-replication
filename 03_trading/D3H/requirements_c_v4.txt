@@ -1,0 +1,16 @@
+ollama
+requests
+httpx
+numpy
+pandas
+scipy
+statsmodels
+scikit-learn
+pydantic==2.14.3
+openpyxl
+matplotlib
+seaborn
+tqdm
+pytest
+tenacity
+pyarrow

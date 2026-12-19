@@ -1,0 +1,35 @@
+{
+ "time": "2026-12-19T07:30:21.657467+00:00",
+ "cuda": {
+  "cuInit": 0,
+  "devices": 2
+ },
+ "nvidia_smi": {
+  "returncode": 0,
+  "stdout": "0, NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 15 MiB, 97887 MiB, 0 %\n1, NVIDIA RTX A6000, 15 MiB, 49140 MiB, 0 %",
+  "stderr": ""
+ },
+ "endpoint": "http://127.0.0.1:11568",
+ "endpoint_process": {
+  "pid": 42096,
+  "gpu_index": 1,
+  "gpu_name": "NVIDIA RTX A6000",
+  "gpu_uuid": "GPU-d50c9ae4-4cf6-918d-a975-82a88be605a1",
+  "env": {
+   "OLLAMA_MODELS": "<SERVER_HOME>/ollama-models",
+   "CUDA_VISIBLE_DEVICES": "GPU-d50c9ae4-4cf6-918d-a975-82a88be605a1",
+   "OLLAMA_HOST": "127.0.0.1:11568",
+   "OLLAMA_NUM_PARALLEL": "1",
+   "OLLAMA_MAX_LOADED_MODELS": "1",
+   "OLLAMA_NO_CLOUD": "1",
+   "OLLAMA_KEEP_ALIVE": "30m"
+  }
+ },
+ "ps": {
+  "loaded": false
+ },
+ "model_present": true,
+ "version": {
+  "version": "0.40.16"
+ }
+}

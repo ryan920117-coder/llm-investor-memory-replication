@@ -1,0 +1,13 @@
+{
+ "time": "2026-12-19T08:12:14.943772+00:00",
+ "phase": "formal_D3H",
+ "done_this_call": 625,
+ "todo_this_call": 625,
+ "success": 625,
+ "per_min": 14.923485335980459,
+ "eta_minutes": 0.0,
+ "workers": 1,
+ "complete_overall": 625,
+ "planned": 625,
+ "job_set": "D3H"
+}
