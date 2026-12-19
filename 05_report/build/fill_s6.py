@@ -2,7 +2,9 @@
 import zipfile, re, sys, os
 URL = 'https://github.com/ryan920117-coder/llm-investor-memory-replication'
 PRE = '重現資料包：'
-POST = '（公開）。內含 25 位合成人格與問卷校正紀錄、A／B／C2／D3 四組交易模擬程式與完整紀錄、行為金融情境實驗題目與 9,000 次原始回應，以及報告圖表與產生程式，並附 README 與 SHA256 核對清單。'
+POST = '（公開）。內含 25 位合成人格與問卷校正紀錄、A／B／C2／D3 四組與延伸組 D3H 的交易模擬程式與完整紀錄、行為金融情境實驗題目與 9,625 次原始回應，以及報告圖表與產生程式，並附 README 與 SHA256 核對清單。'
+if os.environ.get('FR_CONTENT') == 'content_short.py':   # condensed version: shorter description
+    POST = '（公開），含人格與問卷紀錄、五組交易模擬與情境實驗的程式與原始紀錄、報告圖表程式及 SHA256 核對清單。'
 F = '<w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/>'
 def run(t, link=False):
     st = '<w:rStyle w:val="Hyperlink"/>' if link else ''

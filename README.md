@@ -31,7 +31,7 @@
   main/                         主實驗：題目 scenarios/、程式 scripts/、第 60 日狀態 states/、原始回應、分析與圖表
   supplement_S2/                補充實驗 S2：E06 損益兩平／賭場金錢五組、E04 框架 B／C2／D3
   supplement_D3H/               D3H 第 60 日狀態的情境實驗（625 題，題目、選項順序與種子同 D3 R1；analysis/ 為與 D3 的比較）
-05_report/                      研究報告正文 PDF、報告圖表與產生程式
+05_report/                      研究報告正文 PDF（完整版與 12 頁濃縮版）、報告圖表與產生程式（build/content.py 完整版、content_short.py 濃縮版；build/d3h_stats/ 為 D3H 補充數字的計算程式）
 SHA256SUMS.txt                  本 repo 所有檔案的 SHA256 核對清單
 ```
 
@@ -45,7 +45,7 @@ SHA256SUMS.txt                  本 repo 所有檔案的 SHA256 核對清單
 | 2.2 交易模擬設計（表 2） | `03_trading/A/shared/source_code/`、各組 `*_Experiment_Config.json` |
 | 2.3 三項動態風險值與 RPI（式 1–3） | `03_trading/B/calibration.zip`、`03_trading/B/06_Risk_Coefficients_V4.json`、各組 `07_*`、`08_Daily_RPI.csv`、`analyze_rpi.py` |
 | 2.4 情境實驗與題目（表 3） | `04_behavioral_experiments/*/scenarios/`、`scripts/` |
-| 3.1–3.3 交易結果（圖 2、圖 3、表 4） | 各組每日決策、成交與帳戶檔；`05_report/build/make_figs.py` |
+| 3.1–3.3 交易結果（圖 2、圖 3、表 4） | 各組每日決策、成交與帳戶檔；`05_report/build/make_figs.py`；D3H 的表 4 欄位、理由重複、持股日盈虧與群組聊天數字：`05_report/build/d3h_stats/` |
 | 3.4 情境實驗結果（圖 4、表 5–7） | `04_behavioral_experiments/*/analysis/`、`reports/`、`figures/` |
 | 2.6、3.6 延伸實驗 D3H（圖 5、表 8–9） | `03_trading/D3H/`（`results/D3H_vs_D3_R1配對比較.xlsx`、`results/analyze_d3h.py`）、`04_behavioral_experiments/supplement_D3H/analysis/` |
 

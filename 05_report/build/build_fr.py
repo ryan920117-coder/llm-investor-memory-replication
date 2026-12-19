@@ -1,11 +1,11 @@
 """Builds the competition report from the user's two templates (cover / body), keeping their page setup, fonts and section titles.
 Outputs: 封面.docx, 正文.docx, 完整版.docx (cover + body, body pages numbered from 1)."""
-import re, sys, zipfile
+import os, re, sys, zipfile
 from pathlib import Path
 from xml.sax.saxutils import escape
 from PIL import Image
 HERE = Path(__file__).resolve().parent; TPL = HERE.parent / 'tpl'
-exec(open(HERE / 'content.py', encoding='utf8').read())
+exec(open(HERE / os.environ.get('FR_CONTENT', 'content.py'), encoding='utf8').read())  # FR_CONTENT=content_short.py for the condensed version
 FIGS = {'figs/FS3_framing_by_group.png': HERE.parent / 'BFV1_S2_結果/figures/FS3_framing_by_group.png'}
 CW = 8640  # Letter 12240 - 2 x 1800 (template margins)
 F = '<w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/>'
@@ -30,6 +30,11 @@ def H1(t): return para(t, 28, True, 'left', 240, 120, '', keep=True)          # 
 def H2(t): return para(t, 24, True, 'left', 120, 60, '<w:ind w:left="288"/>', keep=True)
 def P(t): return para(t)
 def BUL(t): return para(t, num=90, ind='<w:ind w:left="768" w:hanging="360"/>', after=80)
+def NUM(t):
+    """Numbered item: 'n.\ttext' -> number, tab to the hanging indent, text."""
+    n, rest = t.split('\t', 1); p = para(rest, ind='<w:ind w:left="768" w:hanging="360"/>', after=80); k = p.index('</w:pPr>') + 8
+    tab = f'<w:r><w:rPr>{F}<w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr><w:tab/></w:r>'
+    return p[:k] + runs(n) + tab + p[k:]
 def QUOTE(t):
     return (f'<w:p><w:pPr><w:pBdr><w:left w:val="single" w:sz="18" w:space="8" w:color="8EA9DB"/></w:pBdr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/>'
             f'<w:spacing w:before="40" w:after="120" w:line="276" w:lineRule="auto"/><w:ind w:left="576" w:right="144"/><w:jc w:val="both"/></w:pPr>{runs(t, 21)}</w:p>')
@@ -92,6 +97,7 @@ def blocks(items):
     for kind, v in items:
         if kind == 'p': out.append(P(v))
         elif kind == 'b': out.append(BUL(v))
+        elif kind == 'n': out.append(NUM(v))
         elif kind == 'h2': out.append(H2(v))
         elif kind == 'fig': out.append(figure(*v))
         elif kind == 'tbl': out.append(table(v))
@@ -103,7 +109,19 @@ body = [para(TITLE, 32, True, 'center', 0, 240, ''), para('摘要', 28, True, 'c
 body += [para(t, ind='<w:ind w:firstLine="480"/>') for t in ABSTRACT] + [para(KEYWORDS, 24, False, 'left', 60, 240, '')]
 body += [H1('1. 問題定義'), blocks(S1), H1('2. 執行方法與資料說明'), blocks(S2_DESIGN), H1('3. 分析結果與實務應用'), blocks(S3),
          H1('4. 結論與具體建議'), blocks(S4), H1('5. 參考文獻')]
-body += [para(r, 22, False, 'left', 0, 80, '<w:ind w:left="768" w:hanging="480"/>') for r in REFS]
+def LINK(u):
+    return (f'<w:r><w:rPr><w:rStyle w:val="Hyperlink"/><w:rFonts w:ascii="Times New Roman" w:eastAsia="標楷體" w:hAnsi="Times New Roman"/><w:color w:val="0563C1"/>'
+            f'<w:u w:val="single"/><w:sz w:val="22"/><w:szCs w:val="22"/></w:rPr><w:t xml:space="preserve">{escape(u)}</w:t></w:r>')
+REF_RELS = []
+for r in REFS:
+    m = re.match(r'^(.*?) \((\d{4})\)', r); auth = m.group(1) if m else r.split('（')[0]
+    u = REF_URLS.get(f'{auth} ({m.group(2)})') if m and f'{auth} ({m.group(2)})' in REF_URLS else REF_URLS.get(auth)
+    p = para(r, 22, False, 'left', 0, 80, '<w:ind w:left="768" w:hanging="480"/>')
+    if u:
+        REF_RELS.append(u); rid = f'rIdRef{len(REF_RELS)}'
+        p = p[:-len('</w:p>')] + runs(' ', 22) + f'<w:hyperlink r:id="{rid}" w:history="1">{LINK(u)}</w:hyperlink></w:p>'
+    body.append(p)
+assert len(REF_RELS) == len(REF_URLS), ('reference link keys not matched', len(REF_RELS), len(REF_URLS))
 body += [H1('6. 分析結果重現資料包連結網址 (自主提供)'), P(S6)]
 BODY = ''.join(body)
 
@@ -126,6 +144,8 @@ def package(tpl, out, inner, sect_extra='', with_body_parts=True):
         files['word/footer1.xml'] = FOOTER.encode('utf8')
         rels = files['word/_rels/document.xml.rels'].decode('utf8')
         add = '<Relationship Id="rIdFtr1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer" Target="footer1.xml"/>'
+        for k, u in enumerate(REF_RELS, 1):
+            add += f'<Relationship Id="rIdRef{k}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Target="{escape(u)}" TargetMode="External"/>'
         for k, src in enumerate(IMGS, 1):
             add += f'<Relationship Id="rIdFig{k}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/fig{k}.png"/>'
             files[f'word/media/fig{k}.png'] = Path(src).read_bytes()
@@ -153,7 +173,7 @@ def cover_inner():
     new = f'<w:p>{ppr}<w:r><w:rPr>{rpr}</w:rPr><w:t xml:space="preserve">研究題目：{escape(TITLE)}</w:t></w:r></w:p>'
     return inner.replace(tgt, new)
 
-OUT = HERE / 'out'; OUT.mkdir(exist_ok=True)
+OUT = HERE / os.environ.get('FR_OUT', 'out'); OUT.mkdir(exist_ok=True)
 package('body', OUT / '正文.docx', BODY)
 cov = cover_inner()
 package('cover', OUT / '封面.docx', cov, with_body_parts=False)
@@ -163,4 +183,4 @@ print('built', [p.name for p in OUT.iterdir()], 'images', len(IMGS))
 
 # Section 6: replace the placeholder with the public replication-package link (clickable).
 import subprocess
-subprocess.run([sys.executable, str(HERE / 'fill_s6.py'), str(HERE / 'out' / '正文.docx'), str(HERE / 'out' / '完整版.docx')], check=True)
+subprocess.run([sys.executable, str(HERE / 'fill_s6.py'), str(OUT / '正文.docx'), str(OUT / '完整版.docx')], check=True)
