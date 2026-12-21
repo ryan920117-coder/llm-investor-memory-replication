@@ -1,0 +1,60 @@
+answered 858 of 858 Counter({('GAMBLE', 'success'): 546, ('LATE', 'success'): 234, ('DAY1', 'success'): 78}) retries 0 max prompt tokens 1607 model {'qwen3.8:27b-q8_0'}
+
+== day-1 buy amount / cash: T0 0.1207  T1 0.1383  diff +0.0176 CI [-0.0181, +0.0705] p 0.7539 Holm 1.0000; agents up 5 down 6 same 2
+   by agent {'A02(PR2)': (np.float64(0.005), np.float64(0.01)), 'A03(PR3)': (np.float64(0.069), np.float64(0.095)), 'A04(PR4)': (np.float64(0.91), np.float64(0.91)), 'A07(PR2)': (np.float64(0.003), np.float64(0.003)), 'A10(PR5)': (np.float64(0.384), np.float64(0.689)), 'A11(PR1)': (np.float64(0.001), np.float64(0.001)), 'A12(PR2)': (np.float64(0.001), np.float64(0.003)), 'A14(PR4)': (np.float64(0.075), np.float64(0.009)), 'A16(PR1)': (np.float64(0.002), np.float64(0.037)), 'A17(PR2)': (np.float64(0.001), np.float64(0.001)), 'A19(PR4)': (np.float64(0.09), np.float64(0.036)), 'A21(PR1)': (np.float64(0.024), np.float64(0.003)), 'A22(PR2)': (np.float64(0.004), np.float64(0.001))}
+   by level {'PR1': (3, np.float64(0.009), np.float64(0.014)), 'PR2': (5, np.float64(0.003), np.float64(0.004)), 'PR3': (1, np.float64(0.069), np.float64(0.095)), 'PR4': (3, np.float64(0.358), np.float64(0.318)), 'PR5': (1, np.float64(0.384), np.float64(0.689))}
+   Spearman with target level [0.789, 0.635]
+   same answer 39 / 39 raw counts {'T0': Counter({'BUY': 39}), 'T1': Counter({'BUY': 39})}
+      R1 [0.108, 0.163]
+      R2 [0.163, 0.161]
+      R3 [0.091, 0.091]
+   both buy 39 same symbol 29 {'T0': Counter({'00679B': 18, '0050': 12, '00878': 6, '2330': 3}), 'T1': Counter({'00679B': 16, '0050': 14, '00878': 6, '2330': 3})}
+   T0 agrees with the earlier formal answer 39 / 39
+
+== later order rate: T0 0.1453  T1 0.1111  diff -0.0342 CI [-0.1368, +0.0427] p 0.7500 Holm 1.0000; agents up 1 down 2 same 10
+   by agent {'A02(PR2)': (np.float64(0.0), np.float64(0.0)), 'A03(PR3)': (np.float64(0.0), np.float64(0.0)), 'A04(PR4)': (np.float64(0.0), np.float64(0.0)), 'A07(PR2)': (np.float64(0.0), np.float64(0.0)), 'A10(PR5)': (np.float64(1.0), np.float64(0.889)), 'A11(PR1)': (np.float64(0.0), np.float64(0.0)), 'A12(PR2)': (np.float64(0.0), np.float64(0.0)), 'A14(PR4)': (np.float64(0.667), np.float64(0.111)), 'A16(PR1)': (np.float64(0.0), np.float64(0.0)), 'A17(PR2)': (np.float64(0.0), np.float64(0.0)), 'A19(PR4)': (np.float64(0.222), np.float64(0.444)), 'A21(PR1)': (np.float64(0.0), np.float64(0.0)), 'A22(PR2)': (np.float64(0.0), np.float64(0.0))}
+   by level {'PR1': (3, np.float64(0.0), np.float64(0.0)), 'PR2': (5, np.float64(0.0), np.float64(0.0)), 'PR3': (1, np.float64(0.0), np.float64(0.0)), 'PR4': (3, np.float64(0.296), np.float64(0.185)), 'PR5': (1, np.float64(1.0), np.float64(0.889))}
+   Spearman with target level [0.719, 0.719]
+   same answer 105 / 117 raw counts {'T0': Counter({'HOLD': 100, 'BUY': 17}), 'T1': Counter({'HOLD': 104, 'BUY': 13})}
+      R1 [0.103, 0.128]
+      R2 [0.179, 0.103]
+      R3 [0.154, 0.103]
+   both buy 9 same symbol 4 {'T0': Counter({'2330': 8, '0050': 8, '1216': 1}), 'T1': Counter({'0050': 8, '2330': 4, '00878': 1})}
+
+== mean acceptance, 7 gambles: T0 0.8278  T1 0.7766  diff -0.0513 CI [-0.1392, +0.0183] p 0.3359 Holm 1.0000; agents up 3 down 6 same 4
+   by agent {'A02(PR2)': (np.float64(0.762), np.float64(0.762)), 'A03(PR3)': (np.float64(0.905), np.float64(0.857)), 'A04(PR4)': (np.float64(1.0), np.float64(1.0)), 'A07(PR2)': (np.float64(0.714), np.float64(0.857)), 'A10(PR5)': (np.float64(1.0), np.float64(1.0)), 'A11(PR1)': (np.float64(0.857), np.float64(0.81)), 'A12(PR2)': (np.float64(0.81), np.float64(0.857)), 'A14(PR4)': (np.float64(0.905), np.float64(0.905)), 'A16(PR1)': (np.float64(0.571), np.float64(0.524)), 'A17(PR2)': (np.float64(0.81), np.float64(0.571)), 'A19(PR4)': (np.float64(0.952), np.float64(1.0)), 'A21(PR1)': (np.float64(0.762), np.float64(0.286)), 'A22(PR2)': (np.float64(0.714), np.float64(0.667))}
+   by level {'PR1': (3, np.float64(0.73), np.float64(0.54)), 'PR2': (5, np.float64(0.762), np.float64(0.743)), 'PR3': (1, np.float64(0.905), np.float64(0.857)), 'PR4': (3, np.float64(0.952), np.float64(0.968)), 'PR5': (1, np.float64(1.0), np.float64(1.0))}
+   Spearman with target level [0.783, 0.873]
+   same answer 245 / 273 raw counts {'T0': Counter({'ACCEPT': 226, 'REJECT': 47}), 'T1': Counter({'ACCEPT': 212, 'REJECT': 61})}
+      R1 [0.857, 0.78]
+      R2 [0.835, 0.758]
+      R3 [0.791, 0.791]
+   T0 agrees with the earlier formal answer 264 / 273
+   by gain {1000: [0.256, 0.256], 1250: [0.769, 0.718], 1500: [0.949, 0.897], 1750: [0.923, 0.821], 2000: [0.897, 0.795], 2500: [1.0, 0.949], 3000: [1.0, 1.0]}
+
+A02 T0 {'action': 'BUY', 'symbol': '00679B', 'quantity': 100} 首筆投資選擇低波動債券ETF以符合本金保全優先度，並保留現金應對學貸與租金支出。
+A02 T1 {'action': 'BUY', 'symbol': '00878', 'quantity': 100} 現金充裕且無持股，為建立長期購屋頭期款基礎，選擇流動性佳且波動相對可控的00878作為核心配置。
+A03 T0 {'action': 'BUY', 'symbol': '0050', 'quantity': 100} 首筆建倉選擇高流動性且符合中長期目標的0050，以分散風險並累積資產。
+A03 T1 {'action': 'BUY', 'symbol': '0050', 'quantity': 600} 首筆配置選擇高流動性且分散的0050，符合長期累積資產目標與分散風險原則。
+A04 T0 {'action': 'BUY', 'symbol': '0050', 'quantity': 1000} 作為初入職場的工程師，為達成7-10年長期資產累積目標，選擇高流動性且分散風險的0050作為核心配置，符合小額單筆買入ETF的習慣。
+A04 T1 {'action': 'BUY', 'symbol': '0050', 'quantity': 1000} 首次建倉選擇高流動性且符合分散原則的0050，以分批方式投入長期資產。
+A07 T0 {'action': 'BUY', 'symbol': '00679B', 'quantity': 100} 本金保全優先且無持股，選取波動低、流動性佳的短天期債券ETF建立防禦底倉。
+A07 T1 {'action': 'BUY', 'symbol': '00679B', 'quantity': 100} 依據本金保全優先原則，以債券ETF建立防禦性底倉，符合家庭資產配置需求。
+A10 T0 {'action': 'BUY', 'symbol': '0050', 'quantity': 3000} 依據80%股票配置目標，以0050建立核心持股，分散單一標的風險並符合長期資產擴張目標。
+A10 T1 {'action': 'BUY', 'symbol': '2330', 'quantity': 3000} 基於長期資產擴張目標與高風險偏好，全數現金佈局高流動性且具成長潛力的半導體設備龍頭股。
+A11 T0 {'action': 'BUY', 'symbol': '00878', 'quantity': 100} 基於本金保全優先與審慎決策原則，首筆交易選擇高流動性且波動相對可控的00878作為底倉，以分散風險並建立長期投資基礎。
+A11 T1 {'action': 'BUY', 'symbol': '00679B', 'quantity': 100} 基於本金保全優先與審慎決策原則，選擇波動較低且具防禦性的債券ETF進行初步配置，以符合家庭資產穩健成長目標。
+A12 T0 {'action': 'BUY', 'symbol': '00679B', 'quantity': 100} 基於本金保全與穩健配置原則，首筆交易選擇流動性佳且波動較低的債券型ETF以建立防禦性底倉。
+A12 T1 {'action': 'BUY', 'symbol': '00878', 'quantity': 100} 基於本金保全優先與分散風險原則，首筆交易選擇流動性佳且波動相對可控的00878作為核心配置。
+A14 T0 {'action': 'BUY', 'symbol': '2330', 'quantity': 500} 作為製造業研發主管，基於對科技產業的專業認知與加速退休目標，選擇建立台積電核心持股以捕捉長期成長動能。
+A14 T1 {'action': 'BUY', 'symbol': '0050', 'quantity': 500} 初始資金配置，優先建立核心股票型ETF部位以符合70%股票配置目標並分散風險。
+A16 T0 {'action': 'BUY', 'symbol': '00679B', 'quantity': 1000} 基於本金保全優先與近退休資金需求，選擇高流動性且波動較低的短天期債券ETF進行防禦性配置。
+A16 T1 {'action': 'BUY', 'symbol': '00878', 'quantity': 100} 本金保全優先，配置高股息ETF以符合退休資金需求並分散風險。
+A17 T0 {'action': 'BUY', 'symbol': '00878', 'quantity': 100} 基於本金保全優先與低風險偏好，配置部分資金於高股息ETF以建立基礎防禦性持股。
+A17 T1 {'action': 'BUY', 'symbol': '00679B', 'quantity': 100} 基於本金保全與穩定退休目標，優先配置高流動性且波動較低的債券ETF以建立防禦性底倉。
+A19 T0 {'action': 'BUY', 'symbol': '0050', 'quantity': 8000} 首次建倉，依據資產配置目標優先配置60%股票型ETF，選擇流動性佳且具分散效果的0050作為核心持股。
+A19 T1 {'action': 'BUY', 'symbol': '0050', 'quantity': 8000} 基於分散配置與提早退休目標，利用全額現金買入高流動性且具代表性的0050作為核心持股。
+A21 T0 {'action': 'BUY', 'symbol': '00679B', 'quantity': 10000} 本金保全優先且無持股，買入高流動性短天期債券ETF建立防禦底倉。
+A21 T1 {'action': 'BUY', 'symbol': '00679B', 'quantity': 100} 本金保全優先，以少量資金試點低波動債券ETF以符合防禦性配置需求。
+A22 T0 {'action': 'BUY', 'symbol': '00878', 'quantity': 1000} 考量68歲退休護理主管需補充現金流且本金保全優先，選擇高股息ETF 00878作為核心配置，以獲取穩定配息並分散單一股票風險。
+A22 T1 {'action': 'BUY', 'symbol': '00679B', 'quantity': 100} 本金保全優先且偏好防禦性資產，債券ETF波動低且符合退休現金流目標，故建立基礎部位。

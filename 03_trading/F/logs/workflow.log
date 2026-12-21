@@ -1,0 +1,71 @@
+F workflow start ETFMEM_V4_F_EMOTIONTRAIT_FULLMEMORY_CHAT_NOFILTER_PRICEHIST60_MULTIDIM_RPI_QWEN38_Q8 exec_20261219_f7a2c41e 52279
+CHECK OK exec_20261219_f7a2c41e C max prompt tokens {'n': 4500, 'max': 3676, 'p99': 3636, 'over_3500': 128}
+SELECTED GPU 1 NVIDIA RTX A6000 http://127.0.0.1:11578
+FULL MEMORY PROBE C formal A03 R2 days 1-59 tokens 53245 + 2000 limit 81152
+TESTS PASSED
+PILOT SKIPPED (user decision) {"pilot": "skipped", "reason": "user 2026-12-19: F now on GPU 1, one run, other specifications identical to E / D3H (no pilot); unit tests and the real-tokenizer context probe still run", "num_ctx": 81920, "runs": 1}
+CHECK OK exec_20261219_f7a2c41e C max prompt tokens {'n': 4500, 'max': 3676, 'p99': 3636, 'over_3500': 128}
+SELECTED GPU 1 NVIDIA RTX A6000 http://127.0.0.1:11578
+PILOT PASS {"pilot": "skipped", "reason": "user 2026-12-19: F now on GPU 1, one run, other specifications identical to E / D3H (no pilot); unit tests and the real-tokenizer context probe still run", "num_ctx": 81920, "runs": 1}
+formal R1 1 snapshot 647ae58caf1e30d 
+formal R1 2 snapshot c11f06c3ad62863 
+formal R1 3 snapshot b209cd9fba1e74c 
+formal R1 4 snapshot 8990a12c2212dd7 
+formal R1 5 snapshot 86c165450416ba9 
+formal R1 6 snapshot 640e44be74f6647 
+formal R1 7 snapshot 5271fb8871c6b27 
+formal R1 8 snapshot 8f871008511b8df 
+formal R1 9 snapshot f32bfae450cc8b1 
+formal R1 10 snapshot 120e82aeddae08a 
+formal R1 11 snapshot 649c49276a062bd 
+formal R1 12 snapshot d483c6219eb97c9 
+formal R1 13 snapshot 64ef2ec1da63bbe 
+formal R1 14 snapshot 60f48f30693ccd1 
+formal R1 15 snapshot ae0891b4f345ffe 
+formal R1 16 snapshot 5a6047fa01349dc 
+formal R1 17 snapshot 3a5731783011e04 
+formal R1 18 snapshot ab04b0e3863efe3 
+formal R1 19 snapshot 17f360a6b0b1f96 
+formal R1 20 snapshot 1cc652b6f890c9a 
+formal R1 21 snapshot 8049ad7aac8fa83 
+formal R1 22 snapshot f310768df10b945 
+formal R1 23 snapshot 3ec7261e8339f29 
+formal R1 24 snapshot 4a091bf19c33e51 
+formal R1 25 snapshot c6b7553bf443e64 
+formal R1 26 snapshot b5409b8c96a2677 
+formal R1 27 snapshot 57c365d269c1eeb 
+formal R1 28 snapshot 247c52174b8bf9d 
+formal R1 29 snapshot 19a4206fa5fb38e 
+formal R1 30 snapshot 60757db16348e1f 
+formal R1 31 snapshot e09549beccdb527 
+formal R1 32 snapshot 34bd10a0bcd6388 
+formal R1 33 snapshot 6d4e51dc22b5066 
+formal R1 34 snapshot 95f6ec801783379 
+formal R1 35 snapshot f2aadfe47578c8c 
+formal R1 36 snapshot 9dd68f966cee966 
+formal R1 37 snapshot fe8ea274ddaf940 
+formal R1 38 snapshot bd1a2035734e68c 
+formal R1 39 snapshot 74a6949ea6292f7 
+formal R1 40 snapshot 60e8e8c53d5d413 
+formal R1 41 snapshot b17fe8148ad6d8f 
+formal R1 42 snapshot c2813e06f6cc04e 
+formal R1 43 snapshot 2450b1f6742ab56 
+formal R1 44 snapshot b2ebd624082b269 
+formal R1 45 snapshot c52909b6bbe45c5 
+formal R1 46 snapshot 81374c84c6e976d 
+formal R1 47 snapshot ad950b805b228d8 
+formal R1 48 snapshot e8f2e94dd906b86 
+formal R1 49 snapshot ae61fd2a2cf245d 
+formal R1 50 snapshot 1c14004d1d27fc6 
+formal R1 51 snapshot 7ebf92cf5e78bf3 
+formal R1 52 snapshot 3979e9074f8eed8 
+formal R1 53 snapshot c0daa1aea8b9d61 
+formal R1 54 snapshot ed9ae507797eb4f 
+formal R1 55 snapshot 99067874810c68a 
+formal R1 56 snapshot 74dca31cb80dcc6 
+formal R1 57 snapshot 3ce9655f8b6b3f6 
+formal R1 58 snapshot ea12e71913949e6 
+formal R1 59 snapshot 6e49da42a51c9a1 
+formal R1 60 snapshot 743d24ff4112278 
+FORMAL COMPLETE {'checkpoints': 1500, 'memory_reflections': 150, 'chat_posts': 1500, 'chat_snapshots': 60, 'chat_messages': 1500, 'chat_exposure': 1500, 'daily_decisions': 1500, 'transactions': 1500, 'long_memory': 2881, 'error_logs': 0}
+MODEL UNLOADED

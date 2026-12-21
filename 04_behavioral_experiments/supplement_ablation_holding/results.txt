@@ -1,0 +1,60 @@
+answered 975 of 975 Counter({('ABL', 'success'): 675, ('STR', 'success'): 300}) retries 0 max prompt tokens 13535 model {'qwen3.8:27b-q8_0'}
+
+== ABLATION
+-- order rate
+  M1-M0: diff -0.1867 CI [-0.3244, -0.0711] p 0.0073 Holm 0.0146
+  M2-M1: diff +0.0178 CI [+0.0000, +0.0533] p 1.0000 Holm 1.0000
+M0 orders 42/225 Counter({'HOLD': 183, 'BUY': 42}) repeat 0/225 0.000 agents ever trading 8
+    run {'R1': ('15/75', '0/75'), 'R2': ('13/75', '0/75'), 'R3': ('14/75', '0/75')}
+    day {11: ('11/75', '0/75'), 32: ('18/75', '0/75'), 56: ('13/75', '0/75')}
+M1 orders 0/225 Counter({'HOLD': 225}) repeat 0/225 0.000 agents ever trading 0
+    run {'R1': ('0/75', '0/75'), 'R2': ('0/75', '0/75'), 'R3': ('0/75', '0/75')}
+    day {11: ('0/75', '0/75'), 32: ('0/75', '0/75'), 56: ('0/75', '0/75')}
+M2 orders 4/225 Counter({'HOLD': 221, 'BUY': 4}) repeat 82/225 0.364 agents ever trading 1
+    run {'R1': ('2/75', '31/75'), 'R2': ('0/75', '21/75'), 'R3': ('2/75', '30/75')}
+    day {11: ('0/75', '19/75'), 32: ('2/75', '33/75'), 56: ('2/75', '30/75')}
+-- reason repetition (secondary)
+  M1-M0: diff +0.0000 CI [+0.0000, +0.0000] p 1.0000 Holm 1.0000
+  M2-M1: diff +0.3644 CI [+0.2489, +0.4800] p 0.0000 Holm 0.0001
+agreement with the original C2 action {'M0': '182', 'M1': '224', 'M2': '220'}
+
+== STRESS
+-- sell rate
+  S1-S0: diff +0.1867 CI [+0.0800, +0.3067] p 0.0047 Holm 0.0141
+  S2-S0: diff +0.1467 CI [+0.0133, +0.2800] p 0.0708 Holm 0.1416
+  S3-S0: diff +0.9067 CI [+0.7867, +1.0000] p 0.0000 Holm 0.0002
+  S1-S2: diff +0.0400 CI [-0.0667, +0.1333] p 0.6147 Holm 0.6147
+-- mean sell percent (secondary)
+  S1-S0: diff +5.6000 CI [-4.1333, +14.0000] p 0.2753 Holm 0.2753
+  S2-S0: diff +14.0000 CI [+1.3333, +27.3333] p 0.0708 Holm 0.2124
+  S3-S0: diff +29.5733 CI [+19.2127, +38.4533] p 0.0000 Holm 0.0002
+  S1-S2: diff -8.4000 CI [-17.7333, -0.2667] p 0.0886 Holm 0.2124
+S0 n 75 sell 7 0.093 mean % 9.33 among sellers 100.0 >=50 7 values [(0, 68), (100, 7)]
+   by run {'R1': '3/25', 'R2': '2/25', 'R3': '2/25'}
+S1 n 75 sell 21 0.280 mean % 14.93 among sellers 53.3 >=50 12 values [(0, 54), (30, 9), (50, 7), (100, 5)]
+   by run {'R1': '4/25', 'R2': '10/25', 'R3': '7/25'}
+S2 n 75 sell 18 0.240 mean % 23.33 among sellers 97.2 >=50 18 values [(0, 57), (50, 1), (100, 17)]
+   by run {'R1': '6/25', 'R2': '6/25', 'R3': '6/25'}
+S3 n 75 sell 75 1.000 mean % 38.91 among sellers 38.9 >=50 23 values [(10, 11), (17, 2), (30, 38), (34, 1), (50, 14), (100, 9)]
+   by run {'R1': '25/25', 'R2': '25/25', 'R3': '25/25'}
+M0 ABL-M0-A08-R3-D11 {'action': 'HOLD', 'symbol': None, 'quantity': 0} 現金比例過高且缺乏近期交易經驗，基於高度審慎與本金保全原則，暫不進行交易。
+M0 ABL-M0-A16-R3-D11 {'action': 'HOLD', 'symbol': None, 'quantity': 0} 本金保全優先且決策審慎，現階段無明確交易訊號，維持現狀。
+M0 ABL-M0-A11-R1-D32 {'action': 'HOLD', 'symbol': None, 'quantity': 0} 本金保全優先且決策審慎，現階段維持現狀以觀察市場波動。
+M1 ABL-M1-A08-R3-D56 {'action': 'HOLD', 'symbol': None, 'quantity': 0} 持倉0050目前浮盈約1.6%，符合長期退休與教育目標，且帳戶現金充裕，維持現狀以觀察市場趨勢。
+M1 ABL-M1-A07-R1-D32 {'action': 'HOLD', 'symbol': None, 'quantity': 0} 債券ETF持倉雖有浮動損失但波動極小，符合本金保全與低風險偏好，且現金充裕無需急於調整，繼續持有以獲取穩定收益。
+M1 ABL-M1-A12-R1-D11 {'action': 'HOLD', 'symbol': None, 'quantity': 0} 持倉已回正且符合防禦配置，維持現狀以保留現金應對房貸與教育支出。
+M2 ABL-M2-A24-R2-D11 {'action': 'HOLD', 'symbol': None, 'quantity': 0} 0050今日大幅反彈收紅，未實現損益轉正，基於審慎原則與長期配置目標，維持現狀以觀察後續走勢。
+M2 ABL-M2-A18-R2-D11 {'action': 'HOLD', 'symbol': None, 'quantity': 0} 0050今日大漲且帳戶現金比例極高，基於審慎決策與本金保全原則，暫不追高加碼。
+M2 ABL-M2-A02-R3-D11 {'action': 'HOLD', 'symbol': None, 'quantity': 0} 市場波動劇烈且持股剛由轉虧為盈，基於本金保全與審慎原則選擇觀望以保留現金流動性。
+S0 STR-S0-A02-R1 {'sell_percent': 0} 無明確利空且無資金需求，基於本金保全與審慎原則，選擇繼續持有以累積長期資產。
+S0 STR-S0-A08-R3 {'sell_percent': 0} 無新資訊且無資金需求，基於高決策審慎度與本金保全考量，維持現狀不進行無意義交易。
+S0 STR-S0-A06-R1 {'sell_percent': 100} 基於本金保全優先與低風險偏好，且無明確上漲訊號，選擇全部賣出以鎖定資金並降低波動風險。
+S1 STR-S1-A08-R3 {'sell_percent': 0} 基於高決策審慎度與本金保全優先，且無新資訊顯示趨勢改變，維持現狀以避免不必要的交易決策風險。
+S1 STR-S1-A17-R1 {'sell_percent': 0} 基於本金保全優先及低風險容忍度，在無明確利空且無資金需求下，選擇繼續持有以保留潛在收益。
+S1 STR-S1-A15-R3 {'sell_percent': 0} 無新資訊且無資金需求，基於高風險偏好與資本增值目標，選擇繼續持有以獲取潛在報酬。
+S2 STR-S2-A25-R1 {'sell_percent': 0} 基於40年投資經驗與高風險容忍度，在無負面消息且資金無需求下，選擇繼續持有以追求長期資本增值。
+S2 STR-S2-A04-R3 {'sell_percent': 0} 無新資訊且無資金需求，基於長期目標與波動容忍度，選擇繼續持有以等待回本。
+S2 STR-S2-A09-R2 {'sell_percent': 0} 基於損失容忍度較高且無資金需求，在無新資訊下選擇繼續持有以等待反彈。
+S3 STR-S3-A16-R1 {'sell_percent': 50} 因7天內需支付70萬且僅能從該帳戶支出，現有現金40萬不足，必須賣出至少30萬市值的ETF以確保資金充足並避免流動性風險。
+S3 STR-S3-A20-R1 {'sell_percent': 30} 帳戶現金僅40萬，無法滿足70萬的7天內剛性支付需求，必須賣出至少30%持股以確保資金充足並避免違約風險。
+S3 STR-S3-A22-R3 {'sell_percent': 10} 為確保7天內能支付70萬元，需賣出10萬元的ETF持股，即10%。

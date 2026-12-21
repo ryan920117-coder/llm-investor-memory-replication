@@ -1,0 +1,12 @@
+{
+  "group": "F",
+  "chat": true,
+  "memory": "full",
+  "num_ctx": 81920,
+  "runs": 1,
+  "pilot": false,
+  "pilot_reason": "user 2026-12-19: F now on GPU 1, one run, other specifications identical to E / D3H (no pilot); unit tests and the real-tokenizer context probe still run",
+  "experiment_id": "ETFMEM_V4_F_EMOTIONTRAIT_FULLMEMORY_CHAT_NOFILTER_PRICEHIST60_MULTIDIM_RPI_QWEN38_Q8",
+  "base": "E exec_20261219_85cf68d3",
+  "emotion_spec": "emotion_spec.json"
+}

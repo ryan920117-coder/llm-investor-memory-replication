@@ -1,0 +1,13 @@
+{
+ "endpoint": "http://127.0.0.1:11568",
+ "pid": 1803544,
+ "gpu_index": 0,
+ "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+ "gpu_uuid": "GPU-20fa14ab-eb5f-49cf-ec53-d25f89170c33",
+ "model": "qwen3.8:27b-q8_0",
+ "digest": "8f5fb6b71ea00052cbe8545738c55ce61112c4e571cb60ca4dad00b131766039",
+ "keep_alive": "30m",
+ "num_parallel": 1,
+ "started": "2026-12-21 13:20:57",
+ "authorization": "user 2026-12-21: F scenario test"
+}

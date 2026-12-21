@@ -1,0 +1,13 @@
+{
+ "time": "2026-12-21T05:47:39.461039+00:00",
+ "phase": "formal_F",
+ "done_this_call": 625,
+ "todo_this_call": 625,
+ "success": 625,
+ "per_min": 23.465033348885285,
+ "eta_minutes": 0.0,
+ "workers": 1,
+ "complete_overall": 625,
+ "planned": 625,
+ "job_set": "F"
+}

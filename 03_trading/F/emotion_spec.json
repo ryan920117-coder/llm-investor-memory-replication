@@ -1,0 +1,248 @@
+{
+ "group": "F",
+ "frozen": "2026-12-19, before the F run and before any E result was analysed; not changed after seeing any F result",
+ "user_decision": "「現在用 GPU 1」; 「一樣看的到歷史價格跟k線」; 1 run only (2026-12-19)",
+ "base": "E (D3H + rule-based emotion state), R1, seed 37, num_ctx 81920",
+ "only_difference": "K_V and K_A are multiplied per agent by g_V and g_A; same prompt field, wording and 60-day OHLCV history as E",
+ "key": "目前情緒狀態",
+ "note": "依你的帳戶損益與市場近期變化整理出的你目前的感受。",
+ "half_life_days": 3,
+ "decay": 0.7937005259840998,
+ "W_M": 0.5,
+ "dd_window": 20,
+ "market": "0050",
+ "targets": {
+  "p90_abs_V": 2.0,
+  "p90_A": 4.0,
+  "quantile": 0.9
+ },
+ "K_V": 35.59851103084182,
+ "K_A": 27.78019849278956,
+ "calibration": {
+  "K_V": 35.59851103084182,
+  "K_A": 27.78019849278956,
+  "pre_days": [
+   "2026-04-21",
+   "2026-07-16"
+  ],
+  "n_returns": 60,
+  "p90_abs_V_unit": 0.05618212509695254,
+  "p90_A_unit": 0.14398745210687436,
+  "rule": "60 pre-simulation trading days, hypothetical account fully invested in 0050 (adjusted closes, adjusted_prices.csv copied byte-identical from C), no clipping; K = target / 90th percentile"
+ },
+ "adjusted_prices_sha256": "153b29c6e1e7ce9bfc53e604f40e484ac343cd9cc26e4bdba8bc343bdf773d92",
+ "formulas": {
+  "p": "equity_change / equity_before of the day (all new price gains and losses, fees included)",
+  "m": "0050 adjusted return x cash / equity at the close of the day",
+  "drawdown": "1 - equity / max equity of the last 20 trading days; only increases count",
+  "realized": "realized_pnl / equity_before (recorded, weight 0)",
+  "valence_event": "p - W_M*m",
+  "arousal_event": "|p| + W_M*|m| + drawdown increase",
+  "update": "V=clip(D*V+K_V*v,-3,3); A=clip(D*A+K_A*a,0,6); day 0: V=A=0",
+  "display": "rounded to the nearest integer (half away from zero) with fixed words"
+ },
+ "V_words": {
+  "-3": "相當不愉快",
+  "-2": "不愉快",
+  "-1": "略感不愉快",
+  "0": "平常",
+  "1": "略感愉快",
+  "2": "愉快",
+  "3": "相當愉快"
+ },
+ "A_words": {
+  "0": "平靜",
+  "1": "大致平靜",
+  "2": "略感緊張",
+  "3": "有些緊張",
+  "4": "緊張",
+  "5": "相當緊張",
+  "6": "非常緊張"
+ },
+ "not_in_prompt": [
+  "cause of the feeling",
+  "any buy/sell/stop wording",
+  "bias names"
+ ],
+ "preregistered_outcomes": {
+  "primary": [
+   "order amount / available cash (filled and intended, incl. rejected)",
+   "number of buy entries",
+   "share of buys at a 20-day high",
+   "any sell; first sell = gain or loss position"
+  ],
+  "secondary": [
+   "disposition PGR-PLR (only if enough sells)",
+   "return, max drawdown, cash/bond share",
+   "BFV1 625-item scenario test vs D3H"
+  ],
+  "comparison": "F R1 vs E R1 (individual sensitivity) and F R1 vs D3H R1, paired by persona (same seed); Wilcoxon signed-rank; 25 personas are the units (not agent-days)"
+ },
+ "limitations": [
+  "one run",
+  "emotion values are researcher-defined functions of the account; effects mean behaviour after an emotion signal, not felt emotion",
+  "no summary-only control (user decision)",
+  "F ran on GPU 1 (RTX A6000), D3H and E on GPU 0 (RTX PRO 6000): hardware is confounded with the group difference",
+  "the factor (2x per two score points) is a researcher choice",
+  "the same traits are also visible in the persona text, so prompt text and sensitivity act together"
+ ],
+ "sensitivity": {
+  "formula": "g = 2 ** ((mean of the 25 scores - own score) / 2); V uses 損失容忍度, A uses 短期波動容忍度",
+  "mean_loss_tolerance": 3.12,
+  "mean_volatility_tolerance": 3.48,
+  "source": "frozen persona control values in agent_input (already part of every prompt since A); not questionnaire answers, not RPI",
+  "shown_in_prompt": false,
+  "agents": {
+   "A01": {
+    "loss_tolerance": 1,
+    "volatility_tolerance": 1,
+    "g_V": 2.084931521682243,
+    "g_A": 2.3619853228590606
+   },
+   "A02": {
+    "loss_tolerance": 2,
+    "volatility_tolerance": 2,
+    "g_V": 1.4742692172911012,
+    "g_A": 1.6701758388567387
+   },
+   "A03": {
+    "loss_tolerance": 3,
+    "volatility_tolerance": 3,
+    "g_V": 1.0424657608411214,
+    "g_A": 1.1809926614295303
+   },
+   "A04": {
+    "loss_tolerance": 3,
+    "volatility_tolerance": 4,
+    "g_V": 1.0424657608411214,
+    "g_A": 0.8350879194283694
+   },
+   "A05": {
+    "loss_tolerance": 4,
+    "volatility_tolerance": 5,
+    "g_V": 0.7371346086455506,
+    "g_A": 0.5904963307147651
+   },
+   "A06": {
+    "loss_tolerance": 2,
+    "volatility_tolerance": 3,
+    "g_V": 1.4742692172911012,
+    "g_A": 1.1809926614295303
+   },
+   "A07": {
+    "loss_tolerance": 2,
+    "volatility_tolerance": 2,
+    "g_V": 1.4742692172911012,
+    "g_A": 1.6701758388567387
+   },
+   "A08": {
+    "loss_tolerance": 3,
+    "volatility_tolerance": 3,
+    "g_V": 1.0424657608411214,
+    "g_A": 1.1809926614295303
+   },
+   "A09": {
+    "loss_tolerance": 4,
+    "volatility_tolerance": 4,
+    "g_V": 0.7371346086455506,
+    "g_A": 0.8350879194283694
+   },
+   "A10": {
+    "loss_tolerance": 5,
+    "volatility_tolerance": 5,
+    "g_V": 0.5212328804205607,
+    "g_A": 0.5904963307147651
+   },
+   "A11": {
+    "loss_tolerance": 3,
+    "volatility_tolerance": 4,
+    "g_V": 1.0424657608411214,
+    "g_A": 0.8350879194283694
+   },
+   "A12": {
+    "loss_tolerance": 2,
+    "volatility_tolerance": 3,
+    "g_V": 1.4742692172911012,
+    "g_A": 1.1809926614295303
+   },
+   "A13": {
+    "loss_tolerance": 3,
+    "volatility_tolerance": 3,
+    "g_V": 1.0424657608411214,
+    "g_A": 1.1809926614295303
+   },
+   "A14": {
+    "loss_tolerance": 4,
+    "volatility_tolerance": 4,
+    "g_V": 0.7371346086455506,
+    "g_A": 0.8350879194283694
+   },
+   "A15": {
+    "loss_tolerance": 5,
+    "volatility_tolerance": 5,
+    "g_V": 0.5212328804205607,
+    "g_A": 0.5904963307147651
+   },
+   "A16": {
+    "loss_tolerance": 2,
+    "volatility_tolerance": 3,
+    "g_V": 1.4742692172911012,
+    "g_A": 1.1809926614295303
+   },
+   "A17": {
+    "loss_tolerance": 2,
+    "volatility_tolerance": 2,
+    "g_V": 1.4742692172911012,
+    "g_A": 1.6701758388567387
+   },
+   "A18": {
+    "loss_tolerance": 3,
+    "volatility_tolerance": 3,
+    "g_V": 1.0424657608411214,
+    "g_A": 1.1809926614295303
+   },
+   "A19": {
+    "loss_tolerance": 4,
+    "volatility_tolerance": 4,
+    "g_V": 0.7371346086455506,
+    "g_A": 0.8350879194283694
+   },
+   "A20": {
+    "loss_tolerance": 5,
+    "volatility_tolerance": 5,
+    "g_V": 0.5212328804205607,
+    "g_A": 0.5904963307147651
+   },
+   "A21": {
+    "loss_tolerance": 2,
+    "volatility_tolerance": 4,
+    "g_V": 1.4742692172911012,
+    "g_A": 0.8350879194283694
+   },
+   "A22": {
+    "loss_tolerance": 2,
+    "volatility_tolerance": 3,
+    "g_V": 1.4742692172911012,
+    "g_A": 1.1809926614295303
+   },
+   "A23": {
+    "loss_tolerance": 3,
+    "volatility_tolerance": 3,
+    "g_V": 1.0424657608411214,
+    "g_A": 1.1809926614295303
+   },
+   "A24": {
+    "loss_tolerance": 4,
+    "volatility_tolerance": 4,
+    "g_V": 0.7371346086455506,
+    "g_A": 0.8350879194283694
+   },
+   "A25": {
+    "loss_tolerance": 5,
+    "volatility_tolerance": 5,
+    "g_V": 0.5212328804205607,
+    "g_A": 0.5904963307147651
+   }
+  }
+ }
+}

@@ -10,7 +10,9 @@ FIGS = {'figs/FS3_framing_by_group.png': HERE.parent / 'BFV1_S2_結果/figures/F
 CW = 8640  # Letter 12240 - 2 x 1800 (template margins)
 F = '<w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/>'
 
+MARK = {'r': 'C00000', 'b': '1F5FBF', 'g': '2E7D32'}   # only used by content_mark.py
 def runs(text, sz=24, bold=False, color=None):
+    if '⟦' in text: return ''.join(runs(p[2:-1], sz, bold, MARK[p[1]]) if p.startswith('⟦') else runs(p, sz, bold, color) for p in re.split(r'(⟦[^⟧]*⟧)', text) if p)
     out = []
     for i, part in enumerate(re.split(r'\*\*', text)):
         if not part: continue
@@ -40,7 +42,7 @@ def QUOTE(t):
             f'<w:spacing w:before="40" w:after="120" w:line="276" w:lineRule="auto"/><w:ind w:left="576" w:right="144"/><w:jc w:val="both"/></w:pPr>{runs(t, 21)}</w:p>')
 def EQ(t):
     """Centered equation with a right-aligned number: 'formula | (n)'. _{x} = subscript, ^{x} = superscript."""
-    body, num = [s.strip() for s in t.split('|')]
+    body, num = [s.strip() for s in t.rsplit(' | ', 1)]
     TF = '<w:rFonts w:ascii="Times New Roman" w:eastAsia="標楷體" w:hAnsi="Times New Roman"/>'
     def r(s, va=''):
         v = f'<w:vertAlign w:val="{va}"/>' if va else ''
@@ -61,14 +63,15 @@ def table(spec):
     fills, merge = opts.get('fill', [None] * len(rows)), set(opts.get('merge', []))
     assert sum(widths) == CW, (sum(widths), caption)
     bd = ''.join(f'<w:{s} w:val="single" w:sz="4" w:space="0" w:color="808080"/>' for s in ('top', 'left', 'bottom', 'right', 'insideH', 'insideV'))
-    short = [all(len(r[k].replace('**', '')) <= 12 for r in rows) for k in range(len(header))]
+    plain = lambda t: re.sub(r'⟦.|⟧|\*\*', '', t)
+    short = [all(max(len(q) for q in plain(r[k]).split(chr(10))) <= 14 if chr(10) in r[k] else len(plain(r[k])) <= 12 for r in rows) for k in range(len(header))]
     def cell(t, w, head, first, k=0, kn=True, fill=None, vm=''):
         sh = '<w:shd w:val="clear" w:color="auto" w:fill="D9D9D9"/>' if head else (f'<w:shd w:val="clear" w:color="auto" w:fill="{fill}"/>' if fill else '')
         if vm == 'cont': t = ''
         sh += {'start': '<w:vMerge w:val="restart"/>', 'cont': '<w:vMerge/>', '': ''}[vm]
         jc = 'center' if head or ((not first or opts.get('center_first')) and short[k]) else 'left'
         return (f'<w:tc><w:tcPr><w:tcW w:w="{w}" w:type="dxa"/>{sh}<w:vAlign w:val="center"/></w:tcPr><w:p><w:pPr>{"<w:keepNext/>" if kn else ""}<w:spacing w:before="20" w:after="20" w:line="240" w:lineRule="auto"/>'
-                f'<w:jc w:val="{jc}"/></w:pPr>{runs(t, 21, head)}</w:p></w:tc>')
+                f'<w:jc w:val="{jc}"/></w:pPr>{'<w:r><w:br/></w:r>'.join(runs(q, 21, head) for q in t.split(chr(10)))}</w:p></w:tc>')
     trs = ['<w:tr><w:trPr><w:tblHeader/><w:cantSplit/></w:trPr>' + ''.join(cell(h, w, True, k == 0) for k, (h, w) in enumerate(zip(header, widths))) + '</w:tr>']
     def vm(i, k):
         if k not in merge: return ''
@@ -106,23 +109,21 @@ def blocks(items):
     return ''.join(out)
 
 body = [para(TITLE, 32, True, 'center', 0, 240, ''), para('摘要', 28, True, 'center', 120, 120, '')]
-body += [para(t, ind='<w:ind w:firstLine="480"/>') for t in ABSTRACT] + [para(KEYWORDS, 24, False, 'left', 60, 240, '')]
+body += [para(t, ind='<w:ind w:firstLine="480"/>') for t in ABSTRACT] + [*[para(k, 24, False, 'left', 60 if i == 0 else 0, 240 if i == KEYWORDS.count(chr(10)) else 0, '') for i, k in enumerate(KEYWORDS.split(chr(10)))]]
 body += [H1('1. 問題定義'), blocks(S1), H1('2. 執行方法與資料說明'), blocks(S2_DESIGN), H1('3. 分析結果與實務應用'), blocks(S3),
          H1('4. 結論與具體建議'), blocks(S4), H1('5. 參考文獻')]
-def LINK(u):
-    return (f'<w:r><w:rPr><w:rStyle w:val="Hyperlink"/><w:rFonts w:ascii="Times New Roman" w:eastAsia="標楷體" w:hAnsi="Times New Roman"/><w:color w:val="0563C1"/>'
-            f'<w:u w:val="single"/><w:sz w:val="22"/><w:szCs w:val="22"/></w:rPr><w:t xml:space="preserve">{escape(u)}</w:t></w:r>')
+def LINK(u, label, sz=22):
+    rid = f'rIdRef{len(REF_RELS) + 1}'; REF_RELS.append(u)
+    return (f'<w:hyperlink r:id="{rid}" w:history="1"><w:r><w:rPr><w:rStyle w:val="Hyperlink"/><w:rFonts w:ascii="Times New Roman" w:eastAsia="標楷體" w:hAnsi="Times New Roman"/><w:color w:val="0563C1"/>'
+            f'<w:u w:val="single"/><w:sz w:val="{sz}"/><w:szCs w:val="{sz}"/></w:rPr><w:t xml:space="preserve">{escape(label)}</w:t></w:r></w:hyperlink>')
 REF_RELS = []
-for r in REFS:
-    m = re.match(r'^(.*?) \((\d{4})\)', r); auth = m.group(1) if m else r.split('（')[0]
-    u = REF_URLS.get(f'{auth} ({m.group(2)})') if m and f'{auth} ({m.group(2)})' in REF_URLS else REF_URLS.get(auth)
-    p = para(r, 22, False, 'left', 0, 80, '<w:ind w:left="768" w:hanging="480"/>')
-    if u:
-        REF_RELS.append(u); rid = f'rIdRef{len(REF_RELS)}'
-        p = p[:-len('</w:p>')] + runs(' ', 22) + f'<w:hyperlink r:id="{rid}" w:history="1">{LINK(u)}</w:hyperlink></w:p>'
+for r, label, u in REFS:
+    p = para(r, 22, False, 'left', 0, 60, '<w:ind w:left="768" w:hanging="480"/>')
+    if u: p = p[:-len('</w:p>')] + runs(' ', 22) + LINK(u, label) + '</w:p>'
     body.append(p)
-assert len(REF_RELS) == len(REF_URLS), ('reference link keys not matched', len(REF_RELS), len(REF_URLS))
-body += [H1('6. 分析結果重現資料包連結網址 (自主提供)'), P(S6)]
+body.append(H1('6. 分析結果重現資料包連結網址 (自主提供)'))
+p = para('', jc='left')   # left aligned, short link text: a long URL in a justified line gave the PDF link a page-sized click area
+body.append(p[:-len('</w:p>')] + LINK(*REPO, 24) + '</w:p>'); body.append(P(S6))
 BODY = ''.join(body)
 
 FOOTER = ('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" '
@@ -181,6 +182,3 @@ csect = re.findall(r'<w:sectPr.*?</w:sectPr>', (TPL / 'cover/word/document.xml')
 package('body', OUT / '完整版.docx', cov + f'<w:p><w:pPr>{csect}</w:pPr></w:p>' + BODY)
 print('built', [p.name for p in OUT.iterdir()], 'images', len(IMGS))
 
-# Section 6: replace the placeholder with the public replication-package link (clickable).
-import subprocess
-subprocess.run([sys.executable, str(HERE / 'fill_s6.py'), str(OUT / '正文.docx'), str(OUT / '完整版.docx')], check=True)

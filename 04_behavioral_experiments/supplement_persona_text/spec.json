@@ -1,0 +1,13 @@
+{
+ "name": "Advisor_P1B_PersonaText_V1",
+ "frozen": "2026-12-20, before any inference; not changed after seeing results",
+ "authorization": "user 2026-12-20: 加跑人格對照",
+ "question": "does the paragraph added during questionnaire calibration (not included in the trading prompts) change decisions?",
+ "agents": "the 13 agents whose frozen questionnaire persona differs from the original background (11 rewritten preference paragraphs, 2 factual clarifications)",
+ "conditions": {"T0": "structured persona exactly as in all earlier experiments", "T1": "same, plus one field holding that agent's paragraph verbatim"},
+ "held_constant": "system prompt, account, market, risk values, options, seed, temperature 0.2; both conditions run in the same batch in random order",
+ "parts": {"DAY1": "formal day-1 decision of group C2, 3 seeds (78)", "LATE": "days 11, 32 and 56 without past records (condition M0 of Advisor_P1_V1), 3 Runs (234)", "GAMBLE": "7 loss-aversion items, 3 repetitions (546)"},
+ "primary": "T1-T0 in (1) day-1 buy amount as share of cash (quantity x close / cash, HOLD = 0), (2) order rate on the later days, (3) mean acceptance rate over the 7 gambles; agent means, two-sided sign-flip permutation (all 2^13 patterns), bootstrap 95% CI, Holm over the 3 tests",
+ "secondary": "share of paired decisions with the same action / symbol; differences by target level; Spearman correlation of each outcome with the target level under T0 and T1 (descriptive)",
+ "rules": "each item is a new conversation; technical failures retried at most 3 times; answers never regenerated because of content; a non-significant result is not evidence of no effect"
+}

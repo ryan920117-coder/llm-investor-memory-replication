@@ -1,8 +1,20 @@
 # 記憶會讓 AI 投資人更像真人嗎？——重現資料包
 
-以大型語言模型代理人模擬台灣 ETF 交易，並以行為金融情境實驗驗證。本 repo 是「前瞻金融研究競賽」研究報告的分析結果重現資料包（Replication Package），收錄人格設定、問卷校正紀錄、四組交易模擬（A、B、C2、D3）與延伸組 D3H的程式與完整紀錄、行為金融情境實驗的題目與原始回應，以及報告的圖表與產生程式。
+以大型語言模型代理人模擬台灣 ETF 交易，並以行為金融情境實驗驗證。本 repo 是「前瞻金融研究競賽」研究報告的分析結果重現資料包（Replication Package），收錄人格設定、問卷校正紀錄、四組交易模擬（A、B、C2、D3）與兩個延伸組（D3H、F）的程式與完整紀錄、行為金融情境實驗與補充實驗的題目與原始回應，以及報告的圖表與產生程式。
 
 > 本研究的所有投資人都是合成代理人，不含任何真實投資人或客戶資料；研究結論僅適用於本研究的 25 位合成代理人、所用模型與這段 60 個交易日的市場資料。
+
+## 組別代號對照
+
+資料夾與檔案沿用執行時的原始代號，報告正文使用較短的名稱：
+
+| 資料包代號 | 報告名稱 | 說明 |
+|---|---|---|
+| A、B | A、B | 無記憶；五日記憶 |
+| C2 | C | 完全記憶 |
+| D3 | D | 完全記憶＋群組聊天 |
+| D3H | D延伸 | D＋近三個月 K 線 |
+| F | D延伸+情緒 | D延伸＋依人格調整的情緒狀態（只出現在「含情緒」版報告） |
 
 ## 研究設計摘要
 
@@ -14,7 +26,9 @@
 | 交易模擬 | 60 個交易日（2026-07-17 起，14 檔標的）× 25 人 × 3 Run ＝ 每組 4,500 個代理人－交易日，四組共 18,000 |
 | 四組設計 | A 無記憶；B 五日記憶＋三項動態風險值；C2 完全記憶＋每 10 日反思；D3 = C2＋25 人群組聊天 |
 | 延伸組 D3H | D3＋發言與決策都看得到 14 檔標的最近 60 個交易日的開高低收量；與 D3 R1 同種子，1 個 Run（1,500 個代理人－交易日） |
-| 情境實驗 | 六類行為偏誤題組（損失趨避、處分效果、定錨、框架、心理帳戶、損益兩平／賭場金錢），主實驗 7,650 次＋補充實驗 1,350 次，共 9,000 次推理；D3H 另 625 次 |
+| 延伸組 F | D3H＋提示中的「目前情緒狀態」（愉快與緊張程度，由程式依帳戶損益、空手錯過的大盤漲跌與回撤計算，敏感度依人格調整）；同種子，1 個 Run（1,500 個代理人－交易日） |
+| 情境實驗 | 六類行為偏誤題組（損失趨避、處分效果、定錨、框架、心理帳戶、損益兩平／賭場金錢），主實驗 7,650 次＋補充實驗 S2 1,350 次＋D3H 625 次＋F 625 次，共 10,250 次推理 |
+| 補充實驗 | 記憶消融 675 次、固定持股 300 次、人格提示對照 858 次，共 1,833 次推理 |
 
 ## 目錄結構
 
@@ -27,11 +41,15 @@
   C2/                           C2 組：完全記憶＋階段反思
   D3/                           D3 組：完全記憶＋群組聊天（含 38–43 號聊天紀錄）
   D3H/                          延伸組 D3H：D3＋近三個月歷史行情（history.py、history_bars.json、build_history.py；results/ 為與 D3 R1 的配對比較）
+  F/                            延伸組 F：D3H＋情緒狀態（emotion.py 公式、emotion_spec.json 執行前凍結的參數、emotion_states.zip 每日情緒；results/ 為配對比較）
 04_behavioral_experiments/
   main/                         主實驗：題目 scenarios/、程式 scripts/、第 60 日狀態 states/、原始回應、分析與圖表
   supplement_S2/                補充實驗 S2：E06 損益兩平／賭場金錢五組、E04 框架 B／C2／D3
   supplement_D3H/               D3H 第 60 日狀態的情境實驗（625 題，題目、選項順序與種子同 D3 R1；analysis/ 為與 D3 的比較）
-05_report/                      研究報告正文 PDF（完整版與 12 頁濃縮版）、報告圖表與產生程式（build/content.py 完整版、content_short.py 濃縮版；build/d3h_stats/ 為 D3H 補充數字的計算程式）
+  supplement_F/                 F 第 60 日狀態的情境實驗（625 題，題目、選項順序與種子同 D3H；analysis/ 為比較）
+  supplement_ablation_holding/  記憶消融（M0–M2）與固定持股（S0–S3）實驗
+  supplement_persona_text/      人格提示對照實驗（13 位代理人，有無校準時補充的段落）
+05_report/                      研究報告正文 PDF：研究報告_正文、研究報告_濃縮版_正文（不含 F），以及研究報告_含情緒_正文、研究報告_含情緒_濃縮版_正文（加入 F）；另有圖表與產生程式（build/content.py、content_short.py、content_emo.py；build/d3h_stats/ 為 D3H 補充數字的計算程式）
 SHA256SUMS.txt                  本 repo 所有檔案的 SHA256 核對清單
 ```
 
@@ -39,15 +57,20 @@ SHA256SUMS.txt                  本 repo 所有檔案的 SHA256 核對清單
 
 ## 報告章節與檔案對照
 
+圖表編號以完整版為準，含情緒與不含情緒兩版相同。
+
 | 報告章節 | 對應檔案 |
 |---|---|
-| 2.1 合成投資人與問卷迭代驗證（圖 1、表 1） | `01_personas/`、`02_questionnaire_validation/Questionnaire_Validation_V3/`、`05_report/build/figs_persona_v3.py` |
+| 2.1 合成投資人與問卷驗證（圖 1、表 1） | `01_personas/`、`02_questionnaire_validation/Questionnaire_Validation_V3/`、`05_report/build/figs_persona_v3.py` |
 | 2.2 交易模擬設計（表 2） | `03_trading/A/shared/source_code/`、各組 `*_Experiment_Config.json` |
-| 2.3 三項動態風險值與 RPI（式 1–3） | `03_trading/B/calibration.zip`、`03_trading/B/06_Risk_Coefficients_V4.json`、各組 `07_*`、`08_Daily_RPI.csv`、`analyze_rpi.py` |
-| 2.4 情境實驗與題目（表 3） | `04_behavioral_experiments/*/scenarios/`、`scripts/` |
-| 3.1–3.3 交易結果（圖 2、圖 3、表 4） | 各組每日決策、成交與帳戶檔；`05_report/build/make_figs.py`；D3H 的表 4 欄位、理由重複、持股日盈虧與群組聊天數字：`05_report/build/d3h_stats/` |
-| 3.4 情境實驗結果（圖 4、表 5–7） | `04_behavioral_experiments/*/analysis/`、`reports/`、`figures/` |
-| 2.6、3.6 延伸實驗 D3H（圖 5、表 8–9） | `03_trading/D3H/`（`results/D3H_vs_D3_R1配對比較.xlsx`、`results/analyze_d3h.py`）、`04_behavioral_experiments/supplement_D3H/analysis/` |
+| 2.3 動態風險控制值（式 1–2） | `03_trading/B/calibration.zip`、`03_trading/B/06_Risk_Coefficients_V4.json`、各組 `07_*`、`08_Daily_RPI.csv`、`analyze_rpi.py` |
+| 2.4 行為金融情境實驗（表 3） | `04_behavioral_experiments/*/scenarios/`、`scripts/` |
+| 3.1–3.3 交易結果（圖 2、表 4–6） | 各組每日決策、成交與帳戶檔；`05_report/build/make_figs.py`；D3H：`05_report/build/d3h_stats/`；F：`03_trading/F/results/report_numbers.py` |
+| 3.4 情境實驗結果（表 7） | `04_behavioral_experiments/` 的 `main/`、`supplement_S2/`、`supplement_D3H/`、`supplement_F/` |
+| 2.6、3.6 延伸實驗（表 8） | `03_trading/D3H/results/`、`03_trading/F/results/`、`04_behavioral_experiments/supplement_D3H/analysis/`、`supplement_F/analysis/` |
+| 2.7、3.7 補充實驗（表 9–11） | `04_behavioral_experiments/supplement_ablation_holding/`、`supplement_persona_text/`（`spec.json` 為執行前鎖定的設計，`results.txt` 為 `analyze.py` 的輸出） |
+
+3.6 節（含情緒版）提到的「所有人敏感度相同的版本」在檔案中稱為 E，買進 55 筆。它不是報告的正式組別，本資料包只收錄 F 比較表中的彙總數字，未附原始紀錄；因此 F 的比較程式（`analyze_f.py`、`analyze_bff.py`、`diverge2.py`、`report_numbers.py`、`check_36.py`）中讀取 E 的部分無法直接重跑。
 
 ## 解壓縮
 
@@ -59,6 +82,9 @@ SHA256SUMS.txt                  本 repo 所有檔案的 SHA256 核對清單
 - `03_trading/C2/15_Daily_Decisions.csv.zip`、`03_trading/D3/15_Daily_Decisions.csv.zip`：含完整提示與回應的每日決策
 - `03_trading/D3H/raw_prompts.zip`、`raw_responses.zip`、`raw_chat.zip`、`raw_reflections.zip`、`database/D2_V4.sqlite3.zip`：D3H 完整提示、回應、發言、反思與 SQLite 資料庫
 - `04_behavioral_experiments/supplement_D3H/raw_results/02_Raw_Responses_D3H.jsonl.zip`：D3H 情境實驗原始回應
+- `03_trading/F/raw_prompts.zip`、`raw_responses.zip`、`raw_chat.zip`、`raw_reflections.zip`、`emotion_states.zip`、`database/D2_V4.sqlite3.zip`、`logs/pinned_ollama.log.zip`：F 完整提示、回應、發言、反思、每日情緒、SQLite 資料庫與服務紀錄
+- `04_behavioral_experiments/supplement_F/raw_results/02_Raw_Responses_F.jsonl.zip`：F 情境實驗原始回應
+- `04_behavioral_experiments/supplement_ablation_holding/`、`supplement_persona_text/` 的 `jobs.jsonl.zip`（題目與完整提示）、`raw.jsonl.zip`（原始回應）；解壓後執行 `python analyze.py raw.jsonl jobs.jsonl` 即可重算
 - `04_behavioral_experiments/main/raw_results/02_Raw_Responses.jsonl.zip`、`supplement_S2/raw_results/02_Raw_Responses_S2.jsonl.zip`：情境實驗全部原始回應
 
 在 repo 根目錄可用以下指令核對檔案完整性：

@@ -1,0 +1,21 @@
+{
+  "pinned": {
+    "endpoint": "http://127.0.0.1:11578",
+    "pid": 51748,
+    "gpu_uuid": "GPU-d50c9ae4-4cf6-918d-a975-82a88be605a1",
+    "gpu_index": 1,
+    "gpu_name": "NVIDIA RTX A6000",
+    "model": "qwen3.8:27b-q8_0",
+    "digest": "8f5fb6b71ea00052cbe8545738c55ce61112c4e571cb60ca4dad00b131766039",
+    "keep_alive": -1,
+    "min_free_MiB": 36000,
+    "authorization": "user 2026-12-19: F formal R1 only, no pilot (GPU 1)"
+  },
+  "embed": {
+    "pid": 43299,
+    "url": "http://127.0.0.1:11549",
+    "shared_with": "E"
+  },
+  "started": "2026-12-19T20:42:50+0800",
+  "reason": "F run 2026-12-19 on GPU 1"
+}

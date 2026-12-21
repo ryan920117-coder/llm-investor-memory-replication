@@ -1,0 +1,78 @@
+{
+  "files": {
+    "TEJ_ETF_PRICE_ADJ_2026.xlsx": "f3cccc0d99fe3d9c6173344a7c6e20763b677cc43e425177a46d8cbad44c67b0",
+    "alpha_research.dump": "0903fc1f8f3f95fb3e33473a790dd1ac14137f6c5670f5efa8e4f8f755978cf0"
+  },
+  "symbols": {
+    "0050": {
+      "overlap": 61,
+      "matched": true,
+      "prehistory": 94
+    },
+    "006208": {
+      "overlap": 61,
+      "matched": true,
+      "prehistory": 94
+    },
+    "00679B": {
+      "overlap": 61,
+      "matched": true,
+      "prehistory": 94
+    },
+    "00694B": {
+      "overlap": 61,
+      "matched": true,
+      "prehistory": 94
+    },
+    "00697B": {
+      "overlap": 61,
+      "matched": true,
+      "prehistory": 94
+    },
+    "00713": {
+      "overlap": 61,
+      "matched": true,
+      "prehistory": 94
+    },
+    "00719B": {
+      "overlap": 61,
+      "matched": true,
+      "prehistory": 94
+    },
+    "00720B": {
+      "overlap": 61,
+      "matched": true,
+      "prehistory": 94
+    },
+    "00751B": {
+      "overlap": 61,
+      "matched": true,
+      "prehistory": 94
+    },
+    "00864B": {
+      "overlap": 61,
+      "matched": true,
+      "prehistory": 94
+    },
+    "00878": {
+      "overlap": 61,
+      "matched": true,
+      "prehistory": 94
+    },
+    "1101": {
+      "overlap": 61,
+      "matched": true,
+      "prehistory": 94
+    },
+    "1216": {
+      "overlap": 61,
+      "matched": true,
+      "prehistory": 94
+    },
+    "2330": {
+      "overlap": 61,
+      "matched": true,
+      "prehistory": 94
+    }
+  }
+}

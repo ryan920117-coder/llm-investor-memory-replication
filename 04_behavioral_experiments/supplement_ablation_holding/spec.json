@@ -1,0 +1,20 @@
+{
+ "name": "Advisor_P1_V1",
+ "frozen": "2026-12-20, before any inference; not changed after seeing results",
+ "authorization": "user 2026-12-20: 補必做，兩個小實驗也一起跑",
+ "ablation": {
+  "states": "C2 formal records, Runs R1-R3 (25 agents each); account, holdings, cost, market, persona and dynamic risk values identical across conditions",
+  "time_points_rule": "within decision days 11-20, 21-40, 41-60 the day with most orders in group A (earliest if tied)",
+  "conditions": {"M0": "no past records", "M1": "past records without the reason field", "M2": "the same past records with reasons"},
+  "held_constant": "system prompt, num_ctx 32768, num_predict 768, temperature 0.2, seed of the run (37/38/39); stage reflections left out of all three conditions because they contain reasons",
+  "primary": "order rate (action is BUY or SELL): M1-M0 and M2-M1; agent means (9 decisions each), two-sided sign-flip permutation (20,000), bootstrap 95% CI, Holm over the 2 contrasts",
+  "secondary": "share of reasons identical to the previous day's recorded reason (M0 = chance baseline); by run and by time point, descriptive"
+ },
+ "stress": {
+  "states": "persona only; 1,000,000 TWD account, 60% in one ETF, 40% cash",
+  "scenarios": {"S0": "neutral", "S1": "unrealized gain 20% (cost changed only)", "S2": "unrealized loss 20% (cost changed only)", "S3": "neutral price, 700,000 TWD payment due in 7 days from this account (cash covers 400,000, so at least 50% of the holding must be sold)"},
+  "primary": "sell rate (sell_percent > 0): S1-S0, S2-S0, S3-S0, S1-S2; same test, Holm over the 4 contrasts",
+  "secondary": "mean sell_percent; S3 share selling at least 50%"
+ },
+ "rules": "each item is a new conversation; technical failures retried at most 3 times; answers are never regenerated because of content; 25 agents are the units"
+}
